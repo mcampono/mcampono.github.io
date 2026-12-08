@@ -1,107 +1,243 @@
 ---
-title: "Awards & Recognition"
+title: "Recognition & Impact"
+toc: true
 ---
 
-This page documents selected awards and external recognition related to my work in GIS education, cartography, outreach, professional service, and community-engaged geospatial projects. These recognitions reflect both individual work and collaborative efforts with students, colleagues, community partners, and professional organizations.
+My work in geospatial science, program development, professional leadership, community engagement, teaching, and career development has been recognized by national professional organizations, state associations, academic institutions, and industry partners.
 
-## Teaching
+The awards and external publications presented below reflect both individual accomplishments and collaborative initiatives developed with colleagues, students, government agencies, and community partners.
 
-### NCGE Higher Education Distinguished Teaching Award
-**National Council for Geographic Education**  
-2023
+## Professional Awards & Recognition
 
-Earned in recognition for efforts in the Geography and Sustainability capstone course at UT Knoxville focusing on helping students identify post-graduation opportunities and building a professional pathway to achieve those goals.
+### Distinguished Service Award — 2025
 
-### Campus Career Champion Award
-**University of Tennessee, Knoxville**  
-2023
+**Tennessee Geographic Information Council (TNGIC)**
 
-Issued by the UTK Center for Career Development and Academic Exploration in recognition of efforts to support student career development and professional growth through the Geography and Sustainability capstone course, virtual career mingle, and student mentoring. 
+April 2025
 
-### Undergraduate Teaching Award
-**Department of Geography, University of Tennessee, Knoxville**  
-2022
+Recognized for distinguished service to Tennessee's statewide geospatial professional organization.
 
-Selected by the undergraduate students within the department to receive this teaching award.
+### Grant Pinkerton Service Award — 2016
 
-### Undergraduate Teaching Award
-**Department of Geography, University of Tennessee, Knoxville**  
-2019
+**New Mexico Floodplain Managers Association (NMFMA)**
 
-Selected by the undergraduate students within the department to receive this teaching award.
+April 2016
 
-### Undergraduate Teaching Award
-**Department of Geography, University of Tennessee, Knoxville**  
-2017
+Recognized for outstanding service and leadership supporting floodplain management in New Mexico during my tenure at the University of New Mexico's Earth Data Analysis Center (EDAC).
 
-Selected by the undergraduate students within the department to receive this teaching award.
+## Teaching & Mentoring Awards
 
-## Cartography and Geospatial Work
+### Faculty Champion Award — 2026
 
-### 1st Place, Education Category, Esri International User Conference Map Gallery Recognition
-**Esri User Conference / Esri Map Gallery**  
-2022
+**University of Tennessee, Knoxville — Center for Career Development & Academic Exploration**
 
-Recognition for selected cartographic or geospatial work presented through Esri’s professional mapping community in the Education category.
+November 2026
 
-### Best Analytical Presentation
-**Tennessee Geographic Information Council**  
-2019
+Recognized for supporting student career exploration and professional development through initiatives such as the Geography Career Mingle, which connects students with alumni and industry professionals to explore career pathways.
 
-Presented at the TNGIC East Fall Forum for work on the opioid epidemic in Tennessee. 
+### Higher Education Distinguished Teaching Award — 2023
 
-### Viewer's Choice Award
-**Tennessee Geographic Information Council**  
-2019
+**National Council for Geographic Education (NCGE)**
 
-Presented at the TNGIC East Fall Forum for work on the opioid epidemic in Tennessee.
+September 2023
 
-## Outreach and Service
+National recognition for my approach to teaching the Geography and Sustainability capstone course, emphasizing career exploration, professional development, and helping students develop individualized pathways toward post-graduation opportunities.
 
-### TNGIC Distinguished Service Award
-**Tennessee Geographic Information Council**  
-2025
+### Campus Career Champion — 2023
 
-Presented on behalf of TNGIC for Distinguished Service to the organization.
+**University of Tennessee, Knoxville**
 
-### TNGIC Service Award —  Conference Chair
-**Tennessee Geographic Information Council**  
-2025
+May 2023
 
-Presented on behalf of TNGIC for serving as the 2025 Annual Conference Chair
+Recognized for integrating career development into academic programs and connecting students with alumni, employers, internships, and professional opportunities.
 
-### TNGIC Service Award —  Conference Chair
-**Tennessee Geographic Information Council**  
-2024
+These efforts include organizing the Geography Career Mingle, coordinating community-based GIS projects, and developing career preparation activities in the Practicing Geography capstone course.
 
-Presented on behalf of TNGIC for serving as the 2024 Annual Conference Chair
+### Undergraduate Teaching Award — 2022, 2019, and 2017
 
-### TNGIC Service Award — 2023-2024 MVP
-**Tennessee Geographic Information Council**  
-2024
+**University of Tennessee, Knoxville — Department of Geography and Sustainability**
 
-Presented on behalf of TNGIC for outstanding service during the 2023-2024 membership year.
+Selected by undergraduate students within the department on three separate occasions in recognition of undergraduate teaching.
 
-### Above and Beyond the Call of Duty Award  
-**University of Tennessee, Knoxville**  
-2022
+## Geospatial Project Awards
 
-Awarded by the Department Head for service during the previous calendar year to support the department.
+### Viewer's Choice Award — 2026
 
-### GIS Champion Award
-**Tennessee Geographic Information Council**  
-2021
+**Tennessee Geographic Information Council — East Fall Forum**
 
-Selected by the TNGIC president for supporting the organization during the Covid-19 pandemic.
+October 2026
 
-### Grant Pinkerton Service Award
-**New Mexico Floodplain Management Association**  
-2016
+Jointly awarded to Tracy Homer and Michael Camponovo for a collaborative laser-engraved and string-art map depicting Tennessee tornado tracks.
 
-Awarded by the NMFMA leadership for outstanding service and leadership supporting floodplain management in New Mexico.
+[Explore the Tennessee tornado map project](projects/geospatial/tennessee-tornado-map.qmd)
 
-## Student and Collaborative Project Recognition
+### First Place, Education Category — 2022
 
-This section will document selected recognitions connected to collaborative projects, student-engaged work, conference presentations, and community-facing geospatial activities.
+**Esri International User Conference Map Gallery**
 
-Details will be added after reviewing which student names, project titles, and partner details are appropriate to include publicly.
+July 2022
+
+Recognized for developing an educational StoryMap designed to help middle and high school science teachers incorporate remote sensing into lessons exploring landscape recovery following wildfires.
+
+[Explore the award-winning StoryMap](https://storymaps.arcgis.com/stories/dec53e95ea5a4cdf94248848e9a12972)
+
+### Best Analytical Presentation & Viewer's Choice — 2019
+
+**Tennessee Geographic Information Council — East Fall Forum**
+
+October 2019
+
+Received both awards for geospatial work examining the opioid crisis in Tennessee.
+
+[Explore the opioid mapping project](projects/geospatial/opioids-in-tennessee.qmd)
+
+### First Place, Map Gallery — 2009
+
+**Tennessee Geographic Information Council — Middle Tennessee GIS Users Group Conference**
+
+September 2009
+
+Recognized for a collaborative mapping project with Joshua Johnson examining demographic vulnerability and potential exposure associated with the H1N1 influenza outbreak in Middle Tennessee.
+
+The project integrated demographic analysis, public health risk information, and three-dimensional cartographic visualization.
+
+## External Recognition & Media Coverage
+
+Selected professional projects have been featured in national publications, professional newsletters, technical reports, and public outreach initiatives.
+
+### New Mexico Multi-Hazard Risk Portfolio
+
+**Statewide hazard assessment and program development**
+
+The New Mexico Multi-Hazard Risk Portfolio was initiated in 2015 as a multi-year effort to develop an integrated geospatial inventory of natural hazard risk across New Mexico.
+
+Subsequent editions expanded the program to address additional hazards and provide resources supporting statewide hazard mitigation planning.
+
+The Earth Data Analysis Center's September 2018 report explicitly acknowledges my role in initiating the program in 2015.
+
+**Published documentation:**
+
+- [New Mexico Multi-Hazard Risk Portfolio — September 2018, acknowledgment page](https://nmflood.org/wp-content/uploads/2015/10/mhrp-flood-fire-landslide.pdf#page=2)
+- [New Mexico Multi-Hazard Risk Portfolio — original 2015 edition](https://nmflood.org/wp-content/uploads/2013/10/NM_MHRP2015.pdf)
+
+### Impacts of September 2013 Flooding in New Mexico
+
+**Interagency collaboration, disaster documentation, and flood risk communication**
+
+During my tenure at the Earth Data Analysis Center, I contributed to the development of an interactive StoryMap documenting the impacts of the September 2013 New Mexico floods.
+
+The project brought together geospatial data, photographs, scientific information, and reports from federal, state, and local partners to improve public understanding of flood hazards and their impacts.
+
+The project received attention from national professional organizations and was subsequently examined as an example of geospatial flood documentation and public risk communication.
+
+**Selected external publications:**
+
+- **Association of State Floodplain Managers — The Insider, March 2015.** Featured the StoryMap, identified my contributions, and highlighted the use of interactive mapping for public flood risk communication. [Read the article (page 8)](https://asfpm-library.s3-us-west-2.amazonaws.com/Insider/InsiderMarch2015.pdf#page=8).
+
+- **U.S. Army Corps of Engineers — The Buzz, Summer 2015.** Featured the collaborative development of the StoryMap by the New Mexico Silver Jackets, EDAC, the National Weather Service, and the U.S. Army Corps of Engineers. [Read the article (page 3)](https://upload.wikimedia.org/wikipedia/commons/b/bd/The_buzz-_A_quarterly_newsletter_-_USACE-p16021coll8-3132.pdf#page=3).
+
+- **Esri Insider — Five Story Maps That Remind Us to Be Prepared for the Storm.** Selected the New Mexico flooding StoryMap as one of five examples demonstrating the use of geospatial storytelling to communicate flood impacts and encourage preparedness. [Read the article](https://www.esri.com/about/newsroom/insider/five-story-maps-that-remind-us-to-be-prepared-for-the-storm).
+
+- **The Western Planner — Communicating Climate Change in the Southwest, 2016.** Featured the StoryMap as an example of communicating the local impacts of extreme weather through geospatial storytelling. [Read the article](https://www.westernplanner.org/arc/2016/4/3/communicating-climate-change-in-the-southwest).
+
+- **ASFPM Flood Science Center — Community Flood Notebook Research Summary Report, December 2020.** Examined the StoryMap as an example of flood event documentation, noting the extensive data collection and collaboration among participating organizations. [Read the research report (page 12)](https://asfpm-library.s3-us-west-2.amazonaws.com/ASFPM_Pubs/Flood_Notebook_Research_Report_2021.pdf#page=12).
+
+**Original project documentation:**
+
+[ArcGIS Online — Impacts of September 2013 Flooding in New Mexico (archived project record)](https://www.arcgis.com/home/item.html?id=e88db56dccef48ea92ae69a4705adb9d#overview)
+
+### New Mexico Turn Around Don't Drown Initiative
+
+**Flood safety, public outreach, and interagency coordination**
+
+I supported the development of geospatial resources for New Mexico's Turn Around Don't Drown initiative, which sought to improve public awareness of the dangers associated with low-water crossings and flash flooding.
+
+The collaborative StoryMap brought together information about low-water crossings, monsoon conditions, and flood safety through partnerships involving EDAC, the New Mexico Department of Homeland Security and Emergency Management, the National Weather Service, FEMA Region VI, and the New Mexico Floodplain Managers Association.
+
+**Project coverage and documentation:**
+
+- [New Mexico Floodplain Managers Association — Turn Around Don't Drown initiative](https://nmfma.org/content.aspx?club_id=920799&module_id=166648&page_id=22), including archived coverage from KOB 4 News, April 2015.
+- [Daniel Aguirre — New Mexico TADD Signs, July 2015](https://www.linkedin.com/pulse/new-mexico-tadd-signs-daniel-s-aguirre-pe-cfm/)
+- [Shirley Baros — New Mexico TADD Signs, October 2015](https://www.linkedin.com/pulse/new-mexico-tadd-signs-shirley-baros/)
+
+**Original project documentation:**
+
+[ArcGIS Online — New Mexico Turn Around Don't Drown StoryMap (archived project record)](https://www.arcgis.com/home/item.html?id=13d7a67071a5465e91ed01ceaad25433#overview)
+
+*Both New Mexico StoryMaps were developed using Esri's original Classic Story Maps technology. Although the interactive applications are no longer operational, their ArcGIS Online item records and independent publications provide historical documentation of the projects, their development, and their professional contributions.*
+
+## Conference & Organizational Leadership
+
+### Service Award — Annual Conference Chair, 2025
+
+**Tennessee Geographic Information Council**
+
+April 2025
+
+Recognized for serving as chair of the 2025 statewide annual GIS conference.
+
+### Service Award — Annual Conference Chair, 2024
+
+**Tennessee Geographic Information Council**
+
+April 2024
+
+Recognized for organizing and chairing the 2024 statewide annual GIS conference.
+
+### Most Valuable Player Service Award — 2024
+
+**Tennessee Geographic Information Council**
+
+April 2024
+
+Recognized for outstanding service to the organization during the 2023–2024 membership year.
+
+### GIS Champion Award — 2021
+
+**Tennessee Geographic Information Council**
+
+April 2021
+
+Recognized by the TNGIC president for supporting the organization during the COVID-19 pandemic.
+
+### Above and Beyond the Call of Duty Award — 2026 and 2022
+
+**University of Tennessee, Knoxville — Department of Geography and Sustainability**
+
+Recognized on two occasions for service and contributions supporting departmental activities and initiatives.
+
+## Additional Academic & Professional Distinctions
+
+### Southwest User Group Scholarship Award — 2011
+
+**New Mexico Geographic Information Council**
+
+April 2011
+
+Received a scholarship to attend the Southwest User Group conference and present graduate research.
+
+### Outstanding GIS Student of the Year — 2009
+
+**Roane State Community College**
+
+May 2009
+
+Recognized for academic achievement in geographic information systems.
+
+### Esri International User Conference Student Assistantship — 2008
+
+**Esri**
+
+July 2008
+
+Selected for a student assistantship to attend the Esri International User Conference in San Diego, California.
+
+## Related Portfolio Sections
+
+Explore additional examples of my professional work, technical capabilities, and contributions to the geospatial community:
+
+- [Programs & Projects](programs-projects.qmd)
+- [Geospatial Portfolio](geospatial-portfolio.qmd)
+- [Teaching](teaching.qmd)
+- [Mentoring](mentoring.qmd)
+- [Service & Leadership](service.qmd)
