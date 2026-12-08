@@ -1,0 +1,146 @@
+---
+title: "Hurricane Helene: Rapid Geospatial Support for Disaster Response"
+description: "Rapid development of emergency supply distribution mapping and countywide field search resources in Cocke County, Tennessee."
+date: 2024-10-04
+image: ../../assets/images/projects/hurricane-helene/helene-workflow.webp
+categories:
+  - Emergency Management
+  - Emergency Response
+  - Project Management
+  - Community GIS
+  - Workflow Automation
+  - Data Integration
+  - Web GIS
+toc: true
+---
+
+## Project Overview
+
+**Location:** Cocke County, Tennessee
+
+**Date:** October 3–4, 2024
+
+**Role:** GIS Project Lead and Technical Developer
+
+**Organization:** University of Tennessee, Knoxville
+
+Following Hurricane Helene, local stakeholders in Cocke County requested urgent geospatial assistance to communicate the locations of emergency supply distribution centers and support volunteer-led door-to-door searches for potentially unaccounted-for residents.
+
+Within approximately 24 hours of receiving the request, I developed two complementary geospatial solutions supporting relief distribution and field search operations.
+
+## Project at a Glance
+
+| Metric | Scope |
+|---|---|
+| Initial development time | Approximately 24 hours |
+| Address records processed | Approximately 30,000 |
+| Geographic search units | 1,392 Census blocks |
+| Address inventory PDFs produced | 1,392 |
+| Individual map PDFs produced | 1,392 |
+| Total PDF deliverables | 2,784 |
+| Primary GIS solutions | 2 |
+
+![Geospatial workflow and operational deliverables developed in response to Hurricane Helene.](../../assets/images/projects/hurricane-helene/helene-workflow.webp){width="100%"}
+
+## Emergency Supply Distribution Centers
+
+### Problem
+
+Information about emergency supply distribution centers was initially available through photographs and screenshots. Local stakeholders needed an accessible mapping application and a mechanism for adding new distribution centers as they became operational.
+
+![Interactive web mapping application developed to communicate the locations of emergency supply distribution centers in Cocke County.](../../assets/images/projects/hurricane-helene/helene-distribution-centers.webp){width="100%"}
+
+![ArcGIS Survey123 form developed to collect information about additional emergency supply distribution centers.](../../assets/images/projects/hurricane-helene/helene-survey123.webp){width="80%"}
+
+### Solution
+
+I developed an ArcGIS Survey123 data collection workflow and associated web mapping application to communicate distribution center locations.
+
+The workflow included:
+
+- Conversion of existing photographs and screenshots into a standardized geospatial dataset.
+- A Survey123 form allowing local stakeholders to submit additional distribution center locations.
+- Verification attributes and a last-verified date to support information quality and currency.
+- An interactive web mapping application.
+- QR codes facilitating access to the application and data collection form.
+
+Rather than developing a static map, this approach provided a mechanism through which local stakeholders could maintain and update the information.
+
+## Door-to-Door Search Operations
+
+### Problem
+
+Local volunteers were concerned about residents who might not have been reported missing, including elderly individuals living alone. They needed a systematic geographic framework for conducting door-to-door searches throughout Cocke County.
+
+### Solution
+
+I integrated approximately 30,000 Tennessee Next Generation 911 (NG911) address records with 1,392 US Census blocks using a spatial join.
+
+The 15-digit Census geographic identifier (GEOID) provided a common identifier connecting interactive mapping applications, printable address inventories, and individual block-level maps.
+
+### Technical Implementation
+
+- Integrated countywide NG911 address data with US Census block boundaries.
+- Summarized address records by Census block.
+- Developed an interactive mapping application allowing users to isolate individual blocks by GEOID.
+- Used generative AI-assisted VBA development to automate the production of PDF address inventories from Microsoft Excel.
+- Developed an ArcGIS Pro map series to generate individual printable maps for each Census block.
+- Organized resources into shared folders for distribution.
+
+The automated workflows produced 2,784 individual PDF deliverables, consisting of 1,392 address inventories and 1,392 corresponding Census block maps. Each pair of documents was linked through its unique Census GEOID, providing a standardized geographic framework for organizing countywide search operations.
+
+The combination of digital and printable resources was intended to accommodate varying levels of technical expertise, equipment availability, and internet connectivity.
+
+![Example of an individual Census block map generated using ArcGIS Pro Map Series to support door-to-door search operations.](../../assets/images/projects/hurricane-helene/helene-block-map.webp){width="85%"}
+
+![Example of an automatically generated block-level address inventory, with residential address information redacted for public presentation.](../../assets/images/projects/hurricane-helene/helene-address-inventory.webp){width="100%"}
+
+## Stakeholder Coordination
+
+The original request was forwarded to me by a colleague on October 3, 2024.
+
+I communicated the initial solutions and resources to the requesting stakeholder and provided updates to representatives of the East Tennessee Development District (ETDD) and Tennessee Strategic Technology Solutions (TN-STS).
+
+This communication provided an opportunity to share resources and identify potential improvements for future emergency response initiatives.
+
+## Lessons Learned
+
+During project development, I identified several opportunities for improving similar workflows in future emergency response operations:
+
+- Incorporate Census tract and block group identifiers to improve geographic navigation.
+- Develop hierarchical locator maps for personnel unfamiliar with Census geography.
+- Evaluate georeferenced PDF exports for use with offline mobile mapping applications.
+- Consider field equipment, connectivity, and printing limitations.
+- Further automate the production of standardized emergency response resources.
+- Establish processes for verifying and updating relief distribution center information.
+
+These observations highlighted the potential for developing repeatable GIS workflows that could be adapted to future emergency response situations.
+
+## Project Outcomes
+
+- Developed initial GIS solutions within approximately 24 hours.
+- Established two complementary emergency response workflows.
+- Integrated approximately 30,000 address records with 1,392 geographic search units.
+- Successfully automated the production of 2,784 individual PDF deliverables supporting countywide search operations.- Received positive initial feedback from the requesting stakeholder.
+- Identified opportunities for future workflow standardization and automation.
+
+The extent of subsequent field deployment and operational outcomes has not been independently verified.
+
+## Technologies and Methods
+
+- ArcGIS Pro
+- ArcGIS Online
+- ArcGIS Survey123
+- Web GIS applications
+- Spatial joins
+- ArcGIS Pro Map Series
+- Tennessee NG911 address data
+- US Census geography
+- Microsoft Excel
+- Visual Basic for Applications (VBA)
+- Generative AI-assisted scripting
+- Automated PDF production
+
+## Professional Competencies
+
+This project demonstrates experience in emergency response GIS, rapid application development, stakeholder needs assessment, geospatial data integration, project management, workflow automation, public-facing communication, and continuous process improvement.

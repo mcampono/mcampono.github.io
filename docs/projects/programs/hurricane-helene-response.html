@@ -6,10 +6,10 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="dcterms.date" content="2026-10-08">
-<meta name="description" content="How GIS, laser engraving, hand stamping, nails, and string became a tactile map of Tennessee tornado frequency and extreme tracks.">
+<meta name="dcterms.date" content="2024-10-04">
+<meta name="description" content="Rapid development of emergency supply distribution mapping and countywide field search resources in Cocke County, Tennessee.">
 
-<title>Tennessee Tornadoes: From GIS to a Physical Map – Michael Camponovo</title>
+<title>Hurricane Helene: Rapid Geospatial Support for Disaster Response – Michael Camponovo</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -105,6 +105,18 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">About</span></a>
   </li>  
   <li class="nav-item">
+    <a class="nav-link" href="../../programs-projects.html"> 
+<span class="menu-text">Programs &amp; Projects</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../geospatial-portfolio.html"> 
+<span class="menu-text">Geospatial Portfolio</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../community-projects.html"> 
+<span class="menu-text">Community GIS</span></a>
+  </li>  
+  <li class="nav-item">
     <a class="nav-link" href="../../teaching.html"> 
 <span class="menu-text">Teaching</span></a>
   </li>  
@@ -113,28 +125,16 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Workshops &amp; Outreach</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../../community-projects.html"> 
-<span class="menu-text">Community GIS</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../../geospatial-portfolio.html"> 
-<span class="menu-text">Geospatial Portfolio</span></a>
-  </li>  
-  <li class="nav-item">
     <a class="nav-link" href="../../mentoring.html"> 
 <span class="menu-text">Mentoring</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="../../service.html"> 
-<span class="menu-text">Service</span></a>
+<span class="menu-text">Service &amp; Leadership</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="../../recognition.html"> 
-<span class="menu-text">Awards &amp; Recognition</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../../cv.html"> 
-<span class="menu-text">CV / Contact</span></a>
+<span class="menu-text">Recognition &amp; Impact</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -144,7 +144,7 @@ ul.task-list li input[type="checkbox"] {
     </nav>
 </header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
@@ -152,52 +152,58 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#the-cartographic-idea" id="toc-the-cartographic-idea" class="nav-link active" data-scroll-target="#the-cartographic-idea">The cartographic idea</a></li>
-  <li><a href="#designing-a-gis-map-for-fabrication" id="toc-designing-a-gis-map-for-fabrication" class="nav-link" data-scroll-target="#designing-a-gis-map-for-fabrication">Designing a GIS map for fabrication</a>
+  <li><a href="#project-overview" id="toc-project-overview" class="nav-link active" data-scroll-target="#project-overview">Project Overview</a></li>
+  <li><a href="#project-at-a-glance" id="toc-project-at-a-glance" class="nav-link" data-scroll-target="#project-at-a-glance">Project at a Glance</a></li>
+  <li><a href="#emergency-supply-distribution-centers" id="toc-emergency-supply-distribution-centers" class="nav-link" data-scroll-target="#emergency-supply-distribution-centers">Emergency Supply Distribution Centers</a>
   <ul class="collapse">
-  <li><a href="#generalizing-the-shortest-tracks" id="toc-generalizing-the-shortest-tracks" class="nav-link" data-scroll-target="#generalizing-the-shortest-tracks">Generalizing the shortest tracks</a></li>
+  <li><a href="#problem" id="toc-problem" class="nav-link" data-scroll-target="#problem">Problem</a></li>
+  <li><a href="#solution" id="toc-solution" class="nav-link" data-scroll-target="#solution">Solution</a></li>
   </ul></li>
-  <li><a href="#moving-from-gis-to-the-laser-cutter" id="toc-moving-from-gis-to-the-laser-cutter" class="nav-link" data-scroll-target="#moving-from-gis-to-the-laser-cutter">Moving from GIS to the laser cutter</a></li>
-  <li><a href="#building-the-frequency-symbology-by-hand" id="toc-building-the-frequency-symbology-by-hand" class="nav-link" data-scroll-target="#building-the-frequency-symbology-by-hand">Building the frequency symbology by hand</a></li>
-  <li><a href="#turning-extreme-tornado-tracks-into-string" id="toc-turning-extreme-tornado-tracks-into-string" class="nav-link" data-scroll-target="#turning-extreme-tornado-tracks-into-string">Turning extreme tornado tracks into string</a></li>
-  <li><a href="#when-the-legend-needed-a-second-pass" id="toc-when-the-legend-needed-a-second-pass" class="nav-link" data-scroll-target="#when-the-legend-needed-a-second-pass">When the legend needed a second pass</a></li>
-  <li><a href="#explore-the-tornado-data" id="toc-explore-the-tornado-data" class="nav-link" data-scroll-target="#explore-the-tornado-data">Explore the tornado data</a></li>
-  <li><a href="#what-the-physical-map-changed" id="toc-what-the-physical-map-changed" class="nav-link" data-scroll-target="#what-the-physical-map-changed">What the physical map changed</a></li>
-  <li><a href="#final-result" id="toc-final-result" class="nav-link" data-scroll-target="#final-result">Final result</a></li>
-  <li><a href="#tools-and-materials" id="toc-tools-and-materials" class="nav-link" data-scroll-target="#tools-and-materials">Tools and materials</a></li>
-  <li><a href="#data-and-credits" id="toc-data-and-credits" class="nav-link" data-scroll-target="#data-and-credits">Data and credits</a></li>
+  <li><a href="#door-to-door-search-operations" id="toc-door-to-door-search-operations" class="nav-link" data-scroll-target="#door-to-door-search-operations">Door-to-Door Search Operations</a>
+  <ul class="collapse">
+  <li><a href="#problem-1" id="toc-problem-1" class="nav-link" data-scroll-target="#problem-1">Problem</a></li>
+  <li><a href="#solution-1" id="toc-solution-1" class="nav-link" data-scroll-target="#solution-1">Solution</a></li>
+  <li><a href="#technical-implementation" id="toc-technical-implementation" class="nav-link" data-scroll-target="#technical-implementation">Technical Implementation</a></li>
+  </ul></li>
+  <li><a href="#stakeholder-coordination" id="toc-stakeholder-coordination" class="nav-link" data-scroll-target="#stakeholder-coordination">Stakeholder Coordination</a></li>
+  <li><a href="#lessons-learned" id="toc-lessons-learned" class="nav-link" data-scroll-target="#lessons-learned">Lessons Learned</a></li>
+  <li><a href="#project-outcomes" id="toc-project-outcomes" class="nav-link" data-scroll-target="#project-outcomes">Project Outcomes</a></li>
+  <li><a href="#technologies-and-methods" id="toc-technologies-and-methods" class="nav-link" data-scroll-target="#technologies-and-methods">Technologies and Methods</a></li>
+  <li><a href="#professional-competencies" id="toc-professional-competencies" class="nav-link" data-scroll-target="#professional-competencies">Professional Competencies</a></li>
   </ul>
 </nav>
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content">
+<main class="content column-page-left" id="quarto-document-content">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Tennessee Tornadoes: From GIS to a Physical Map</h1>
+<h1 class="title">Hurricane Helene: Rapid Geospatial Support for Disaster Response</h1>
   <div class="quarto-categories">
-    <div class="quarto-category">GIS</div>
-    <div class="quarto-category">Cartography</div>
-    <div class="quarto-category">Data Visualization</div>
-    <div class="quarto-category">Fabrication</div>
-    <div class="quarto-category">Outreach</div>
+    <div class="quarto-category">Emergency Management</div>
+    <div class="quarto-category">Emergency Response</div>
+    <div class="quarto-category">Project Management</div>
+    <div class="quarto-category">Community GIS</div>
+    <div class="quarto-category">Workflow Automation</div>
+    <div class="quarto-category">Data Integration</div>
+    <div class="quarto-category">Web GIS</div>
   </div>
   </div>
 
 <div>
   <div class="description">
-    How GIS, laser engraving, hand stamping, nails, and string became a tactile map of Tennessee tornado frequency and extreme tracks.
+    Rapid development of emergency supply distribution mapping and countywide field search resources in Cocke County, Tennessee.
   </div>
 </div>
 
 
-<div class="quarto-title-meta">
+<div class="quarto-title-meta column-page-left">
 
     
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">October 8, 2026</p>
+      <p class="date">October 4, 2024</p>
     </div>
   </div>
   
@@ -209,234 +215,181 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<style>
-.image-placeholder {
-  border: 2px dashed #b8b8b8;
-  border-radius: 0.4rem;
-  padding: 2.5rem 1rem;
-  margin: 1.5rem 0;
-  text-align: center;
-  color: #666;
-  background: #f7f7f7;
-  font-size: 0.95rem;
-}
-
-.map-embed {
-  position: relative;
-  width: 100%;
-  min-height: 620px;
-  margin: 1.5rem 0;
-  overflow: hidden;
-  border-radius: 0.4rem;
-}
-.map-embed iframe {
-  width: 100%;
-  height: 620px;
-  border: 0;
-}
-
-@media (max-width: 700px) {
-  .map-embed arcgis-embedded-map {
-    height: 520px !important;
-  }
-}
-
-.project-facts {
-  margin: 1.25rem 0 2rem 0;
-}
-</style>
+<section id="project-overview" class="level2">
+<h2 class="anchored" data-anchor-id="project-overview">Project Overview</h2>
+<p><strong>Location:</strong> Cocke County, Tennessee</p>
+<p><strong>Date:</strong> October 3–4, 2024</p>
+<p><strong>Role:</strong> GIS Project Lead and Technical Developer</p>
+<p><strong>Organization:</strong> University of Tennessee, Knoxville</p>
+<p>Following Hurricane Helene, local stakeholders in Cocke County requested urgent geospatial assistance to communicate the locations of emergency supply distribution centers and support volunteer-led door-to-door searches for potentially unaccounted-for residents.</p>
+<p>Within approximately 24 hours of receiving the request, I developed two complementary geospatial solutions supporting relief distribution and field search operations.</p>
+</section>
+<section id="project-at-a-glance" class="level2">
+<h2 class="anchored" data-anchor-id="project-at-a-glance">Project at a Glance</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Metric</th>
+<th>Scope</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Initial development time</td>
+<td>Approximately 24 hours</td>
+</tr>
+<tr class="even">
+<td>Address records processed</td>
+<td>Approximately 30,000</td>
+</tr>
+<tr class="odd">
+<td>Geographic search units</td>
+<td>1,392 Census blocks</td>
+</tr>
+<tr class="even">
+<td>Address inventory PDFs produced</td>
+<td>1,392</td>
+</tr>
+<tr class="odd">
+<td>Individual map PDFs produced</td>
+<td>1,392</td>
+</tr>
+<tr class="even">
+<td>Total PDF deliverables</td>
+<td>2,784</td>
+</tr>
+<tr class="odd">
+<td>Primary GIS solutions</td>
+<td>2</td>
+</tr>
+</tbody>
+</table>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="../../assets/images/projects/tornado-map/tornado-map-hero.webp" class="img-fluid figure-img"></p>
-<figcaption>Finished Tennessee tornado map showing stamped hexagons and red string tornado tracks.</figcaption>
+<p><img src="../../assets/images/projects/hurricane-helene/helene-workflow.webp" class="img-fluid figure-img" style="width:100.0%"></p>
+<figcaption>Geospatial workflow and operational deliverables developed in response to Hurricane Helene.</figcaption>
 </figure>
 </div>
-<p>After watching my former student and Maker Extradoirare Tracy Homer dominate the mapping contest at various TNGIC conferences over the last few years, I knew I’d never be able to match her expertise and creativity in creating physical map objects. So I did the obvious thing and asked if she’d like to work on a project together for the Fall 2026 TNGIC East Fall Forum with me. Combining Tracy’s expertise in laser engraving and middle-school memories of making sgtring art, this project combines both concepts to map tornado data for Tennessee as a physical mapping product. As a novice in making physical maps, there were plenty of challenges that I did not initially anticipate, but thankfully Tracy was always there with her no-fear attitude and confidence that we would find a solution.</p>
-<p>The finished map shows the frequency of recorded tornado tracks across Tennessee using stamped hexagons, while the strongest tornadoes, F/EF4 and F/EF5 events, are represented with nails and red string. I am indebted to Tracy for helping me translate what began as a digital cartographic design through an iterative experimentatino process converting GIS geometry, classification, and symbology into wood, ink, metal, and thread.</p>
-<p>The project was developed collaboratively by <strong>Michael Campanovo</strong> and <strong>Tracy Homer</strong>, combining GIS/cartographic design with fabrication expertise.</p>
-<section id="the-cartographic-idea" class="level2">
-<h2 class="anchored" data-anchor-id="the-cartographic-idea">The cartographic idea</h2>
-<p>The physical map communicates two aspects of Tennessee tornado history:</p>
-<ol type="1">
-<li><strong>Frequency</strong> — where tornado tracks have occurred most often.</li>
-<li><strong>Extreme events</strong> — where the strongest F/EF4 and F/EF5 tracks occurred.</li>
-</ol>
-<p>The final hexagon classes are:</p>
+</section>
+<section id="emergency-supply-distribution-centers" class="level2">
+<h2 class="anchored" data-anchor-id="emergency-supply-distribution-centers">Emergency Supply Distribution Centers</h2>
+<section id="problem" class="level3">
+<h3 class="anchored" data-anchor-id="problem">Problem</h3>
+<p>Information about emergency supply distribution centers was initially available through photographs and screenshots. Local stakeholders needed an accessible mapping application and a mechanism for adding new distribution centers as they became operational.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../../assets/images/projects/hurricane-helene/helene-distribution-centers.webp" class="img-fluid figure-img" style="width:100.0%"></p>
+<figcaption>Interactive web mapping application developed to communicate the locations of emergency supply distribution centers in Cocke County.</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../../assets/images/projects/hurricane-helene/helene-survey123.webp" class="img-fluid figure-img" style="width:80.0%"></p>
+<figcaption>ArcGIS Survey123 form developed to collect information about additional emergency supply distribution centers.</figcaption>
+</figure>
+</div>
+</section>
+<section id="solution" class="level3">
+<h3 class="anchored" data-anchor-id="solution">Solution</h3>
+<p>I developed an ArcGIS Survey123 data collection workflow and associated web mapping application to communicate distribution center locations.</p>
+<p>The workflow included:</p>
 <ul>
-<li><strong>1–5 tornadoes</strong></li>
-<li><strong>6–10 tornadoes</strong></li>
-<li><strong>11–20 tornadoes</strong></li>
-<li><strong>21–30 tornadoes</strong></li>
-<li><strong>31–59 tornadoes</strong></li>
+<li>Conversion of existing photographs and screenshots into a standardized geospatial dataset.</li>
+<li>A Survey123 form allowing local stakeholders to submit additional distribution center locations.</li>
+<li>Verification attributes and a last-verified date to support information quality and currency.</li>
+<li>An interactive web mapping application.</li>
+<li>QR codes facilitating access to the application and data collection form.</li>
 </ul>
+<p>Rather than developing a static map, this approach provided a mechanism through which local stakeholders could maintain and update the information.</p>
+</section>
+</section>
+<section id="door-to-door-search-operations" class="level2">
+<h2 class="anchored" data-anchor-id="door-to-door-search-operations">Door-to-Door Search Operations</h2>
+<section id="problem-1" class="level3">
+<h3 class="anchored" data-anchor-id="problem-1">Problem</h3>
+<p>Local volunteers were concerned about residents who might not have been reported missing, including elderly individuals living alone. They needed a systematic geographic framework for conducting door-to-door searches throughout Cocke County.</p>
+</section>
+<section id="solution-1" class="level3">
+<h3 class="anchored" data-anchor-id="solution-1">Solution</h3>
+<p>I integrated approximately 30,000 Tennessee Next Generation 911 (NG911) address records with 1,392 US Census blocks using a spatial join.</p>
+<p>The 15-digit Census geographic identifier (GEOID) provided a common identifier connecting interactive mapping applications, printable address inventories, and individual block-level maps.</p>
+</section>
+<section id="technical-implementation" class="level3">
+<h3 class="anchored" data-anchor-id="technical-implementation">Technical Implementation</h3>
+<ul>
+<li>Integrated countywide NG911 address data with US Census block boundaries.</li>
+<li>Summarized address records by Census block.</li>
+<li>Developed an interactive mapping application allowing users to isolate individual blocks by GEOID.</li>
+<li>Used generative AI-assisted VBA development to automate the production of PDF address inventories from Microsoft Excel.</li>
+<li>Developed an ArcGIS Pro map series to generate individual printable maps for each Census block.</li>
+<li>Organized resources into shared folders for distribution.</li>
+</ul>
+<p>The automated workflows produced 2,784 individual PDF deliverables, consisting of 1,392 address inventories and 1,392 corresponding Census block maps. Each pair of documents was linked through its unique Census GEOID, providing a standardized geographic framework for organizing countywide search operations.</p>
+<p>The combination of digital and printable resources was intended to accommodate varying levels of technical expertise, equipment availability, and internet connectivity.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="../../assets/images/projects/tornado-map/digital-map-design.webp" class="img-fluid figure-img"></p>
-<figcaption>ArcGIS Pro map design showing the Tennessee hexagon frequency surface and extreme tornado tracks before fabrication. Note that some ideas from the digital version did not make it to the final, physical map.</figcaption>
+<p><img src="../../assets/images/projects/hurricane-helene/helene-block-map.webp" class="img-fluid figure-img" style="width:85.0%"></p>
+<figcaption>Example of an individual Census block map generated using ArcGIS Pro Map Series to support door-to-door search operations.</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../../assets/images/projects/hurricane-helene/helene-address-inventory.webp" class="img-fluid figure-img" style="width:100.0%"></p>
+<figcaption>Example of an automatically generated block-level address inventory, with residential address information redacted for public presentation.</figcaption>
 </figure>
 </div>
 </section>
-<section id="designing-a-gis-map-for-fabrication" class="level2">
-<h2 class="anchored" data-anchor-id="designing-a-gis-map-for-fabrication">Designing a GIS map for fabrication</h2>
-<p>Designing for fabrication changed decisions that would normally be trivial in a digital map. A line on a screen can be arbitrarily short. A physical tornado track represented by two nails and string cannot.</p>
-<section id="generalizing-the-shortest-tracks" class="level3">
-<h3 class="anchored" data-anchor-id="generalizing-the-shortest-tracks">Generalizing the shortest tracks</h3>
-<p>Several very short tornado tracks did not provide enough physical distance for two pilot holes, nails, and string. Those tracks were selectively lengthened for fabrication while preserving their general location and orientation. In addition, the starting and ending points of some tornado tracks were moved slightly to avoid overlapping with the labels inside each hexagon. The final map is a compromise between geographic accuracy and physical feasibility.</p>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="../../assets/images/projects/tornado-map/short-track-generalization.webp" class="img-fluid figure-img"></p>
-<figcaption>Close-up of a short tornado track that required selective lengthening for physical fabrication.</figcaption>
-</figure>
-</div>
-<blockquote class="blockquote">
-<p><strong>Design challenge:</strong> A cartographic symbol that works perfectly on screen may be physically impossible to build at the final map scale.</p>
-</blockquote>
 </section>
+<section id="stakeholder-coordination" class="level2">
+<h2 class="anchored" data-anchor-id="stakeholder-coordination">Stakeholder Coordination</h2>
+<p>The original request was forwarded to me by a colleague on October 3, 2024.</p>
+<p>I communicated the initial solutions and resources to the requesting stakeholder and provided updates to representatives of the East Tennessee Development District (ETDD) and Tennessee Strategic Technology Solutions (TN-STS).</p>
+<p>This communication provided an opportunity to share resources and identify potential improvements for future emergency response initiatives.</p>
 </section>
-<section id="moving-from-gis-to-the-laser-cutter" class="level2">
-<h2 class="anchored" data-anchor-id="moving-from-gis-to-the-laser-cutter">Moving from GIS to the laser cutter</h2>
-<p>ArcGIS Pro remained the geographic and cartographic master. The final geometry was exported as an <strong>SVG</strong> file, preserving vector linework for fabrication.</p>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="../../assets/images/projects/tornado-map/laser-engraving-map.webp" class="img-fluid figure-img"></p>
-<figcaption>Large plywood Tennessee tornado map being engraved in the laser cutter.</figcaption>
-</figure>
-</div>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="../../assets/images/projects/tornado-map/fresh-from-laser.webp" class="img-fluid figure-img"></p>
-<figcaption>Freshly laser-engraved plywood tornado map before color, nails, and string were added. Note all the burn marks that would require sanding to remove.</figcaption>
-</figure>
-</div>
-<p>For those of us growing up in the 1990’s, our introduction to the world of tornadoes and storm chasers was through Bill Paxton in Twister. We added a small engraving in his honor to the marginalia of the map. The small flying cow is a nod to the movie’s memorable scene where a cow is lifted into the air by a tornado.</p>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="../../assets/images/projects/tornado-map/flying-cow-easter-egg.webp" class="img-fluid figure-img"></p>
-<figcaption>Small engraved flying cow Easter egg included in the map marginalia.</figcaption>
-</figure>
-</div>
+<section id="lessons-learned" class="level2">
+<h2 class="anchored" data-anchor-id="lessons-learned">Lessons Learned</h2>
+<p>During project development, I identified several opportunities for improving similar workflows in future emergency response operations:</p>
+<ul>
+<li>Incorporate Census tract and block group identifiers to improve geographic navigation.</li>
+<li>Develop hierarchical locator maps for personnel unfamiliar with Census geography.</li>
+<li>Evaluate georeferenced PDF exports for use with offline mobile mapping applications.</li>
+<li>Consider field equipment, connectivity, and printing limitations.</li>
+<li>Further automate the production of standardized emergency response resources.</li>
+<li>Establish processes for verifying and updating relief distribution center information.</li>
+</ul>
+<p>These observations highlighted the potential for developing repeatable GIS workflows that could be adapted to future emergency response situations.</p>
 </section>
-<section id="building-the-frequency-symbology-by-hand" class="level2">
-<h2 class="anchored" data-anchor-id="building-the-frequency-symbology-by-hand">Building the frequency symbology by hand</h2>
-<p>The hexagon classes were applied manually using archival inks. Tracy fabricated a custom <strong>hexagon-donut stamp</strong> and clear registration jig so each stamp could be centered consistently.</p>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="../../assets/images/projects/tornado-map/creating-the-stamping-guide.gif" class="img-fluid figure-img"></p>
-<figcaption>Using the CO₂ laser to cut out the stamp application guide out of acrylic.</figcaption>
-</figure>
-</div>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="../../assets/images/projects/tornado-map/laser-cutting-the-stamp.webp" class="img-fluid figure-img"></p>
-<figcaption>Tracy used the fiber laser to cut out the custom hexagon donut stamp.</figcaption>
-</figure>
-</div>
-<p>Tracy stamped all <strong>155 hexagons</strong> individually plus the hexagons in the map legend.</p>
+<section id="project-outcomes" class="level2">
+<h2 class="anchored" data-anchor-id="project-outcomes">Project Outcomes</h2>
+<ul>
+<li>Developed initial GIS solutions within approximately 24 hours.</li>
+<li>Established two complementary emergency response workflows.</li>
+<li>Integrated approximately 30,000 address records with 1,392 geographic search units.</li>
+<li>Successfully automated the production of 2,784 individual PDF deliverables supporting countywide search operations.- Received positive initial feedback from the requesting stakeholder.</li>
+<li>Identified opportunities for future workflow standardization and automation.</li>
+</ul>
+<p>The extent of subsequent field deployment and operational outcomes has not been independently verified.</p>
 </section>
-<section id="turning-extreme-tornado-tracks-into-string" class="level2">
-<h2 class="anchored" data-anchor-id="turning-extreme-tornado-tracks-into-string">Turning extreme tornado tracks into string</h2>
-<p>We drilled pilot holes at track endpoints, installed nails, and added red embroidery floss between them. We used two red values with different thicknesses to distinguish <strong>F/EF4</strong> from <strong>F/EF5</strong> tornadoes.</p>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="../../assets/images/projects/tornado-map/pilot-holes-and-nails.webp" class="img-fluid figure-img"></p>
-<figcaption>Pilot holes and small nails marking the endpoints of extreme tornado tracks.</figcaption>
-</figure>
-</div>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="../../assets/images/projects/tornado-map/stringing-tracks.gif" class="img-fluid figure-img"></p>
-<figcaption>Red embroidery floss being stretched between nails to create physical tornado tracks.</figcaption>
-</figure>
-</div>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="../../assets/images/projects/tornado-map/extreme-tracks-detail.webp" class="img-fluid figure-img"></p>
-<figcaption>Close-up of completed red string tracks showing two shades for F/EF4 and F/EF5 tornadoes. The brighter, thicker red embroidery floss is on the lower left. All the other tracks are thinner, darker embroidery floss.</figcaption>
-</figure>
-</div>
-</section>
-<section id="when-the-legend-needed-a-second-pass" class="level2">
-<h2 class="anchored" data-anchor-id="when-the-legend-needed-a-second-pass">When the legend needed a second pass</h2>
-<p>The first engraved legend revealed two late-stage problems - the class-break numbers were visibly misaligned and they were too wide to work with the custom hexagon donut stamp Tracy created. Rather than re-engraving the entire map, we created a revised legend showing just the upper class limits. The revised legend was engraved and cut from <strong>1/4-inch plywood</strong>, finished, stamped, and glued over the original.</p>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="../../assets/images/projects/tornado-map/original-legend-problem.webp" class="img-fluid figure-img"></p>
-<figcaption>Original engraved legend showing misaligned class-break numbers.</figcaption>
-</figure>
-</div>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="../../assets/images/projects/tornado-map/replacement-legend-fabrication.webp" class="img-fluid figure-img"></p>
-<figcaption>Replacement plywood legend being engraved, finished, or stamped before installation.</figcaption>
-</figure>
-</div>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="../../assets/images/projects/tornado-map/replacement-legend-installed.webp" class="img-fluid figure-img"></p>
-<figcaption>Completed replacement legend installed over the original engraved legend.</figcaption>
-</figure>
-</div>
-<blockquote class="blockquote">
-<p><strong>Design challenge:</strong> Fabrication errors do not always require restarting a project. Sometimes the best solution is to redesign the problem into a new physical layer.</p>
-</blockquote>
-</section>
-<section id="explore-the-tornado-data" class="level2">
-<h2 class="anchored" data-anchor-id="explore-the-tornado-data">Explore the tornado data</h2>
-<p>The physical map deliberately reduces a complex tornado dataset into tangible symbols. The interactive web map provides access to the underlying geography and additional detail. Give it a minute to load, then pan and zoom to explore the tornado tracks and frequency surface.</p>
-<div class="map-embed">
-<iframe title="Tornadoes in Tennessee Supplement to Physical Map" src="https://myutk.maps.arcgis.com/apps/mapviewer/index.html?configurableview=true&amp;webmap=69af2b0977fd4239a47c9da4a8708189&amp;theme=light&amp;scroll=false&amp;center=-85.69934398467406,34.73015386670354&amp;scale=4622324.434309" allow="local-network-access; geolocation" loading="lazy">
-</iframe>
-</div>
-<p><a href="https://arcg.is/11ryO97" target="_blank">Open the interactive map in a new window</a></p>
-</section>
-<section id="what-the-physical-map-changed" class="level2">
-<h2 class="anchored" data-anchor-id="what-the-physical-map-changed">What the physical map changed</h2>
-<p>The most important lesson from the project was that <strong>a map stops behaving like a GIS layout once every symbol has to become a physical object</strong>.</p>
-<p>The transition from digital cartography to fabrication required decisions about minimum feature size, material behavior, registration, tolerances, repair strategies, and how much geographic detail could survive translation into a tactile object.</p>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="../../assets/images/projects/tornado-map/tornado-map-finished-detail.webp" class="img-fluid figure-img"></p>
-<figcaption>Oblique close-up of the finished tornado map showing engraving, stamped hexagons, string tracks, and the raised legend.</figcaption>
-</figure>
-</div>
-</section>
-<section id="final-result" class="level2">
-<h2 class="anchored" data-anchor-id="final-result">Final result</h2>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="../../assets/images/projects/tornado-map/tornado-map-final-context.webp" class="img-fluid figure-img"></p>
-<figcaption>Finished Tennessee tornado map displayed for viewing.</figcaption>
-</figure>
-</div>
-<p>The completed project combines GIS analysis and cartographic design with laser fabrication, custom tooling, hand-applied color, and string art. The digital companion map preserves access to the underlying tornado data, while the physical version emphasizes the material decisions required to turn geographic information into an object.</p>
-</section>
-<section id="tools-and-materials" class="level2">
-<h2 class="anchored" data-anchor-id="tools-and-materials">Tools and materials</h2>
-<p><strong>GIS and design</strong></p>
+<section id="technologies-and-methods" class="level2">
+<h2 class="anchored" data-anchor-id="technologies-and-methods">Technologies and Methods</h2>
 <ul>
 <li>ArcGIS Pro</li>
-<li>ArcGIS Online / Map Viewer</li>
-<li>SVG vector workflow</li>
-</ul>
-<p><strong>Fabrication</strong></p>
-<ul>
-<li>18 × 36 inch plywood map surface</li>
-<li>CO₂ laser cutter/engraver</li>
-<li>Fiber laser cutter/engraver</li>
-<li>Custom hexagon-donut stamp</li>
-<li>Clear registration jig</li>
-<li>Archival inks</li>
-<li>Pilot holes and 4D nails</li>
-<li>Red embroidery floss</li>
-<li>1/4-inch plywood replacement legend</li>
+<li>ArcGIS Online</li>
+<li>ArcGIS Survey123</li>
+<li>Web GIS applications</li>
+<li>Spatial joins</li>
+<li>ArcGIS Pro Map Series</li>
+<li>Tennessee NG911 address data</li>
+<li>US Census geography</li>
+<li>Microsoft Excel</li>
+<li>Visual Basic for Applications (VBA)</li>
+<li>Generative AI-assisted scripting</li>
+<li>Automated PDF production</li>
 </ul>
 </section>
-<section id="data-and-credits" class="level2">
-<h2 class="anchored" data-anchor-id="data-and-credits">Data and credits</h2>
-<p><strong>Tornado data:</strong> National Weather Service / Storm Prediction Center tornado-track data.<br>
-<strong>Boundary data:</strong> NHGIS.<br>
-<strong>GIS and cartographic design:</strong> Michael Campanovo.<br>
-<strong>Fabrication and fabrication problem-solving:</strong> Michael Camp0novo and Tracy Homer.</p>
+<section id="professional-competencies" class="level2">
+<h2 class="anchored" data-anchor-id="professional-competencies">Professional Competencies</h2>
+<p>This project demonstrates experience in emergency response GIS, rapid application development, stakeholder needs assessment, geospatial data integration, project management, workflow automation, public-facing communication, and continuous process improvement.</p>
 
 
 </section>

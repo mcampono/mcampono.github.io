@@ -1,20 +1,5 @@
 [
   {
-    "listing": "/teaching.html",
-    "items": [
-      "/projects/teaching/applied-gis-lab-design.html",
-      "/projects/teaching/introduction-to-uncrewed-aerial-systems.html",
-      "/projects/teaching/election-thematic-mapping.html",
-      "/projects/teaching/in-class-gis-skill-building.html",
-      "/projects/teaching/knox-urban-heat-island.html",
-      "/projects/teaching/map-projection-poster.html",
-      "/projects/teaching/public-safety-proximity-analysis.html",
-      "/projects/teaching/terrain-raster-analysis-lab-sequence.html",
-      "/projects/teaching/tn-ev-charging-stations.html",
-      "/projects/teaching/usps-dog-bite-risk.html"
-    ]
-  },
-  {
     "listing": "/mentoring.html",
     "items": [
       "/projects/mentoring/applied-student-project-mentoring.html",
@@ -23,24 +8,14 @@
     ]
   },
   {
-    "listing": "/geospatial-portfolio.html",
+    "listing": "/outreach.html",
     "items": [
-      "/projects/geospatial/tennessee-tornado-map.html",
-      "/projects/geospatial/westview-geospatial-products.html",
-      "/projects/geospatial/mega-bitess-geospatial-data-hub.html",
-      "/projects/geospatial/tga-open-data-hub.html",
-      "/projects/geospatial/choose-your-truth.html",
-      "/projects/geospatial/data-classification-in-mapping.html",
-      "/projects/geospatial/opioids-in-tennessee.html"
-    ]
-  },
-  {
-    "listing": "/community-projects.html",
-    "items": [
-      "/projects/community/westview-cemeteries.html",
-      "/projects/community/gis-in-the-community-uvita-costa-rica.html",
-      "/projects/community/rockwood-forest-lidar.html",
-      "/projects/community/uav-drone-utility-inspection.html"
+      "/projects/outreach/tnga-emr-storymaps.html",
+      "/projects/outreach/decoding-part-107.html",
+      "/projects/outreach/mega-bitess-academy.html",
+      "/projects/outreach/tga-educator-geospatial-workshops.html",
+      "/projects/outreach/mythical-cartography.html",
+      "/projects/outreach/neh-summer-2022-workshop.html"
     ]
   },
   {
@@ -83,14 +58,27 @@
     ]
   },
   {
-    "listing": "/outreach.html",
+    "listing": "/community-projects.html",
     "items": [
-      "/projects/outreach/tnga-emr-storymaps.html",
-      "/projects/outreach/decoding-part-107.html",
-      "/projects/outreach/mega-bitess-academy.html",
-      "/projects/outreach/tga-educator-geospatial-workshops.html",
-      "/projects/outreach/mythical-cartography.html",
-      "/projects/outreach/neh-summer-2022-workshop.html"
+      "/projects/community/westview-cemeteries.html",
+      "/projects/community/gis-in-the-community-uvita-costa-rica.html",
+      "/projects/community/rockwood-forest-lidar.html",
+      "/projects/community/uav-drone-utility-inspection.html"
+    ]
+  },
+  {
+    "listing": "/teaching.html",
+    "items": [
+      "/projects/teaching/applied-gis-lab-design.html",
+      "/projects/teaching/introduction-to-uncrewed-aerial-systems.html",
+      "/projects/teaching/election-thematic-mapping.html",
+      "/projects/teaching/in-class-gis-skill-building.html",
+      "/projects/teaching/knox-urban-heat-island.html",
+      "/projects/teaching/map-projection-poster.html",
+      "/projects/teaching/public-safety-proximity-analysis.html",
+      "/projects/teaching/terrain-raster-analysis-lab-sequence.html",
+      "/projects/teaching/tn-ev-charging-stations.html",
+      "/projects/teaching/usps-dog-bite-risk.html"
     ]
   },
   {
@@ -103,6 +91,18 @@
       "/projects/service/department-events-communications-infrastructure.html",
       "/projects/service/tngic-professional-service.html",
       "/projects/service/gist-program-leadership.html"
+    ]
+  },
+  {
+    "listing": "/geospatial-portfolio.html",
+    "items": [
+      "/projects/geospatial/tennessee-tornado-map.html",
+      "/projects/geospatial/westview-geospatial-products.html",
+      "/projects/geospatial/mega-bitess-geospatial-data-hub.html",
+      "/projects/geospatial/tga-open-data-hub.html",
+      "/projects/geospatial/choose-your-truth.html",
+      "/projects/geospatial/data-classification-in-mapping.html",
+      "/projects/geospatial/opioids-in-tennessee.html"
     ]
   }
 ]

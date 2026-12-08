@@ -10,22 +10,22 @@ website:
         text: Home
       - href: about.qmd
         text: About
+      - href: programs-projects.qmd
+        text: Programs & Projects
+      - href: geospatial-portfolio.qmd
+        text: Geospatial Portfolio
+      - href: community-projects.qmd
+        text: Community GIS
       - href: teaching.qmd
         text: Teaching
       - href: outreach.qmd
         text: Workshops & Outreach
-      - href: community-projects.qmd
-        text: Community GIS
-      - href: geospatial-portfolio.qmd
-        text: Geospatial Portfolio
       - href: mentoring.qmd
         text: Mentoring
       - href: service.qmd
-        text: Service
+        text: Service & Leadership
       - href: recognition.qmd
-        text: Awards & Recognition
-      - href: cv.qmd
-        text: CV / Contact
+        text: Recognition & Impact
     search: true
 
 format:

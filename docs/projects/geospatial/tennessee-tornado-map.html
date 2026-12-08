@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.38">
+<meta name="generator" content="quarto-1.10.19">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -14,10 +14,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -41,10 +44,10 @@ ul.task-list li input[type="checkbox"] {
 <script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-a0f9fd0d421825b736dc1bbcbcba2219.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-445b8638c3d06994fee0907d791121c4.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -102,6 +105,18 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">About</span></a>
   </li>  
   <li class="nav-item">
+    <a class="nav-link" href="../../programs-projects.html"> 
+<span class="menu-text">Programs &amp; Projects</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../geospatial-portfolio.html"> 
+<span class="menu-text">Geospatial Portfolio</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../community-projects.html"> 
+<span class="menu-text">Community GIS</span></a>
+  </li>  
+  <li class="nav-item">
     <a class="nav-link" href="../../teaching.html"> 
 <span class="menu-text">Teaching</span></a>
   </li>  
@@ -110,28 +125,16 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Workshops &amp; Outreach</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../../community-projects.html"> 
-<span class="menu-text">Community GIS</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../../geospatial-portfolio.html"> 
-<span class="menu-text">Geospatial Portfolio</span></a>
-  </li>  
-  <li class="nav-item">
     <a class="nav-link" href="../../mentoring.html"> 
 <span class="menu-text">Mentoring</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="../../service.html"> 
-<span class="menu-text">Service</span></a>
+<span class="menu-text">Service &amp; Leadership</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="../../recognition.html"> 
-<span class="menu-text">Awards &amp; Recognition</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../../cv.html"> 
-<span class="menu-text">CV / Contact</span></a>
+<span class="menu-text">Recognition &amp; Impact</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -149,7 +152,8 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#the-cartographic-idea" id="toc-the-cartographic-idea" class="nav-link active" data-scroll-target="#the-cartographic-idea">The cartographic idea</a></li>
+  <li><a href="#recognition" id="toc-recognition" class="nav-link active" data-scroll-target="#recognition">Recognition</a></li>
+  <li><a href="#the-cartographic-idea" id="toc-the-cartographic-idea" class="nav-link" data-scroll-target="#the-cartographic-idea">The cartographic idea</a></li>
   <li><a href="#designing-a-gis-map-for-fabrication" id="toc-designing-a-gis-map-for-fabrication" class="nav-link" data-scroll-target="#designing-a-gis-map-for-fabrication">Designing a GIS map for fabrication</a>
   <ul class="collapse">
   <li><a href="#generalizing-the-shortest-tracks" id="toc-generalizing-the-shortest-tracks" class="nav-link" data-scroll-target="#generalizing-the-shortest-tracks">Generalizing the shortest tracks</a></li>
@@ -256,6 +260,10 @@ ul.task-list li input[type="checkbox"] {
 <p>After watching my former student and Maker Extraordinaire Tracy Homer dominate the mapping contest at various TNGIC conferences over the last few years, I knew I’d never be able to match her expertise and creativity in creating physical map objects. So I did the obvious thing and asked if she’d like to work on a project together for the Fall 2026 TNGIC East Fall Forum with me. Combining Tracy’s expertise in laser engraving and my middle-school memories of making string art, this project combines both concepts to map tornado data for Tennessee as a physical mapping product. As a novice in making physical maps, there were plenty of challenges that I did not initially anticipate, but thankfully Tracy was always there with her no-fear attitude and confidence that we would find a solution.</p>
 <p>The finished map shows the frequency of recorded tornado tracks across Tennessee using stamped hexagons, while the strongest tornadoes, F/EF4 and F/EF5 events, are represented with nails and red string. I am indebted to Tracy for helping me translate what began as a digital cartographic design through an iterative experimentation process converting GIS geometry, classification, and symbology into wood, ink, metal, and thread.</p>
 <p>The project was developed collaboratively by <strong>Michael Camponovo</strong> and <strong>Tracy Homer</strong>, combining GIS/cartographic design with fabrication expertise.</p>
+<section id="recognition" class="level2">
+<h2 class="anchored" data-anchor-id="recognition">Recognition</h2>
+<p>The map received the Viewer’s Choice Award in the map gallery at the 2026 TNGIC East Fall Forum in Knoxville, Tennessee.</p>
+</section>
 <section id="the-cartographic-idea" class="level2">
 <h2 class="anchored" data-anchor-id="the-cartographic-idea">The cartographic idea</h2>
 <p>The physical map communicates two aspects of Tennessee tornado history:</p>

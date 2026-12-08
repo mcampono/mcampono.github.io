@@ -73,5 +73,5 @@ Professional organization service, program development, conference planning, out
 
 ## Recognition and Contact
 
-- [Awards & Recognition](awards.qmd)
+- [Awards & Recognition](recognition.qmd)
 - [CV / Contact](cv.qmd)
