@@ -104,5 +104,11 @@
       "/projects/geospatial/data-classification-in-mapping.html",
       "/projects/geospatial/opioids-in-tennessee.html"
     ]
+  },
+  {
+    "listing": "/programs-projects.html",
+    "items": [
+      "/projects/programs/hurricane-helene-response.html"
+    ]
   }
 ]

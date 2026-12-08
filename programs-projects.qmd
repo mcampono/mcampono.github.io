@@ -1,0 +1,48 @@
+---
+title: "Programs & Projects"
+toc: true
+listing:
+  - id: emergency-management
+    contents: "projects/programs/*.qmd"
+    type: grid
+    sort: "date desc"
+    include:
+      categories: "Emergency Management"
+  - id: data-infrastructure
+    contents: "projects/programs/*.qmd"
+    type: grid
+    sort: "date desc"
+    include:
+      categories: "Geospatial Infrastructure"
+  - id: program-leadership
+    contents: "projects/programs/*.qmd"
+    type: grid
+    sort: "date desc"
+    include:
+      categories: "Program Leadership"
+---
+
+My professional experience includes the development and management of geospatial programs, interagency initiatives, sponsored projects, and applied GIS solutions supporting government agencies, communities, research, and education.
+
+These selected projects highlight my experience in strategic planning, project management, stakeholder engagement, technical implementation, and the development of sustainable geospatial capabilities.
+
+## Emergency Management & Hazard Mitigation
+
+Geospatial initiatives supporting natural hazard mitigation, emergency preparedness, disaster response, recovery, public safety, and interagency coordination.
+
+::: {#emergency-management}
+:::
+
+## Statewide Geospatial Infrastructure & Data Management
+
+Initiatives supporting geospatial data acquisition, integration, documentation, accessibility, quality assurance, and statewide data infrastructure.
+
+::: {#data-infrastructure}
+:::
+
+## Program Development & Strategic Leadership
+
+Development and management of geospatial programs, sponsored initiatives, professional partnerships, organizational resources, and technical capacity.
+ 
+::: {#program-leadership}
+:::
