@@ -1,2 +1,6 @@
+# Quarto temporary files
 /.quarto/
 **/*.quarto_ipynb
+
+# macOS system files
+.DS_Store
