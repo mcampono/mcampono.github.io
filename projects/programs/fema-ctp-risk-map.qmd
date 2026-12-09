@@ -1,0 +1,551 @@
+---
+title: "Building New Mexico's FEMA Cooperating Technical Partners Program"
+description: "Establishment and management of a statewide, federally funded geospatial program supporting hazard mitigation, flood risk assessment, strategic planning, and interagency collaboration."
+date: 2016-06-01
+image: ../../assets/images/projects/ctp/ctp-funding-growth.webp
+categories:
+  - Program Leadership
+  - Emergency Management
+  - Hazard Mitigation
+  - Grant Management
+  - Strategic Planning
+  - Project Management
+  - Stakeholder Engagement
+  - Geospatial Infrastructure
+  - Data Governance
+toc: true
+---
+
+## Program Overview
+
+**Organization:** Earth Data Analysis Center (EDAC), University of New Mexico
+
+**Location:** Albuquerque, New Mexico
+
+**Period:** 2013–2016
+
+**Official Position:** GIS Analyst
+
+**Functional Role:** FEMA Cooperating Technical Partners (CTP) and Risk MAP Program Manager
+
+**Geographic Scope:** Statewide
+
+In 2013, I joined the Earth Data Analysis Center as a full-time GIS Analyst with the specific responsibility of establishing an active Federal Emergency Management Agency (FEMA) Cooperating Technical Partners program for New Mexico.
+
+Prior to this appointment, I worked at EDAC as a graduate research assistant supporting the New Mexico Experimental Program to Stimulate Competitive Research (EPSCoR) and the Resource Geographic Information System (RGIS). This experience provided a foundation in geospatial data management, metadata development, stakeholder engagement, and statewide geospatial infrastructure.
+
+At the time of my full-time appointment, New Mexico was not actively utilizing available CTP funding to address many of its statewide flood risk assessment and hazard mitigation needs.
+
+My responsibility was to develop the strategic direction, organizational capacity, funding proposals, and professional partnerships necessary to access these resources and translate them into meaningful benefits for communities across New Mexico.
+
+Over the following three years, the program evolved from initial business planning into a portfolio of concurrent funded initiatives supporting watershed risk assessment, statewide hazard mitigation, LiDAR acquisition, geospatial data development, community engagement, and public risk communication.
+
+## Program at a Glance
+
+| Metric | Scope |
+|---|---|
+| Program management period | 2013–2016 |
+| Documented funding cycles | 2012–2017 |
+| Geographic coverage | Statewide |
+| Documented CTP and related hazard mitigation awards | $1,091,000 |
+| Documented grants and contracts | 11 |
+| Dedicated undergraduate employees | At least 2 |
+| Professional staff participation | Nearly the entire EDAC team, at varying levels of effort |
+| Primary funding and agency partners | FEMA, New Mexico DHSEM, USACE |
+
+*Funding totals represent documented institutional grants and contracts associated with the CTP program and related hazard mitigation initiatives. They include funding periods that began before or extended beyond my full-time employment at EDAC.*
+
+## The Organizational Challenge
+
+Establishing an active CTP program required substantially more than developing geospatial products.
+
+New Mexico needed an organizational framework through which statewide hazard mitigation priorities could be identified, communicated to FEMA, translated into funded projects, and implemented in coordination with government agencies and local communities.
+
+My responsibilities included:
+
+- Developing the program's strategic direction and five-year business plans.
+- Identifying statewide hazard mitigation and geospatial data needs.
+- Establishing relationships with federal, state, local, and tribal stakeholders.
+- Researching and developing grant proposals.
+- Coordinating professional GIS staff and undergraduate employees.
+- Managing concurrent project schedules and deliverables.
+- Supporting financial management and grant administration.
+- Ensuring compliance with applicable FEMA procedural and technical requirements.
+- Communicating program progress to funding agencies and professional organizations.
+- Establishing processes for the dissemination of project results.
+
+The objective was to create a sustainable statewide program capable of addressing existing needs while developing the organizational capacity to undertake increasingly complex projects.
+
+## Strategic Planning and Program Development
+
+### Five-Year Business Plans
+
+I organized and authored the program's five-year business plans, developing them through consultation with:
+
+- New Mexico State Hazard Mitigation Officer.
+- New Mexico State Floodplain Manager.
+- State emergency management leadership.
+- New Mexico Floodplain Managers Association leadership.
+- EDAC leadership and technical personnel.
+- FEMA Region VI representatives.
+
+The New Mexico State Hazard Mitigation Plan served as a foundational document for identifying unmet needs and establishing strategic priorities.
+
+Rather than treating the mitigation plan solely as a reporting document, I used its identified needs to guide the development of funding proposals, geospatial data acquisition, technical projects, and community outreach initiatives.
+
+This approach helped translate statewide policy and planning objectives into funded and actionable projects.
+
+### Risk-Based Prioritization
+
+Working with EDAC personnel and interagency partners, I helped develop a risk-based framework for evaluating and prioritizing New Mexico's HUC-8 watersheds.
+
+The New Mexico Multi-Hazard Risk Portfolio provided a consistent geographic framework for evaluating relative hazard risk and identifying priority areas for additional assessment, data acquisition, and mitigation activities.
+
+This approach helped establish a defensible basis for communicating statewide priorities to FEMA and allocating available resources.
+
+![Conceptual framework illustrating the strategic planning, funding, implementation, quality assurance, and reporting processes used to manage the New Mexico CTP program.](../../assets/images/projects/ctp/ctp-management-framework.webp){width="85%"}
+
+## Grant Development and Financial Management
+
+### Research and Proposal Development
+
+I served as the lead grant writer for New Mexico's FEMA CTP program during my full-time employment at EDAC.
+
+My responsibilities included identifying funding opportunities, researching project needs, developing scopes of work, estimating budgets, defining technical deliverables, establishing project schedules, and preparing funding proposals.
+
+I worked directly with FEMA Region VI to communicate New Mexico's mitigation needs, explain the program's risk-based prioritization approach, and identify opportunities to secure funding for future initiatives.
+
+I also contributed to the development of related hazard mitigation funding proposals involving the New Mexico Department of Homeland Security and Emergency Management (DHSEM) and the U.S. Army Corps of Engineers (USACE).
+
+### Funding Portfolio
+
+The following documented grants and contracts illustrate the growth and diversification of the program and related hazard mitigation initiatives.
+
+| Funding Period | Funding Organization | Project | Award |
+|---|---|---|---:|
+| 2012–2013 | NM DHSEM | CTP Program Management and Business Plan | $50,000 |
+| 2013–2014 | NM DHSEM | CTP Program Management Update and Community Outreach | $50,000 |
+| 2013–2014 | NM DHSEM | Rio Hondo Watershed Risk Assessment | $75,000 |
+| 2014–2015 | FEMA | CTP Program Management and Multi-Hazard Risk Portfolio Phase I | $150,000 |
+| 2015–2016 | FEMA | CTP Program Management, Community Outreach, and Multi-Hazard Risk Portfolio Phase II | $150,000 |
+| 2015–2016 | FEMA | Rio Hondo Watershed Base Level Engineering | $231,000 |
+| 2015–2016 | FEMA | Animas Watershed Risk Assessment | $75,000 |
+| 2015–2016 | FEMA | LiDAR Feature Extraction Pilot Project | $100,000 |
+| 2015–2016 | USACE | Flood Risk Management Statewide Structure Digitization | $100,000 |
+| 2015–2016 | USACE | Low Water Crossing Geospatial Analysis and Ranking | $90,000 |
+| 2016–2017 | NM DHSEM | Landslide and Hazardous Soils Geospatial Data Inventory | $20,000 |
+| | | **Total Documented Awards** | **$1,091,000** |
+
+The funding portfolio illustrates the transition from initial business planning and community outreach to multiple concurrent initiatives involving risk assessment, engineering, geospatial data acquisition, and statewide hazard mitigation.
+
+![Growth of documented New Mexico CTP and related hazard mitigation funding across successive funding cycles.](../../assets/images/projects/ctp/ctp-funding-growth.webp){width="100%"}
+
+*Award values are grouped by their documented funding periods and do not represent annual expenditures or the program's complete operating budget. The final funding cycle extended beyond my tenure at EDAC.*
+
+### Financial Administration and Reporting
+
+I worked with EDAC's business manager, accounting personnel, and directors to monitor project expenditures, remaining funds, and financial requirements.
+
+My responsibilities included:
+
+- Developing project budgets and resource estimates.
+- Coordinating financial monitoring with administrative personnel.
+- Reviewing project progress relative to available funding.
+- Preparing and submitting budget modifications when necessary.
+- Preparing required program and project reports for FEMA.
+- Documenting project deliverables and accomplishments.
+
+The growth of the funding portfolio also supported salaries and benefits for multiple EDAC employees, contributing to the financial sustainability and organizational capacity of the center.
+
+## Personnel and Technical Team Leadership
+
+As the program expanded, nearly the entire EDAC team contributed to CTP-related projects at varying levels of effort.
+
+Some professional employees worked almost exclusively on CTP initiatives, while others provided specialized technical expertise or contributed a portion of their time to individual projects.
+
+At least two undergraduate employees worked exclusively on CTP projects during my tenure.
+
+My personnel and project leadership responsibilities included:
+
+- Participating in hiring committees for undergraduate employees and professional staff.
+- Coordinating project teams and allocating responsibilities.
+- Establishing tasks, schedules, milestones, and deliverables.
+- Monitoring project progress across concurrent initiatives.
+- Identifying applicable technical guidance and documentation.
+- Resolving project requirements and implementation questions.
+- Reviewing technical products and final deliverables.
+- Developing specialized workflows where needed.
+
+An important component of my approach was recognizing and utilizing the specialized expertise of EDAC personnel.
+
+Rather than attempting to personally perform every technical task, I coordinated the work of GIS professionals and student employees, ensuring that their expertise was aligned with project requirements, organizational priorities, funding commitments, and delivery schedules.
+
+Several undergraduate employees subsequently transitioned into full-time professional positions at EDAC, illustrating the workforce development benefits associated with the program.
+
+## Watershed Discovery and Stakeholder Engagement
+
+### Rio Hondo Watershed Discovery
+
+The Rio Hondo Watershed Discovery initiative was the first Discovery project conducted by the New Mexico CTP program.
+
+The project provided an opportunity to implement FEMA's Discovery process while establishing a framework for subsequent watershed-level risk assessment and mitigation planning.
+
+| Project Characteristic | Description |
+|---|---|
+| Watershed | Rio Hondo |
+| HUC-8 identifier | 13060008 |
+| Geographic area | Approximately 1,662 square miles |
+| Counties | Chaves, Lincoln, and Otero |
+| Communities and jurisdictions | Roswell, Ruidoso, Ruidoso Downs, Capitan, and Mescalero Apache Reservation |
+| Discovery meetings | September 2014 |
+| Follow-up meetings | March 2015 |
+| Subsequent Base Level Engineering award | $231,000 |
+
+![Original Rio Hondo Watershed locator map illustrating the watershed boundary, participating jurisdictions, communities, and major geographic features.](../../assets/images/projects/ctp/rio-hondo-locator.webp){width="100%"}
+
+### Procedural Compliance and Meeting Preparation
+
+I was responsible for organizing and facilitating the Discovery process, including stakeholder identification, required notifications, meeting preparation, and documentation.
+
+The process required adherence to applicable FEMA procedural guidance, including advance stakeholder communication, meeting advertisements, invitations, preparation of supporting materials, and documentation of community feedback.
+
+Stakeholder engagement included representatives from:
+
+- Federal and state agencies.
+- County and municipal governments.
+- Tribal governments.
+- Local floodplain managers.
+- Emergency management personnel.
+- Elected officials.
+- Nonprofit and community organizations.
+- Other organizations involved in natural hazard mitigation.
+
+I coordinated the preparation of maps, reports, presentations, and technical materials used during the Discovery meetings.
+
+Copies of relevant maps and reports were provided to local floodplain managers to support their ongoing planning activities.
+
+![Original Discovery meeting presentation slide illustrating the organization of stakeholder engagement into topical discussion stations.](../../assets/images/projects/ctp/rio-hondo-discovery-presentation.webp){width="95%"}
+
+### Participatory GIS and Community Needs Assessment
+
+A key component of the Discovery process involved documenting local knowledge about hazard conditions and mitigation needs.
+
+During stakeholder meetings, participants identified specific geographic locations and associated concerns using coded stickers placed on printed maps.
+
+The codes connected each location with corresponding written comments, allowing participants to communicate geographically specific information without needing to operate GIS software.
+
+Following the meetings, the temporary map annotations were converted into GIS data, and stakeholder comments were transcribed and organized into formal project documentation.
+
+I was responsible for coordinating the documentation of these concerns and translating the information into potential mitigation projects for consideration by local stakeholders.
+
+The local stakeholders retained responsibility for determining their preferred priorities.
+
+The final documentation connected identified needs with relevant locations, potential community benefits, FEMA program metrics, evaluation categories, and associated community comments or planning documents.
+
+![Excerpt from the final Rio Hondo Discovery Report illustrating the evaluation and documentation of identified mitigation needs, potential community benefits, and connections to stakeholder comments and existing hazard mitigation plans.](../../assets/images/projects/ctp/rio-hondo-discovery-comments.webp){width="100%"}
+
+This approach established a connection between community knowledge, geospatial information, formal mitigation planning, and potential funding opportunities.
+
+### Identifying Geospatial Data Deficiencies
+
+The Discovery process also helped identify deficiencies in available geospatial data.
+
+At the time of the study, approximately 3.5% of the Rio Hondo Watershed had LiDAR coverage.
+
+High-quality elevation data represented an important prerequisite for developing additional flood risk assessment products, including flood depth grids and other non-regulatory risk information.
+
+I worked with FEMA Region VI and statewide geospatial partners to communicate these needs and support the acquisition of additional elevation data.
+
+![Historical September 2014 LiDAR availability map illustrating the limited elevation data coverage within the Rio Hondo Watershed at the time of the Discovery project.](../../assets/images/projects/ctp/rio-hondo-lidar-availability.webp){width="100%"}
+
+### Final Reporting and Deliverables
+
+I authored the final Discovery reports and coordinated the preparation of the required project deliverables.
+
+These included:
+
+- Watershed background reports.
+- Stakeholder engagement documentation.
+- Community concerns and mitigation needs.
+- Geospatial datasets.
+- Maps and technical exhibits.
+- Recommended mitigation activities.
+- FEMA-standard geodatabase deliverables.
+- Supporting metadata.
+
+![Cover of the final Rio Hondo Watershed Discovery Report, dated March 31, 2015.](../../assets/images/projects/ctp/rio-hondo-discovery-report.webp){width="45%"}
+
+The original project archive remains publicly accessible and contains extensive documentation, including reports, presentations, maps, and supporting technical resources.
+
+[Explore the complete Rio Hondo Watershed Discovery project archive](https://nmflood.org/?page_id=342)
+
+## Technical Standards, Quality Assurance, and Data Governance
+
+CTP program deliverables were required to conform to applicable FEMA technical standards and data specifications.
+
+Although EDAC was not responsible for establishing regulatory floodplain designations, the program produced and supported geospatial data and non-regulatory products used for hazard assessment, public communication, and mitigation planning.
+
+My responsibilities included:
+
+- Identifying applicable FEMA technical guidance and specifications.
+- Coordinating internal quality assurance and quality control procedures.
+- Reviewing technical deliverables produced by staff and undergraduate employees.
+- Preparing final geodatabases using required FEMA data structures.
+- Developing metadata for geospatial datasets submitted to FEMA.
+- Coordinating the delivery of project documentation and geospatial products.
+- Supporting the distribution of appropriate datasets through the New Mexico RGIS geospatial clearinghouse.
+
+This work required an understanding of the distinction between regulatory and non-regulatory flood risk products, applicable geospatial data standards, and the operational needs of floodplain managers and emergency management personnel.
+
+My earlier experience supporting EPSCoR and RGIS provided a foundation for incorporating documentation, metadata, data accessibility, and long-term usability into program deliverables.
+
+## Selected Program Initiatives
+
+### Sierra County Non-Regulatory Flood Mapping
+
+Early in the CTP program, Sierra County had access to historical hand-drawn floodplain maps but lacked comparable digital geospatial resources for local planning.
+
+Our team georeferenced and digitized these historical maps to create digital, non-regulatory flood information.
+
+The resulting geospatial resources were made accessible through an online mapping application, providing local officials with a starting point for flood risk communication and planning.
+
+These products were explicitly non-regulatory and were not intended to replace official FEMA floodplain designations.
+
+The initiative also served as an early demonstration of the potential benefits of New Mexico's CTP program.
+
+### NMFlood.org
+
+I designed and developed the NMFlood.org website as a centralized resource for communicating CTP program activities, flood risk information, technical resources, and project deliverables.
+
+The website supported the dissemination of information to floodplain managers, emergency management personnel, government agencies, and other stakeholders.
+
+It provided a platform for making technical information and project documentation more accessible beyond the immediate project team.
+
+[Explore NMFlood.org](https://nmflood.org/)
+
+### New Mexico Multi-Hazard Risk Portfolio
+
+I initiated the development of the New Mexico Multi-Hazard Risk Portfolio after learning about a related approach from another state's CTP representatives during FEMA training in Emmitsburg, Maryland.
+
+Recognizing its potential application to New Mexico, I adapted the concept to support statewide hazard assessment and risk-based prioritization.
+
+I researched and authored funding proposals supporting the initial flood hazard portfolio and its subsequent expansion to wildfire hazards.
+
+During my tenure, I contributed to the development of the flood hazard portfolio, including the creation of automated workflows that integrated geospatial data, tabular information, and standardized watershed-level reporting.
+
+The wildfire expansion was funded during this period but implemented following my departure.
+
+Subsequent published editions of the Multi-Hazard Risk Portfolio acknowledge my role in initiating the statewide program in 2015.
+
+[View the published acknowledgment in the September 2018 report](https://nmflood.org/wp-content/uploads/2015/10/mhrp-flood-fire-landslide.pdf#page=2)
+
+### Statewide LiDAR Acquisition and 3DEP Coordination
+
+I worked with New Mexico's Geographic Information Officer, statewide 3D Elevation Program (3DEP) partners, and FEMA Region VI to identify priority LiDAR acquisition areas.
+
+These efforts helped align statewide geospatial infrastructure needs with FEMA Risk MAP funding opportunities.
+
+My responsibilities included:
+
+- Participating in statewide elevation data planning.
+- Identifying priority acquisition areas with technical and agency partners.
+- Communicating elevation data deficiencies affecting hazard assessment.
+- Researching and developing funding proposals.
+- Supporting the acquisition of high-quality elevation data.
+
+The collaboration helped secure funding for LiDAR acquisition, supporting both immediate flood risk assessment needs and broader statewide geospatial infrastructure objectives.
+
+The LiDAR acquisition was funded and flown during my involvement, with subsequent data processing and delivery extending beyond the period of my direct participation.
+
+### Animas Watershed Risk Assessment
+
+I authored the funding proposal for the Animas Watershed Risk Assessment.
+
+The watershed was selected in part because of its identified risk and the opportunity to utilize remaining available FEMA LiDAR acquisition funding.
+
+This initiative illustrates the importance of aligning technically justified project priorities with available funding and practical acquisition constraints.
+
+### Landslide and Hazardous Soils Inventory
+
+The New Mexico State Hazard Mitigation Plan identified deficiencies in available landslide and hazardous soils information.
+
+I researched and authored a funding proposal to support the development of a geospatial inventory through the conversion of historical geological information into digital resources.
+
+The initiative was funded for the 2016–2017 period, with technical implementation occurring after my departure from EDAC.
+
+### Turn Around Don't Drown
+
+Through collaboration with the New Mexico Floodplain Managers Association, USACE, Silver Jackets, and other agency partners, I supported funding development and public outreach associated with the statewide Turn Around Don't Drown initiative.
+
+The initiative sought to improve public awareness of flash flooding and the hazards associated with low-water crossings.
+
+Related geospatial storytelling efforts helped communicate flood safety information to communities, local officials, and the general public.
+
+[Explore the New Mexico Turn Around Don't Drown initiative](https://nmfma.org/content.aspx?club_id=920799&module_id=166648&page_id=22)
+
+## Interagency Partnerships
+
+The program depended on sustained collaboration among organizations with different missions, technical capabilities, funding mechanisms, and operational responsibilities.
+
+I worked with representatives from federal agencies, state agencies, local and tribal governments, academic institutions, and professional organizations to identify common priorities and develop collaborative solutions.
+
+![Conceptual representation of the federal, state, local, tribal, academic, and professional partnerships supporting the New Mexico CTP program.](../../assets/images/projects/ctp/ctp-partnerships.webp){width="100%"}
+
+Key organizational relationships included:
+
+### Federal Partners
+
+- FEMA Region VI.
+- U.S. Army Corps of Engineers.
+- U.S. Geological Survey.
+- National Weather Service.
+- New Mexico Silver Jackets interagency team.
+
+### State Partners
+
+- New Mexico Department of Homeland Security and Emergency Management.
+- New Mexico State Floodplain Manager.
+- New Mexico State Hazard Mitigation Officer.
+- State emergency management personnel.
+- New Mexico Geographic Information Officer.
+- New Mexico Geospatial Advisory Committee.
+- New Mexico Bureau of Geology and Mineral Resources.
+- Statewide 3DEP partners.
+
+### Local, Tribal, and Professional Partners
+
+- County and municipal governments.
+- Tribal governments.
+- Local floodplain managers.
+- Local emergency management personnel.
+- New Mexico Floodplain Managers Association.
+- New Mexico Geographic Information Council.
+- New Mexico Association of Counties.
+- Professional surveying and engineering organizations.
+
+These relationships supported project development, funding coordination, technical implementation, stakeholder engagement, and the distribution of geospatial information.
+
+## Professional Development and Knowledge Sharing
+
+### Floodplain Management Certification and FEMA Training
+
+Upon assuming responsibility for the CTP program, I developed specialized knowledge of floodplain management, FEMA Risk MAP requirements, federal geospatial data standards, and hazard mitigation planning.
+
+Early in my tenure, I earned the Certified Floodplain Manager (CFM) credential and participated in recurring FEMA training activities at the Emergency Management Institute in Emmitsburg, Maryland.
+
+I also attended meetings and workshops associated with FEMA Region VI in Denton, Texas.
+
+These activities provided opportunities to learn program requirements, exchange experiences with other CTP organizations, identify successful practices, and communicate New Mexico's program needs and accomplishments.
+
+*The Certified Floodplain Manager credential was held during this period and is not currently active.*
+
+### Selected FEMA Presentations
+
+| Date | Presentation | Audience |
+|---|---|---|
+| August 2013 | Sierra County Online Flood Mapping Tool | FEMA EMI Special Topics Course, Emmitsburg, MD |
+| January 2015 | Five-Year Business Plan Update | FEMA Region VI CTP, Denton, TX |
+| February 2015 | Esri Story Maps for Public Outreach | FEMA CTP Special Topics Course, Emmitsburg, MD |
+| February 2015 | Statewide Hazard Risk Portfolio | FEMA CTP Special Topics Course, Emmitsburg, MD |
+| October 2015 | New Mexico Multi-Hazard Risk Portfolio | FEMA CTP Community of Practice Workshop |
+| January 2016 | New Mexico Multi-Hazard Risk Portfolio | FEMA Region VI CTP Workshop |
+| January 2016 | Community Engagement Best Practices | FEMA Region VI CTP Workshop Panel Discussion |
+
+### Statewide and Interagency Communication
+
+Throughout my tenure, I regularly provided program updates and technical presentations to stakeholders and professional organizations.
+
+These included:
+
+- New Mexico Floodplain Managers Association workshops.
+- New Mexico Geographic Information Council conferences.
+- New Mexico Silver Jackets meetings.
+- New Mexico Geospatial Advisory Committee meetings.
+- National Weather Service personnel.
+- U.S. Geological Survey personnel.
+- New Mexico Association of Counties GIS Affiliate.
+- New Mexico Professional Surveyors.
+- Southwestern Indian Polytechnic Institute.
+- California Silver Jackets.
+
+I also participated in a national Silver Jackets meeting in Massachusetts with representatives from New Mexico's floodplain management and USACE communities.
+
+These activities provided opportunities to communicate program progress, share technical approaches, identify partnership opportunities, and learn from comparable initiatives in other states.
+
+## Public Outreach and Risk Communication
+
+Public engagement was an important component of the CTP program.
+
+In addition to developing web mapping applications and technical reports, I participated in public outreach activities designed to improve understanding of natural hazards and mitigation strategies.
+
+These activities included:
+
+- Development of public-facing StoryMaps.
+- Community education through the Turn Around Don't Drown initiative.
+- Use of an interactive floodplain simulator to demonstrate the effects of development and land use on flooding.
+- Education about the relationship between wildfire and subsequent flood risk.
+- Surveys and discussions with local floodplain managers and elected officials to identify training needs.
+- Presentations to professional organizations and government stakeholders.
+
+Our use of geospatial storytelling generated interest from other CTP organizations and Silver Jackets teams seeking effective approaches to public risk communication.
+
+## Program Outcomes and Legacy
+
+During my tenure, the New Mexico CTP program progressed from initial business planning into an active statewide program supporting multiple concurrent funded initiatives.
+
+Key accomplishments included:
+
+- Established the organizational and strategic framework for an active New Mexico CTP program.
+- Developed five-year business plans aligned with statewide hazard mitigation priorities.
+- Researched and authored funding proposals supporting a growing portfolio of geospatial and hazard mitigation initiatives.
+- Coordinated professional GIS staff and undergraduate employees across multiple projects.
+- Supported organizational capacity through grant-funded personnel resources.
+- Organized and facilitated New Mexico's first CTP Watershed Discovery project.
+- Initiated the New Mexico Multi-Hazard Risk Portfolio.
+- Secured funding supporting additional statewide LiDAR acquisition.
+- Developed NMFlood.org as a platform for project documentation and public outreach.
+- Established collaborative relationships across federal, state, local, tribal, academic, and professional organizations.
+- Developed processes for technical quality assurance, metadata development, and geospatial data delivery.
+- Represented New Mexico's CTP program at regional and national meetings.
+
+Upon leaving EDAC in 2016, I transferred program documentation, workflows, and supporting materials to the remaining team.
+
+I also continued providing remote technical support for several months following my departure to facilitate program continuity.
+
+The subsequent continuation of initiatives such as the Multi-Hazard Risk Portfolio illustrates the value of establishing sustainable organizational processes, partnerships, and technical capabilities rather than focusing exclusively on individual project deliverables.
+
+## External Recognition and Supporting Documentation
+
+In April 2016, I received the Grant Pinkerton Service Award from the New Mexico Floodplain Managers Association in recognition of outstanding service and leadership supporting floodplain management in New Mexico.
+
+Projects associated with this period of my career have also been documented in publications from FEMA, USACE, Esri, the Association of State Floodplain Managers, and other professional organizations.
+
+Selected supporting resources include:
+
+- [FEMA Cooperating Technical Partners Program](https://www.fema.gov/flood-maps/cooperating-technical-partners)
+- [FEMA Risk MAP Guidelines and Standards](https://www.fema.gov/flood-maps/guidance-partners/guidelines-standards)
+- [NMFlood.org](https://nmflood.org/)
+- [Rio Hondo Watershed Discovery Project Archive](https://nmflood.org/?page_id=342)
+- [New Mexico Multi-Hazard Risk Portfolio — September 2018](https://nmflood.org/wp-content/uploads/2015/10/mhrp-flood-fire-landslide.pdf)
+- [USACE Silver Jackets Program](https://silverjackets.nfrmp.us/)
+- [Additional awards, publications, and external project recognition](../../recognition.qmd)
+
+## Professional Competencies
+
+This program demonstrates experience in:
+
+- Statewide geospatial program development and management.
+- Strategic planning and organizational needs assessment.
+- Grant research, proposal development, and financial administration.
+- Resource allocation and risk-based prioritization.
+- Leadership of multidisciplinary technical personnel.
+- Personnel recruitment and workforce development.
+- Concurrent project management.
+- Federal procedural and technical compliance.
+- Geospatial data governance and quality assurance.
+- Metadata development and standardized data delivery.
+- Interagency collaboration.
+- Local and tribal stakeholder engagement.
+- Public communication and professional training.
+- Organizational capacity building.
+- Program continuity and knowledge transfer.
