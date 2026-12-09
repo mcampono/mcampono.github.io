@@ -1120,6 +1120,160 @@
     "text": "Teaching Significance\nThis lab sequence reflects my approach to teaching GIS as a connected analytical workflow. Students do not simply run terrain tools in isolation. They first create meaningful terrain products from elevation data, then use those products as inputs for a second analysis.\nThe sequence helps students understand that raster analysis often involves transforming, reclassifying, and combining layers to answer a spatial question. It also gives students a practical introduction to suitability analysis by connecting slope, aspect, visibility, and raster calculator workflows to a realistic campus sustainability scenario.\nBy the end of the two-part lab, students have practiced both the technical mechanics of raster GIS and the larger analytical process of turning elevation data into evidence for a planning recommendation."
   },
   {
+    "objectID": "projects/programs/hurricane-helene-response.html",
+    "href": "projects/programs/hurricane-helene-response.html",
+    "title": "Hurricane Helene: Rapid Geospatial Support for Disaster Response",
+    "section": "",
+    "text": "Location: Cocke County, Tennessee\nDate: October 3–4, 2024\nRole: GIS Project Lead and Technical Developer\nOrganization: University of Tennessee, Knoxville\nFollowing Hurricane Helene, local stakeholders in Cocke County requested urgent geospatial assistance to communicate the locations of emergency supply distribution centers and support volunteer-led door-to-door searches for potentially unaccounted-for residents.\nWithin approximately 24 hours of receiving the request, I developed two complementary geospatial solutions supporting relief distribution and field search operations."
+  },
+  {
+    "objectID": "projects/programs/hurricane-helene-response.html#project-overview",
+    "href": "projects/programs/hurricane-helene-response.html#project-overview",
+    "title": "Hurricane Helene: Rapid Geospatial Support for Disaster Response",
+    "section": "",
+    "text": "Location: Cocke County, Tennessee\nDate: October 3–4, 2024\nRole: GIS Project Lead and Technical Developer\nOrganization: University of Tennessee, Knoxville\nFollowing Hurricane Helene, local stakeholders in Cocke County requested urgent geospatial assistance to communicate the locations of emergency supply distribution centers and support volunteer-led door-to-door searches for potentially unaccounted-for residents.\nWithin approximately 24 hours of receiving the request, I developed two complementary geospatial solutions supporting relief distribution and field search operations."
+  },
+  {
+    "objectID": "projects/programs/hurricane-helene-response.html#project-at-a-glance",
+    "href": "projects/programs/hurricane-helene-response.html#project-at-a-glance",
+    "title": "Hurricane Helene: Rapid Geospatial Support for Disaster Response",
+    "section": "Project at a Glance",
+    "text": "Project at a Glance\n\n\n\nMetric\nScope\n\n\n\n\nInitial development time\nApproximately 24 hours\n\n\nAddress records processed\nApproximately 30,000\n\n\nGeographic search units\n1,392 Census blocks\n\n\nAddress inventory PDFs produced\n1,392\n\n\nIndividual map PDFs produced\n1,392\n\n\nTotal PDF deliverables\n2,784\n\n\nPrimary GIS solutions\n2\n\n\n\n\n\n\nGeospatial workflow and operational deliverables developed in response to Hurricane Helene."
+  },
+  {
+    "objectID": "projects/programs/hurricane-helene-response.html#emergency-supply-distribution-centers",
+    "href": "projects/programs/hurricane-helene-response.html#emergency-supply-distribution-centers",
+    "title": "Hurricane Helene: Rapid Geospatial Support for Disaster Response",
+    "section": "Emergency Supply Distribution Centers",
+    "text": "Emergency Supply Distribution Centers\n\nProblem\nInformation about emergency supply distribution centers was initially available through photographs and screenshots. Local stakeholders needed an accessible mapping application and a mechanism for adding new distribution centers as they became operational.\n\n\n\nInteractive web mapping application developed to communicate the locations of emergency supply distribution centers in Cocke County.\n\n\n\n\n\nArcGIS Survey123 form developed to collect information about additional emergency supply distribution centers.\n\n\n\n\nSolution\nI developed an ArcGIS Survey123 data collection workflow and associated web mapping application to communicate distribution center locations.\nThe workflow included:\n\nConversion of existing photographs and screenshots into a standardized geospatial dataset.\nA Survey123 form allowing local stakeholders to submit additional distribution center locations.\nVerification attributes and a last-verified date to support information quality and currency.\nAn interactive web mapping application.\nQR codes facilitating access to the application and data collection form.\n\nRather than developing a static map, this approach provided a mechanism through which local stakeholders could maintain and update the information."
+  },
+  {
+    "objectID": "projects/programs/hurricane-helene-response.html#door-to-door-search-operations",
+    "href": "projects/programs/hurricane-helene-response.html#door-to-door-search-operations",
+    "title": "Hurricane Helene: Rapid Geospatial Support for Disaster Response",
+    "section": "Door-to-Door Search Operations",
+    "text": "Door-to-Door Search Operations\n\nProblem\nLocal volunteers were concerned about residents who might not have been reported missing, including elderly individuals living alone. They needed a systematic geographic framework for conducting door-to-door searches throughout Cocke County.\n\n\nSolution\nI integrated approximately 30,000 Tennessee Next Generation 911 (NG911) address records with 1,392 US Census blocks using a spatial join.\nThe 15-digit Census geographic identifier (GEOID) provided a common identifier connecting interactive mapping applications, printable address inventories, and individual block-level maps.\n\n\nTechnical Implementation\n\nIntegrated countywide NG911 address data with US Census block boundaries.\nSummarized address records by Census block.\nDeveloped an interactive mapping application allowing users to isolate individual blocks by GEOID.\nUsed generative AI-assisted VBA development to automate the production of PDF address inventories from Microsoft Excel.\nDeveloped an ArcGIS Pro map series to generate individual printable maps for each Census block.\nOrganized resources into shared folders for distribution.\n\nThe automated workflows produced 2,784 individual PDF deliverables, consisting of 1,392 address inventories and 1,392 corresponding Census block maps. Each pair of documents was linked through its unique Census GEOID, providing a standardized geographic framework for organizing countywide search operations.\nThe combination of digital and printable resources was intended to accommodate varying levels of technical expertise, equipment availability, and internet connectivity.\n\n\n\nExample of an individual Census block map generated using ArcGIS Pro Map Series to support door-to-door search operations.\n\n\n\n\n\nExample of an automatically generated block-level address inventory, with residential address information redacted for public presentation."
+  },
+  {
+    "objectID": "projects/programs/hurricane-helene-response.html#stakeholder-coordination",
+    "href": "projects/programs/hurricane-helene-response.html#stakeholder-coordination",
+    "title": "Hurricane Helene: Rapid Geospatial Support for Disaster Response",
+    "section": "Stakeholder Coordination",
+    "text": "Stakeholder Coordination\nThe original request was forwarded to me by a colleague on October 3, 2024.\nI communicated the initial solutions and resources to the requesting stakeholder and provided updates to representatives of the East Tennessee Development District (ETDD) and Tennessee Strategic Technology Solutions (TN-STS).\nThis communication provided an opportunity to share resources and identify potential improvements for future emergency response initiatives."
+  },
+  {
+    "objectID": "projects/programs/hurricane-helene-response.html#lessons-learned",
+    "href": "projects/programs/hurricane-helene-response.html#lessons-learned",
+    "title": "Hurricane Helene: Rapid Geospatial Support for Disaster Response",
+    "section": "Lessons Learned",
+    "text": "Lessons Learned\nDuring project development, I identified several opportunities for improving similar workflows in future emergency response operations:\n\nIncorporate Census tract and block group identifiers to improve geographic navigation.\nDevelop hierarchical locator maps for personnel unfamiliar with Census geography.\nEvaluate georeferenced PDF exports for use with offline mobile mapping applications.\nConsider field equipment, connectivity, and printing limitations.\nFurther automate the production of standardized emergency response resources.\nEstablish processes for verifying and updating relief distribution center information.\n\nThese observations highlighted the potential for developing repeatable GIS workflows that could be adapted to future emergency response situations."
+  },
+  {
+    "objectID": "projects/programs/hurricane-helene-response.html#project-outcomes",
+    "href": "projects/programs/hurricane-helene-response.html#project-outcomes",
+    "title": "Hurricane Helene: Rapid Geospatial Support for Disaster Response",
+    "section": "Project Outcomes",
+    "text": "Project Outcomes\n\nDeveloped initial GIS solutions within approximately 24 hours.\nEstablished two complementary emergency response workflows.\nIntegrated approximately 30,000 address records with 1,392 geographic search units.\nSuccessfully automated the production of 2,784 individual PDF deliverables supporting countywide search operations.- Received positive initial feedback from the requesting stakeholder.\nIdentified opportunities for future workflow standardization and automation.\n\nThe extent of subsequent field deployment and operational outcomes has not been independently verified."
+  },
+  {
+    "objectID": "projects/programs/hurricane-helene-response.html#technologies-and-methods",
+    "href": "projects/programs/hurricane-helene-response.html#technologies-and-methods",
+    "title": "Hurricane Helene: Rapid Geospatial Support for Disaster Response",
+    "section": "Technologies and Methods",
+    "text": "Technologies and Methods\n\nArcGIS Pro\nArcGIS Online\nArcGIS Survey123\nWeb GIS applications\nSpatial joins\nArcGIS Pro Map Series\nTennessee NG911 address data\nUS Census geography\nMicrosoft Excel\nVisual Basic for Applications (VBA)\nGenerative AI-assisted scripting\nAutomated PDF production"
+  },
+  {
+    "objectID": "projects/programs/hurricane-helene-response.html#professional-competencies",
+    "href": "projects/programs/hurricane-helene-response.html#professional-competencies",
+    "title": "Hurricane Helene: Rapid Geospatial Support for Disaster Response",
+    "section": "Professional Competencies",
+    "text": "Professional Competencies\nThis project demonstrates experience in emergency response GIS, rapid application development, stakeholder needs assessment, geospatial data integration, project management, workflow automation, public-facing communication, and continuous process improvement."
+  },
+  {
+    "objectID": "community-projects.html",
+    "href": "community-projects.html",
+    "title": "Community GIS Projects",
+    "section": "",
+    "text": "My community-engaged GIS work focuses on using geospatial tools to support partner organizations, public-facing projects, applied research, and student learning. These projects often combine mapping, spatial analysis, UAV data collection, remote sensing, cartography, and communication with real-world questions and community needs.\nMany of these projects also serve as learning opportunities for students. They provide a way to connect technical GIS skills with professional expectations, partner communication, project management, data limitations, and public-facing deliverables."
+  },
+  {
+    "objectID": "community-projects.html#project-areas",
+    "href": "community-projects.html#project-areas",
+    "title": "Community GIS Projects",
+    "section": "Project Areas",
+    "text": "Project Areas\n\nHistoric Preservation and Cultural Landscapes: Mapping and documenting cemeteries, historic sites, and community landscapes.\nEnvironmental and Conservation Mapping: Supporting conservation, land management, trail planning, and natural-resource questions.\nPublic Infrastructure and Facilities: Using GIS and UAV data to support inspection, documentation, planning, and communication.\nCommunity Partner Support: Developing maps, analyses, and geospatial products for organizations with specific applied needs.\nStudent-Engaged Applied GIS: Creating opportunities for students to participate in meaningful geospatial projects beyond the classroom."
+  },
+  {
+    "objectID": "community-projects.html#approach",
+    "href": "community-projects.html#approach",
+    "title": "Community GIS Projects",
+    "section": "Approach",
+    "text": "Approach\nCommunity GIS projects require more than technical analysis. A successful project depends on understanding the partner’s question, identifying appropriate data, communicating limitations, and producing deliverables that are useful to the intended audience.\nI try to approach these projects as collaborative problem-solving efforts. The goal is not simply to create a map or dataset, but to help partners better understand places, patterns, conditions, and decisions."
+  },
+  {
+    "objectID": "community-projects.html#selected-projects",
+    "href": "community-projects.html#selected-projects",
+    "title": "Community GIS Projects",
+    "section": "Selected Projects",
+    "text": "Selected Projects\nThe project pages below highlight selected community-engaged GIS, UAV, mapping, remote sensing, and spatial analysis projects developed with partners, students, colleagues, and public audiences.\n\n\n\n\n\n\n\n\n\n\nWestview Historic Cemeteries Mapping Project\n\n\n\ncommunity GIS\n\nUAV\n\nlidar\n\nhistoric preservation\n\nstudent engagement\n\n\n\nA community-engaged geospatial project using UAV imagery, lidar, mapping, and student participation to support documentation of historic cemetery landscapes.\n\n\n\n\n\nApr 1, 2025\n\n\n\n\n\n\n\n\n\n\n\n\nGIS in the Community in Uvita, Costa Rica\n\n\n\ncommunity GIS\n\nstudy abroad\n\nCosta Rica\n\nUvita\n\nGEOG 420\n\nenvironmental monitoring\n\nremote sensing\n\nstudent fieldwork\n\n\n\nA community-engaged study abroad project where GEOG 420 students collected, analyzed, and presented geospatial and environmental data for community stakeholders in Uvita, Costa Rica.\n\n\n\n\n\nMar 1, 2025\n\n\n\n\n\n\n\n\n\n\n\n\nRockwood Forest LiDAR\n\n\n\ncommunity GIS\n\nUAS\n\nLiDAR\n\ntopography\n\nhistoric landscapes\n\ntrails\n\nRockwood\n\nEast Tennessee\n\n\n\nA community GIS project using drone-collected LiDAR to create high-resolution topographic products for Rockwood Forest Trails in Rockwood, Tennessee.\n\n\n\n\n\nJan 1, 2025\n\n\n\n\n\n\n\n\n\n\n\n\nUAV Drone Utility Inspection\n\n\n\ncommunity GIS\n\nUAS\n\ndrone inspection\n\ninfrastructure\n\ncampus GIS\n\nfacilities\n\nvideo\n\n\n\nA campus infrastructure inspection project using UAS imagery and video to document fiber optic cable damage over Third Creek for UTK Facilities Services.\n\n\n\n\n\nJan 1, 2025\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "teaching.html",
+    "href": "teaching.html",
+    "title": "Teaching",
+    "section": "",
+    "text": "My teaching focuses on helping students use geospatial tools to solve real problems, communicate clearly, and build professional confidence. I teach GIS, cartography, uncrewed aerial systems, remote sensing, spatial analysis, and professional-development topics through applied projects and realistic workflows.\nRather than treating GIS as a collection of disconnected tools, I try to help students understand the full problem-solving process: defining the question, identifying useful data, evaluating limitations, choosing appropriate methods, producing clear deliverables, and explaining results to an audience."
+  },
+  {
+    "objectID": "teaching.html#teaching-areas",
+    "href": "teaching.html#teaching-areas",
+    "title": "Teaching",
+    "section": "Teaching Areas",
+    "text": "Teaching Areas\n\nGeographic Information Systems: Applied GIS workflows, spatial analysis, data management, and problem solving.\nCartography and Geovisualization: Map design, visual communication, audience awareness, and effective geospatial storytelling.\nUncrewed Aerial Systems: FAA Part 107 concepts, flight planning, data collection, photogrammetry, safety, and applied UAV workflows.\nRemote Sensing: Image interpretation, sensor characteristics, data products, and applications.\nProfessional Preparation: Portfolio development, conference preparation, project communication, career pathways, and professional expectations."
+  },
+  {
+    "objectID": "teaching.html#teaching-approach",
+    "href": "teaching.html#teaching-approach",
+    "title": "Teaching",
+    "section": "Teaching Approach",
+    "text": "Teaching Approach\nI design courses and labs around realistic scenarios. Students are often asked to work through problems similar to those they might encounter in professional practice: identifying what data are needed, determining whether the data are appropriate, choosing tools and methods, producing deliverables, and communicating results clearly.\nThis approach helps students see GIS as a process rather than a button-clicking exercise. The goal is not simply to complete a tutorial, but to understand how geospatial analysis supports decision-making."
+  },
+  {
+    "objectID": "teaching.html#selected-teaching-examples",
+    "href": "teaching.html#selected-teaching-examples",
+    "title": "Teaching",
+    "section": "Selected Teaching Examples",
+    "text": "Selected Teaching Examples\nThe examples below include course spotlights, lab assignments, in-class skill-building activities, and instructor-created sample products developed for GIS, geovisualization, UAS, cartography, and spatial analysis courses.\n\n\n\n\n\n\n\n\n\n\nApplied GIS Lab Design\n\n\n\nteaching\n\nGIS\n\nlab design\n\nprofessional preparation\n\napplied learning\n\n\n\nA teaching approach that frames GIS labs around realistic problems, complete workflows, and professional-style deliverables.\n\n\n\n\n\nJun 1, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nIntroduction to Uncrewed Aerial Systems\n\n\n\nteaching\n\nUAS\n\ndrones\n\nFAA Part 107\n\nflight training\n\nPix4D\n\nQGroundControl\n\nRTK\n\nphotogrammetry\n\nremote sensing\n\n\n\nA course spotlight for an applied UAS course combining FAA Part 107 preparation, hands-on flight training, mission planning, data collection, photogrammetry, remote sensing, and student final projects.\n\n\n\n\n\nAug 1, 2025\n\n\n\n\n\n\n\n\n\n\n\n\nExploring Election Data with Thematic Maps\n\n\n\nteaching\n\nGIS\n\ncartography\n\nthematic mapping\n\nStoryMaps\n\nArcGIS Online\n\nelectoral geography\n\ngeovisualization\n\n\n\nAn instructor-created StoryMap example developed for a GEOG 311 lab on thematic mapping, cartographic choices, and how map design influences interpretation.\n\n\n\n\n\nJul 1, 2023\n\n\n\n\n\n\n\n\n\n\n\n\nIn-Class GIS Skill-Building Activities\n\n\n\nteaching\n\nGIS\n\nflipped classroom\n\nskill building\n\nArcGIS Online\n\nArcGIS Pro\n\nvector tools\n\nspatial thinking\n\n\n\nA collection of short, low-stakes in-class GIS activities developed to support a flipped course model and help students build confidence before larger lab assignments.\n\n\n\n\n\nJul 1, 2023\n\n\n\n\n\n\n\n\n\n\n\n\nExploring Urban Heat Island in Knox County, Tennessee\n\n\n\nteaching\n\nGIS\n\nModelBuilder\n\nurban heat island\n\nStoryMaps\n\ngeovisualization\n\nspatial analysis\n\n\n\nAn instructor-created StoryMap example developed for a GEOG 311 lab introducing ModelBuilder through an urban heat island analysis.\n\n\n\n\n\nJul 1, 2023\n\n\n\n\n\n\n\n\n\n\n\n\nMap Projection Poster\n\n\n\nteaching\n\nGIS\n\ncartography\n\nmap projections\n\nArcGIS Pro\n\nposter design\n\ngeovisualization\n\n\n\nA GEOG 311 lab activity where students create a 24 × 36 inch poster comparing how map projections preserve and distort spatial data.\n\n\n\n\n\nJul 1, 2023\n\n\n\n\n\n\n\n\n\n\n\n\nPublic Safety Proximity Analysis\n\n\n\nteaching\n\nGIS\n\nArcGIS Pro\n\npublic safety\n\nproximity analysis\n\ngeocoding\n\nvector analysis\n\nspatial analysis\n\n\n\nA GEOG 311 lab activity using public safety data to teach geocoding, proximity analysis, selections, buffers, near analysis, spatial joins, and table summaries.\n\n\n\n\n\nJul 1, 2023\n\n\n\n\n\n\n\n\n\n\n\n\nTerrain and Raster Analysis Lab Sequence\n\n\n\nteaching\n\nGIS\n\nArcGIS Pro\n\nterrain analysis\n\nraster analysis\n\nSpatial Analyst\n\nsolar suitability\n\nraster calculator\n\nmap algebra\n\n\n\nA two-part GEOG 311 lab sequence where students use elevation data to create terrain products, then apply raster reclassification and raster calculator workflows to identify suitable solar-panel locations on campus.\n\n\n\n\n\nJul 1, 2023\n\n\n\n\n\n\n\n\n\n\n\n\nEV Charging Stations in Tennessee\n\n\n\nteaching\n\nGIS\n\ndashboards\n\nArcGIS Dashboards\n\nelectric vehicles\n\nTennessee\n\ngeovisualization\n\n\n\nAn instructor-created ArcGIS Dashboard example developed for a GEOG 311 lab on dashboard design, electric vehicle infrastructure, and geovisualization.\n\n\n\n\n\nJul 1, 2023\n\n\n\n\n\n\n\n\n\n\n\n\nExploring USPS Dog Bite Data\n\n\n\nteaching\n\nGIS\n\nStoryMaps\n\ngeovisualization\n\npublic data\n\nrisk communication\n\nUSPS\n\n\n\nAn instructor-created StoryMap example developed for a GEOG 311 lab on geovisualization, public data, risk communication, and spatial storytelling.\n\n\n\n\n\nJul 1, 2023\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "service.html",
+    "href": "service.html",
+    "title": "Service & Leadership",
+    "section": "",
+    "text": "Service has been a central part of my professional career. I believe that geospatial education is strengthened through collaboration, professional engagement, and community involvement. My service activities focus on expanding opportunities for students, supporting the geospatial profession, strengthening educational programs, and connecting universities with practitioners, educators, and community partners.\nThese leadership roles have included departmental service, statewide professional organizations, conference planning, outreach initiatives, strategic planning, and collaborative projects that extend beyond the classroom."
+  },
+  {
+    "objectID": "service.html#areas-of-service",
+    "href": "service.html#areas-of-service",
+    "title": "Service & Leadership",
+    "section": "Areas of Service",
+    "text": "Areas of Service\n\nProfessional Organizations: Leadership and committee service supporting the geospatial profession and geospatial education.\nConference Planning: Organizing conferences, workshops, and educational programming that connect students, educators, professionals, and community partners.\nProgram Development: Creating new educational opportunities, outreach programs, workshops, and student experiences.\nDepartment and University Service: Supporting curriculum development, student engagement, outreach, recruitment, and program growth.\nCommunity Engagement: Building partnerships that connect university resources with public agencies, nonprofit organizations, educators, and local communities."
+  },
+  {
+    "objectID": "service.html#philosophy-of-service",
+    "href": "service.html#philosophy-of-service",
+    "title": "Service & Leadership",
+    "section": "Philosophy of Service",
+    "text": "Philosophy of Service\nI view service as an extension of teaching. Bringing people together, creating opportunities, sharing resources, and helping organizations solve problems all contribute to strengthening the geospatial community.\nMany of the most rewarding projects I have worked on have resulted from long-term relationships between universities, professional organizations, educators, students, and community partners."
+  },
+  {
+    "objectID": "service.html#selected-leadership-roles",
+    "href": "service.html#selected-leadership-roles",
+    "title": "Service & Leadership",
+    "section": "Selected Leadership Roles",
+    "text": "Selected Leadership Roles\nThe project pages below highlight selected professional service, leadership roles, outreach initiatives, conference planning, program development, and community-building activities.\n\n\n\n\n\n\n\n\n\n\nTNGIC Education and Outreach Leadership\n\n\n\nservice\n\nleadership\n\nGIS education\n\noutreach\n\nTNGIC\n\nprofessional organizations\n\n\n\nProfessional service supporting GIS education, outreach, student engagement, and professional community-building through the Tennessee Geographic Information Council.\n\n\n\n\n\nJun 1, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nTennessee ArcGIS Online Mapping Contest\n\n\n\nservice\n\nleadership\n\nGIS education\n\nArcGIS Online\n\nK--12\n\nmapping contest\n\nstudent engagement\n\nTennessee Geographic Alliance\n\n\n\nA statewide mapping contest for middle and high school students that supports GIS education, teacher engagement, student storytelling, judging coordination, sponsorship, and public-facing contest communication.\n\n\n\n\n\nMay 1, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nCareer Mingle and Alumni Engagement\n\n\n\nservice\n\ncareer development\n\nalumni engagement\n\nstudent success\n\nprofessional development\n\nGIST\n\ngeography\n\nsustainability\n\n\n\nService work connecting Geography, Sustainability, GIST, and Urban Planning students with alumni, employers, graduate programs, and career-development opportunities.\n\n\n\n\n\nJan 1, 2025\n\n\n\n\n\n\n\n\n\n\n\n\nCampus and Community Partnership Development\n\n\n\nservice\n\npartnerships\n\ncommunity engagement\n\ncampus service\n\nGIS\n\nUAS\n\nstudent opportunities\n\noutreach\n\n\n\nService work connecting students, faculty, staff, alumni, campus units, community partners, and external organizations through applied geospatial projects and professional opportunities.\n\n\n\n\n\nJan 1, 2024\n\n\n\n\n\n\n\n\n\n\n\n\nDepartment Events, Communications, and Geospatial Infrastructure Support\n\n\n\nservice\n\ndepartment service\n\ncommunications\n\nevents\n\nGIS lab\n\ngeospatial infrastructure\n\nstudent support\n\n\n\nDepartment service supporting events, communications, student visibility, geospatial infrastructure, and the day-to-day systems that help the department function.\n\n\n\n\n\nJan 1, 2024\n\n\n\n\n\n\n\n\n\n\n\n\nTNGIC and Statewide Geospatial Professional Service\n\n\n\nservice\n\nTNGIC\n\nprofessional service\n\ngeospatial community\n\nconference planning\n\nstudent engagement\n\nGIS\n\nTennessee\n\n\n\nProfessional service supporting Tennessee’s geospatial community through TNGIC leadership, conference planning, education and outreach, student engagement, and statewide GIS partnerships.\n\n\n\n\n\nJan 1, 2021\n\n\n\n\n\n\n\n\n\n\n\n\nGIST Program Leadership and Curriculum Coordination\n\n\n\nservice\n\nGIST\n\nprogram leadership\n\ncurriculum\n\nadvising\n\nstudent success\n\nrecruitment\n\n\n\nService leadership supporting the growth, coordination, recruitment, advising, and long-term planning of the Geographic Information Science and Technology program.\n\n\n\n\n\nJan 1, 2020\n\n\n\n\n\nNo matching items"
+  },
+  {
     "objectID": "projects/programs/fema-ctp-risk-map.html",
     "href": "projects/programs/fema-ctp-risk-map.html",
     "title": "Building New Mexico’s FEMA Cooperating Technical Partners Program",
@@ -1232,158 +1386,123 @@
     "text": "Professional Competencies\nThis program demonstrates experience in:\n\nStatewide geospatial program development and management.\nStrategic planning and organizational needs assessment.\nGrant research, proposal development, and financial administration.\nResource allocation and risk-based prioritization.\nLeadership of multidisciplinary technical personnel.\nPersonnel recruitment and workforce development.\nConcurrent project management.\nFederal procedural and technical compliance.\nGeospatial data governance and quality assurance.\nMetadata development and standardized data delivery.\nInteragency collaboration.\nLocal and tribal stakeholder engagement.\nPublic communication and professional training.\nOrganizational capacity building.\nProgram continuity and knowledge transfer."
   },
   {
-    "objectID": "service.html",
-    "href": "service.html",
-    "title": "Service & Leadership",
+    "objectID": "projects/programs/new-mexico-multi-hazard-risk-portfolio.html",
+    "href": "projects/programs/new-mexico-multi-hazard-risk-portfolio.html",
+    "title": "New Mexico Multi-Hazard Risk Portfolio",
     "section": "",
-    "text": "Service has been a central part of my professional career. I believe that geospatial education is strengthened through collaboration, professional engagement, and community involvement. My service activities focus on expanding opportunities for students, supporting the geospatial profession, strengthening educational programs, and connecting universities with practitioners, educators, and community partners.\nThese leadership roles have included departmental service, statewide professional organizations, conference planning, outreach initiatives, strategic planning, and collaborative projects that extend beyond the classroom."
+    "text": "Cover of the original 2015 New Mexico Multi-Hazard Risk Portfolio."
   },
   {
-    "objectID": "service.html#areas-of-service",
-    "href": "service.html#areas-of-service",
-    "title": "Service & Leadership",
-    "section": "Areas of Service",
-    "text": "Areas of Service\n\nProfessional Organizations: Leadership and committee service supporting the geospatial profession and geospatial education.\nConference Planning: Organizing conferences, workshops, and educational programming that connect students, educators, professionals, and community partners.\nProgram Development: Creating new educational opportunities, outreach programs, workshops, and student experiences.\nDepartment and University Service: Supporting curriculum development, student engagement, outreach, recruitment, and program growth.\nCommunity Engagement: Building partnerships that connect university resources with public agencies, nonprofit organizations, educators, and local communities."
+    "objectID": "projects/programs/new-mexico-multi-hazard-risk-portfolio.html#project-overview",
+    "href": "projects/programs/new-mexico-multi-hazard-risk-portfolio.html#project-overview",
+    "title": "New Mexico Multi-Hazard Risk Portfolio",
+    "section": "Project Overview",
+    "text": "Project Overview\nOrganization: Earth Data Analysis Center (EDAC), University of New Mexico\nProgram: FEMA Cooperating Technical Partners (CTP) / Risk MAP\nPeriod: 2014–2016\nRole: Program Initiator, Lead Grant Writer, Project Manager, and Workflow Developer\nGeographic Scope: Statewide, New Mexico\nThe New Mexico Multi-Hazard Risk Portfolio (MHRP) was developed to provide a consistent statewide framework for evaluating natural hazard risk, identifying geospatial data deficiencies, prioritizing mitigation activities, and communicating technical information to government agencies and local stakeholders.\nI initiated the program after learning about a related approach from another state’s Cooperating Technical Partners representatives during FEMA training at the Emergency Management Institute in Emmitsburg, Maryland.\nRecognizing its potential application to New Mexico, I worked with EDAC personnel and interagency partners to adapt the concept to the state’s hazard mitigation priorities, available geospatial datasets, and organizational needs.\nI researched and authored funding proposals supporting the initial flood hazard portfolio and its subsequent expansion to include wildfire hazards.\nThe first edition, published in 2015, focused on flood risk and established the foundation for subsequent expansion into additional natural hazards."
   },
   {
-    "objectID": "service.html#philosophy-of-service",
-    "href": "service.html#philosophy-of-service",
-    "title": "Service & Leadership",
-    "section": "Philosophy of Service",
-    "text": "Philosophy of Service\nI view service as an extension of teaching. Bringing people together, creating opportunities, sharing resources, and helping organizations solve problems all contribute to strengthening the geospatial community.\nMany of the most rewarding projects I have worked on have resulted from long-term relationships between universities, professional organizations, educators, students, and community partners."
-  },
-  {
-    "objectID": "service.html#selected-leadership-roles",
-    "href": "service.html#selected-leadership-roles",
-    "title": "Service & Leadership",
-    "section": "Selected Leadership Roles",
-    "text": "Selected Leadership Roles\nThe project pages below highlight selected professional service, leadership roles, outreach initiatives, conference planning, program development, and community-building activities.\n\n\n\n\n\n\n\n\n\n\nTNGIC Education and Outreach Leadership\n\n\n\nservice\n\nleadership\n\nGIS education\n\noutreach\n\nTNGIC\n\nprofessional organizations\n\n\n\nProfessional service supporting GIS education, outreach, student engagement, and professional community-building through the Tennessee Geographic Information Council.\n\n\n\n\n\nJun 1, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nTennessee ArcGIS Online Mapping Contest\n\n\n\nservice\n\nleadership\n\nGIS education\n\nArcGIS Online\n\nK--12\n\nmapping contest\n\nstudent engagement\n\nTennessee Geographic Alliance\n\n\n\nA statewide mapping contest for middle and high school students that supports GIS education, teacher engagement, student storytelling, judging coordination, sponsorship, and public-facing contest communication.\n\n\n\n\n\nMay 1, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nCareer Mingle and Alumni Engagement\n\n\n\nservice\n\ncareer development\n\nalumni engagement\n\nstudent success\n\nprofessional development\n\nGIST\n\ngeography\n\nsustainability\n\n\n\nService work connecting Geography, Sustainability, GIST, and Urban Planning students with alumni, employers, graduate programs, and career-development opportunities.\n\n\n\n\n\nJan 1, 2025\n\n\n\n\n\n\n\n\n\n\n\n\nCampus and Community Partnership Development\n\n\n\nservice\n\npartnerships\n\ncommunity engagement\n\ncampus service\n\nGIS\n\nUAS\n\nstudent opportunities\n\noutreach\n\n\n\nService work connecting students, faculty, staff, alumni, campus units, community partners, and external organizations through applied geospatial projects and professional opportunities.\n\n\n\n\n\nJan 1, 2024\n\n\n\n\n\n\n\n\n\n\n\n\nDepartment Events, Communications, and Geospatial Infrastructure Support\n\n\n\nservice\n\ndepartment service\n\ncommunications\n\nevents\n\nGIS lab\n\ngeospatial infrastructure\n\nstudent support\n\n\n\nDepartment service supporting events, communications, student visibility, geospatial infrastructure, and the day-to-day systems that help the department function.\n\n\n\n\n\nJan 1, 2024\n\n\n\n\n\n\n\n\n\n\n\n\nTNGIC and Statewide Geospatial Professional Service\n\n\n\nservice\n\nTNGIC\n\nprofessional service\n\ngeospatial community\n\nconference planning\n\nstudent engagement\n\nGIS\n\nTennessee\n\n\n\nProfessional service supporting Tennessee’s geospatial community through TNGIC leadership, conference planning, education and outreach, student engagement, and statewide GIS partnerships.\n\n\n\n\n\nJan 1, 2021\n\n\n\n\n\n\n\n\n\n\n\n\nGIST Program Leadership and Curriculum Coordination\n\n\n\nservice\n\nGIST\n\nprogram leadership\n\ncurriculum\n\nadvising\n\nstudent success\n\nrecruitment\n\n\n\nService leadership supporting the growth, coordination, recruitment, advising, and long-term planning of the Geographic Information Science and Technology program.\n\n\n\n\n\nJan 1, 2020\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "teaching.html",
-    "href": "teaching.html",
-    "title": "Teaching",
-    "section": "",
-    "text": "My teaching focuses on helping students use geospatial tools to solve real problems, communicate clearly, and build professional confidence. I teach GIS, cartography, uncrewed aerial systems, remote sensing, spatial analysis, and professional-development topics through applied projects and realistic workflows.\nRather than treating GIS as a collection of disconnected tools, I try to help students understand the full problem-solving process: defining the question, identifying useful data, evaluating limitations, choosing appropriate methods, producing clear deliverables, and explaining results to an audience."
-  },
-  {
-    "objectID": "teaching.html#teaching-areas",
-    "href": "teaching.html#teaching-areas",
-    "title": "Teaching",
-    "section": "Teaching Areas",
-    "text": "Teaching Areas\n\nGeographic Information Systems: Applied GIS workflows, spatial analysis, data management, and problem solving.\nCartography and Geovisualization: Map design, visual communication, audience awareness, and effective geospatial storytelling.\nUncrewed Aerial Systems: FAA Part 107 concepts, flight planning, data collection, photogrammetry, safety, and applied UAV workflows.\nRemote Sensing: Image interpretation, sensor characteristics, data products, and applications.\nProfessional Preparation: Portfolio development, conference preparation, project communication, career pathways, and professional expectations."
-  },
-  {
-    "objectID": "teaching.html#teaching-approach",
-    "href": "teaching.html#teaching-approach",
-    "title": "Teaching",
-    "section": "Teaching Approach",
-    "text": "Teaching Approach\nI design courses and labs around realistic scenarios. Students are often asked to work through problems similar to those they might encounter in professional practice: identifying what data are needed, determining whether the data are appropriate, choosing tools and methods, producing deliverables, and communicating results clearly.\nThis approach helps students see GIS as a process rather than a button-clicking exercise. The goal is not simply to complete a tutorial, but to understand how geospatial analysis supports decision-making."
-  },
-  {
-    "objectID": "teaching.html#selected-teaching-examples",
-    "href": "teaching.html#selected-teaching-examples",
-    "title": "Teaching",
-    "section": "Selected Teaching Examples",
-    "text": "Selected Teaching Examples\nThe examples below include course spotlights, lab assignments, in-class skill-building activities, and instructor-created sample products developed for GIS, geovisualization, UAS, cartography, and spatial analysis courses.\n\n\n\n\n\n\n\n\n\n\nApplied GIS Lab Design\n\n\n\nteaching\n\nGIS\n\nlab design\n\nprofessional preparation\n\napplied learning\n\n\n\nA teaching approach that frames GIS labs around realistic problems, complete workflows, and professional-style deliverables.\n\n\n\n\n\nJun 1, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nIntroduction to Uncrewed Aerial Systems\n\n\n\nteaching\n\nUAS\n\ndrones\n\nFAA Part 107\n\nflight training\n\nPix4D\n\nQGroundControl\n\nRTK\n\nphotogrammetry\n\nremote sensing\n\n\n\nA course spotlight for an applied UAS course combining FAA Part 107 preparation, hands-on flight training, mission planning, data collection, photogrammetry, remote sensing, and student final projects.\n\n\n\n\n\nAug 1, 2025\n\n\n\n\n\n\n\n\n\n\n\n\nExploring Election Data with Thematic Maps\n\n\n\nteaching\n\nGIS\n\ncartography\n\nthematic mapping\n\nStoryMaps\n\nArcGIS Online\n\nelectoral geography\n\ngeovisualization\n\n\n\nAn instructor-created StoryMap example developed for a GEOG 311 lab on thematic mapping, cartographic choices, and how map design influences interpretation.\n\n\n\n\n\nJul 1, 2023\n\n\n\n\n\n\n\n\n\n\n\n\nIn-Class GIS Skill-Building Activities\n\n\n\nteaching\n\nGIS\n\nflipped classroom\n\nskill building\n\nArcGIS Online\n\nArcGIS Pro\n\nvector tools\n\nspatial thinking\n\n\n\nA collection of short, low-stakes in-class GIS activities developed to support a flipped course model and help students build confidence before larger lab assignments.\n\n\n\n\n\nJul 1, 2023\n\n\n\n\n\n\n\n\n\n\n\n\nExploring Urban Heat Island in Knox County, Tennessee\n\n\n\nteaching\n\nGIS\n\nModelBuilder\n\nurban heat island\n\nStoryMaps\n\ngeovisualization\n\nspatial analysis\n\n\n\nAn instructor-created StoryMap example developed for a GEOG 311 lab introducing ModelBuilder through an urban heat island analysis.\n\n\n\n\n\nJul 1, 2023\n\n\n\n\n\n\n\n\n\n\n\n\nMap Projection Poster\n\n\n\nteaching\n\nGIS\n\ncartography\n\nmap projections\n\nArcGIS Pro\n\nposter design\n\ngeovisualization\n\n\n\nA GEOG 311 lab activity where students create a 24 × 36 inch poster comparing how map projections preserve and distort spatial data.\n\n\n\n\n\nJul 1, 2023\n\n\n\n\n\n\n\n\n\n\n\n\nPublic Safety Proximity Analysis\n\n\n\nteaching\n\nGIS\n\nArcGIS Pro\n\npublic safety\n\nproximity analysis\n\ngeocoding\n\nvector analysis\n\nspatial analysis\n\n\n\nA GEOG 311 lab activity using public safety data to teach geocoding, proximity analysis, selections, buffers, near analysis, spatial joins, and table summaries.\n\n\n\n\n\nJul 1, 2023\n\n\n\n\n\n\n\n\n\n\n\n\nTerrain and Raster Analysis Lab Sequence\n\n\n\nteaching\n\nGIS\n\nArcGIS Pro\n\nterrain analysis\n\nraster analysis\n\nSpatial Analyst\n\nsolar suitability\n\nraster calculator\n\nmap algebra\n\n\n\nA two-part GEOG 311 lab sequence where students use elevation data to create terrain products, then apply raster reclassification and raster calculator workflows to identify suitable solar-panel locations on campus.\n\n\n\n\n\nJul 1, 2023\n\n\n\n\n\n\n\n\n\n\n\n\nEV Charging Stations in Tennessee\n\n\n\nteaching\n\nGIS\n\ndashboards\n\nArcGIS Dashboards\n\nelectric vehicles\n\nTennessee\n\ngeovisualization\n\n\n\nAn instructor-created ArcGIS Dashboard example developed for a GEOG 311 lab on dashboard design, electric vehicle infrastructure, and geovisualization.\n\n\n\n\n\nJul 1, 2023\n\n\n\n\n\n\n\n\n\n\n\n\nExploring USPS Dog Bite Data\n\n\n\nteaching\n\nGIS\n\nStoryMaps\n\ngeovisualization\n\npublic data\n\nrisk communication\n\nUSPS\n\n\n\nAn instructor-created StoryMap example developed for a GEOG 311 lab on geovisualization, public data, risk communication, and spatial storytelling.\n\n\n\n\n\nJul 1, 2023\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "community-projects.html",
-    "href": "community-projects.html",
-    "title": "Community GIS Projects",
-    "section": "",
-    "text": "My community-engaged GIS work focuses on using geospatial tools to support partner organizations, public-facing projects, applied research, and student learning. These projects often combine mapping, spatial analysis, UAV data collection, remote sensing, cartography, and communication with real-world questions and community needs.\nMany of these projects also serve as learning opportunities for students. They provide a way to connect technical GIS skills with professional expectations, partner communication, project management, data limitations, and public-facing deliverables."
-  },
-  {
-    "objectID": "community-projects.html#project-areas",
-    "href": "community-projects.html#project-areas",
-    "title": "Community GIS Projects",
-    "section": "Project Areas",
-    "text": "Project Areas\n\nHistoric Preservation and Cultural Landscapes: Mapping and documenting cemeteries, historic sites, and community landscapes.\nEnvironmental and Conservation Mapping: Supporting conservation, land management, trail planning, and natural-resource questions.\nPublic Infrastructure and Facilities: Using GIS and UAV data to support inspection, documentation, planning, and communication.\nCommunity Partner Support: Developing maps, analyses, and geospatial products for organizations with specific applied needs.\nStudent-Engaged Applied GIS: Creating opportunities for students to participate in meaningful geospatial projects beyond the classroom."
-  },
-  {
-    "objectID": "community-projects.html#approach",
-    "href": "community-projects.html#approach",
-    "title": "Community GIS Projects",
-    "section": "Approach",
-    "text": "Approach\nCommunity GIS projects require more than technical analysis. A successful project depends on understanding the partner’s question, identifying appropriate data, communicating limitations, and producing deliverables that are useful to the intended audience.\nI try to approach these projects as collaborative problem-solving efforts. The goal is not simply to create a map or dataset, but to help partners better understand places, patterns, conditions, and decisions."
-  },
-  {
-    "objectID": "community-projects.html#selected-projects",
-    "href": "community-projects.html#selected-projects",
-    "title": "Community GIS Projects",
-    "section": "Selected Projects",
-    "text": "Selected Projects\nThe project pages below highlight selected community-engaged GIS, UAV, mapping, remote sensing, and spatial analysis projects developed with partners, students, colleagues, and public audiences.\n\n\n\n\n\n\n\n\n\n\nWestview Historic Cemeteries Mapping Project\n\n\n\ncommunity GIS\n\nUAV\n\nlidar\n\nhistoric preservation\n\nstudent engagement\n\n\n\nA community-engaged geospatial project using UAV imagery, lidar, mapping, and student participation to support documentation of historic cemetery landscapes.\n\n\n\n\n\nApr 1, 2025\n\n\n\n\n\n\n\n\n\n\n\n\nGIS in the Community in Uvita, Costa Rica\n\n\n\ncommunity GIS\n\nstudy abroad\n\nCosta Rica\n\nUvita\n\nGEOG 420\n\nenvironmental monitoring\n\nremote sensing\n\nstudent fieldwork\n\n\n\nA community-engaged study abroad project where GEOG 420 students collected, analyzed, and presented geospatial and environmental data for community stakeholders in Uvita, Costa Rica.\n\n\n\n\n\nMar 1, 2025\n\n\n\n\n\n\n\n\n\n\n\n\nRockwood Forest LiDAR\n\n\n\ncommunity GIS\n\nUAS\n\nLiDAR\n\ntopography\n\nhistoric landscapes\n\ntrails\n\nRockwood\n\nEast Tennessee\n\n\n\nA community GIS project using drone-collected LiDAR to create high-resolution topographic products for Rockwood Forest Trails in Rockwood, Tennessee.\n\n\n\n\n\nJan 1, 2025\n\n\n\n\n\n\n\n\n\n\n\n\nUAV Drone Utility Inspection\n\n\n\ncommunity GIS\n\nUAS\n\ndrone inspection\n\ninfrastructure\n\ncampus GIS\n\nfacilities\n\nvideo\n\n\n\nA campus infrastructure inspection project using UAS imagery and video to document fiber optic cable damage over Third Creek for UTK Facilities Services.\n\n\n\n\n\nJan 1, 2025\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "projects/programs/hurricane-helene-response.html",
-    "href": "projects/programs/hurricane-helene-response.html",
-    "title": "Hurricane Helene: Rapid Geospatial Support for Disaster Response",
-    "section": "",
-    "text": "Location: Cocke County, Tennessee\nDate: October 3–4, 2024\nRole: GIS Project Lead and Technical Developer\nOrganization: University of Tennessee, Knoxville\nFollowing Hurricane Helene, local stakeholders in Cocke County requested urgent geospatial assistance to communicate the locations of emergency supply distribution centers and support volunteer-led door-to-door searches for potentially unaccounted-for residents.\nWithin approximately 24 hours of receiving the request, I developed two complementary geospatial solutions supporting relief distribution and field search operations."
-  },
-  {
-    "objectID": "projects/programs/hurricane-helene-response.html#project-overview",
-    "href": "projects/programs/hurricane-helene-response.html#project-overview",
-    "title": "Hurricane Helene: Rapid Geospatial Support for Disaster Response",
-    "section": "",
-    "text": "Location: Cocke County, Tennessee\nDate: October 3–4, 2024\nRole: GIS Project Lead and Technical Developer\nOrganization: University of Tennessee, Knoxville\nFollowing Hurricane Helene, local stakeholders in Cocke County requested urgent geospatial assistance to communicate the locations of emergency supply distribution centers and support volunteer-led door-to-door searches for potentially unaccounted-for residents.\nWithin approximately 24 hours of receiving the request, I developed two complementary geospatial solutions supporting relief distribution and field search operations."
-  },
-  {
-    "objectID": "projects/programs/hurricane-helene-response.html#project-at-a-glance",
-    "href": "projects/programs/hurricane-helene-response.html#project-at-a-glance",
-    "title": "Hurricane Helene: Rapid Geospatial Support for Disaster Response",
+    "objectID": "projects/programs/new-mexico-multi-hazard-risk-portfolio.html#project-at-a-glance",
+    "href": "projects/programs/new-mexico-multi-hazard-risk-portfolio.html#project-at-a-glance",
+    "title": "New Mexico Multi-Hazard Risk Portfolio",
     "section": "Project at a Glance",
-    "text": "Project at a Glance\n\n\n\nMetric\nScope\n\n\n\n\nInitial development time\nApproximately 24 hours\n\n\nAddress records processed\nApproximately 30,000\n\n\nGeographic search units\n1,392 Census blocks\n\n\nAddress inventory PDFs produced\n1,392\n\n\nIndividual map PDFs produced\n1,392\n\n\nTotal PDF deliverables\n2,784\n\n\nPrimary GIS solutions\n2\n\n\n\n\n\n\nGeospatial workflow and operational deliverables developed in response to Hurricane Helene."
+    "text": "Project at a Glance\n\n\n\n\n\n\n\nCharacteristic\nScope\n\n\n\n\nInitial publication\n2015\n\n\nGeographic coverage\nStatewide\n\n\nGeographic reporting framework\nHUC-8 watersheds\n\n\nInitial hazard focus\nFlooding\n\n\nFlood risk prioritization criteria\n5\n\n\nPrimary product types\nPublished desk reference, interactive mapping, and geospatial data\n\n\nPhase I CTP award\n$150,000\n\n\nPhase II CTP award\n$150,000\n\n\nCombined associated award value\n$300,000\n\n\n\nThe Phase I and Phase II awards also supported broader CTP program management and community outreach activities. The combined award value should not be interpreted as funding exclusively dedicated to the Multi-Hazard Risk Portfolio."
   },
   {
-    "objectID": "projects/programs/hurricane-helene-response.html#emergency-supply-distribution-centers",
-    "href": "projects/programs/hurricane-helene-response.html#emergency-supply-distribution-centers",
-    "title": "Hurricane Helene: Rapid Geospatial Support for Disaster Response",
-    "section": "Emergency Supply Distribution Centers",
-    "text": "Emergency Supply Distribution Centers\n\nProblem\nInformation about emergency supply distribution centers was initially available through photographs and screenshots. Local stakeholders needed an accessible mapping application and a mechanism for adding new distribution centers as they became operational.\n\n\n\nInteractive web mapping application developed to communicate the locations of emergency supply distribution centers in Cocke County.\n\n\n\n\n\nArcGIS Survey123 form developed to collect information about additional emergency supply distribution centers.\n\n\n\n\nSolution\nI developed an ArcGIS Survey123 data collection workflow and associated web mapping application to communicate distribution center locations.\nThe workflow included:\n\nConversion of existing photographs and screenshots into a standardized geospatial dataset.\nA Survey123 form allowing local stakeholders to submit additional distribution center locations.\nVerification attributes and a last-verified date to support information quality and currency.\nAn interactive web mapping application.\nQR codes facilitating access to the application and data collection form.\n\nRather than developing a static map, this approach provided a mechanism through which local stakeholders could maintain and update the information."
+    "objectID": "projects/programs/new-mexico-multi-hazard-risk-portfolio.html#the-organizational-challenge",
+    "href": "projects/programs/new-mexico-multi-hazard-risk-portfolio.html#the-organizational-challenge",
+    "title": "New Mexico Multi-Hazard Risk Portfolio",
+    "section": "The Organizational Challenge",
+    "text": "The Organizational Challenge\nNew Mexico faces a range of natural hazards, including riverine flooding, flash flooding, wildfire, post-wildfire flooding, landslides, and debris flows.\nState and local agencies require reliable geospatial information to identify areas of elevated risk, assess community vulnerability, prioritize mitigation investments, and determine where additional data acquisition or technical studies are needed.\nHowever, the information required to support these decisions is distributed across numerous datasets, agencies, jurisdictions, and geographic scales.\nThe challenge was to integrate this information into a consistent framework that could support statewide planning while remaining useful to individual communities and local floodplain managers.\nThe portfolio was designed to help answer several practical questions:\n\nWhich watersheds contain relatively high concentrations of exposed populations and infrastructure?\nWhere are additional flood risk assessments needed?\nWhich watersheds lack high-quality elevation data or digital flood mapping?\nWhere should limited funding for geospatial data acquisition and mitigation studies be directed?\nHow can complex hazard information be communicated consistently to technical and nontechnical audiences?"
   },
   {
-    "objectID": "projects/programs/hurricane-helene-response.html#door-to-door-search-operations",
-    "href": "projects/programs/hurricane-helene-response.html#door-to-door-search-operations",
-    "title": "Hurricane Helene: Rapid Geospatial Support for Disaster Response",
-    "section": "Door-to-Door Search Operations",
-    "text": "Door-to-Door Search Operations\n\nProblem\nLocal volunteers were concerned about residents who might not have been reported missing, including elderly individuals living alone. They needed a systematic geographic framework for conducting door-to-door searches throughout Cocke County.\n\n\nSolution\nI integrated approximately 30,000 Tennessee Next Generation 911 (NG911) address records with 1,392 US Census blocks using a spatial join.\nThe 15-digit Census geographic identifier (GEOID) provided a common identifier connecting interactive mapping applications, printable address inventories, and individual block-level maps.\n\n\nTechnical Implementation\n\nIntegrated countywide NG911 address data with US Census block boundaries.\nSummarized address records by Census block.\nDeveloped an interactive mapping application allowing users to isolate individual blocks by GEOID.\nUsed generative AI-assisted VBA development to automate the production of PDF address inventories from Microsoft Excel.\nDeveloped an ArcGIS Pro map series to generate individual printable maps for each Census block.\nOrganized resources into shared folders for distribution.\n\nThe automated workflows produced 2,784 individual PDF deliverables, consisting of 1,392 address inventories and 1,392 corresponding Census block maps. Each pair of documents was linked through its unique Census GEOID, providing a standardized geographic framework for organizing countywide search operations.\nThe combination of digital and printable resources was intended to accommodate varying levels of technical expertise, equipment availability, and internet connectivity.\n\n\n\nExample of an individual Census block map generated using ArcGIS Pro Map Series to support door-to-door search operations.\n\n\n\n\n\nExample of an automatically generated block-level address inventory, with residential address information redacted for public presentation."
+    "objectID": "projects/programs/new-mexico-multi-hazard-risk-portfolio.html#project-initiation-and-funding",
+    "href": "projects/programs/new-mexico-multi-hazard-risk-portfolio.html#project-initiation-and-funding",
+    "title": "New Mexico Multi-Hazard Risk Portfolio",
+    "section": "Project Initiation and Funding",
+    "text": "Project Initiation and Funding\nThe Multi-Hazard Risk Portfolio originated from professional knowledge sharing within the FEMA CTP community.\nAfter learning about Idaho’s hazard portfolio approach, I recognized the opportunity to develop a similar resource tailored to New Mexico’s needs.\nI worked with EDAC staff, state agency representatives, and Silver Jackets partners to identify appropriate datasets, establish analytical priorities, and develop a statewide reporting framework.\nFunding for the initiative was incorporated into successive FEMA CTP proposals that I researched and authored.\n\n\n\n\n\n\n\n\nFunding Period\nAssociated Grant\nAward\n\n\n\n\n2014–2015\nCTP Program Management and Multi-Hazard Risk Portfolio Phase I\n$150,000\n\n\n2015–2016\nCTP Program Management, Community Outreach, and Multi-Hazard Risk Portfolio Phase II\n$150,000\n\n\n\nThe funding supported development of the initial flood risk portfolio and planning for the subsequent expansion into wildfire risk.\nMy responsibilities included proposal development, project planning, coordination of technical personnel, workflow development, stakeholder communication, and reporting to FEMA."
   },
   {
-    "objectID": "projects/programs/hurricane-helene-response.html#stakeholder-coordination",
-    "href": "projects/programs/hurricane-helene-response.html#stakeholder-coordination",
-    "title": "Hurricane Helene: Rapid Geospatial Support for Disaster Response",
-    "section": "Stakeholder Coordination",
-    "text": "Stakeholder Coordination\nThe original request was forwarded to me by a colleague on October 3, 2024.\nI communicated the initial solutions and resources to the requesting stakeholder and provided updates to representatives of the East Tennessee Development District (ETDD) and Tennessee Strategic Technology Solutions (TN-STS).\nThis communication provided an opportunity to share resources and identify potential improvements for future emergency response initiatives."
+    "objectID": "projects/programs/new-mexico-multi-hazard-risk-portfolio.html#geographic-reporting-framework",
+    "href": "projects/programs/new-mexico-multi-hazard-risk-portfolio.html#geographic-reporting-framework",
+    "title": "New Mexico Multi-Hazard Risk Portfolio",
+    "section": "Geographic Reporting Framework",
+    "text": "Geographic Reporting Framework\n\nHydrologic Unit Code Watersheds\nThe portfolio utilized eight-digit Hydrologic Unit Code (HUC-8) watersheds as the primary geographic reporting framework.\nWatersheds provide a meaningful geographic unit for flood risk assessment because hydrologic processes frequently extend across municipal, county, and tribal boundaries.\nUsing a standardized watershed framework also allowed geospatial information from numerous sources to be aggregated, compared, and presented consistently across New Mexico.\n\n\nGeospatial Data Integration\nThe initial portfolio integrated information from numerous data sources and thematic areas, including:\n\nWatershed boundaries and hydrography.\nPopulation and demographic information.\nFEMA flood hazard mapping.\nNational Flood Insurance Program statistics.\nEssential facilities and community infrastructure.\nDam locations and hazard classifications.\nFederal, state, private, and tribal land ownership.\nElevation and terrain characteristics.\nLiDAR availability and acquisition status.\nCommunity and jurisdictional boundaries.\nFlood insurance claims and repetitive loss information.\n\nThese datasets were organized into a consistent geographic framework supporting statewide comparison and individual watershed reporting."
   },
   {
-    "objectID": "projects/programs/hurricane-helene-response.html#lessons-learned",
-    "href": "projects/programs/hurricane-helene-response.html#lessons-learned",
-    "title": "Hurricane Helene: Rapid Geospatial Support for Disaster Response",
-    "section": "Lessons Learned",
-    "text": "Lessons Learned\nDuring project development, I identified several opportunities for improving similar workflows in future emergency response operations:\n\nIncorporate Census tract and block group identifiers to improve geographic navigation.\nDevelop hierarchical locator maps for personnel unfamiliar with Census geography.\nEvaluate georeferenced PDF exports for use with offline mobile mapping applications.\nConsider field equipment, connectivity, and printing limitations.\nFurther automate the production of standardized emergency response resources.\nEstablish processes for verifying and updating relief distribution center information.\n\nThese observations highlighted the potential for developing repeatable GIS workflows that could be adapted to future emergency response situations."
+    "objectID": "projects/programs/new-mexico-multi-hazard-risk-portfolio.html#flood-risk-prioritization",
+    "href": "projects/programs/new-mexico-multi-hazard-risk-portfolio.html#flood-risk-prioritization",
+    "title": "New Mexico Multi-Hazard Risk Portfolio",
+    "section": "Flood Risk Prioritization",
+    "text": "Flood Risk Prioritization\nThe initial 2015 portfolio established a methodology for identifying watersheds that warranted additional flood risk assessment and geospatial data acquisition.\nRather than relying exclusively on a single indicator, the project combined quantitative geospatial analysis with professional knowledge from participating agencies.\n\nPrioritization Criteria\nFive equally weighted criteria were used to establish relative watershed priorities.\n\n\n\n\n\n\n\n\nCriterion\nWeight\nPurpose\n\n\n\n\nPopulation at Risk\n20%\nIdentify populations potentially exposed to mapped flood hazards\n\n\nArea of Non-Federal Land\n20%\nIncorporate land ownership and jurisdictional considerations\n\n\nEssential Facilities at Risk\n20%\nEvaluate potential exposure of important community facilities\n\n\nDam Hazard Potential\n20%\nIncorporate hazards associated with dams\n\n\nSubject Matter Expertise\n20%\nIncorporate additional risk considerations identified by partner agencies\n\n\n\nThe criteria and weighting methodology were developed collaboratively with technical personnel and interagency partners.\n\n\nPopulation Exposure\nPopulation exposure was evaluated using Census population data and proximity to available flood hazard mapping.\nThe analysis identified populations associated with locations within 100 feet of mapped flood hazard areas, using available FEMA Special Flood Hazard Area information or historical Flood Hazard Boundary Map data where appropriate.\nThis provided a consistent screening-level indicator for comparing relative potential population exposure among watersheds.\n\n\nLand Ownership and Essential Facilities\nLand ownership information helped incorporate jurisdictional considerations into watershed prioritization.\nEssential facility information provided additional context regarding infrastructure and services potentially affected by flooding.\n\n\nDam Hazard Potential\nInformation from the New Mexico Office of the State Engineer was incorporated to account for dams and their associated hazard potential classifications.\nDams with different hazard potential classifications contributed differently to the overall watershed assessment.\n\n\nSubject Matter Expertise\nThe project recognized that standardized quantitative indicators could not capture every important local or regional hazard consideration.\nMembers of the New Mexico Silver Jackets interagency team were invited to identify additional watershed priorities based on their professional knowledge and organizational responsibilities.\nThis provided a mechanism for incorporating factors such as recent wildfires and other locally significant conditions into statewide prioritization.\n\n\nRelative Watershed Ranking\nThe methodology utilized proportional rankings for the individual criteria rather than directly combining raw measurements with different units and scales.\nThe resulting rankings provided a consistent framework for identifying relative watershed priorities.\nThe portfolio was intended to support screening, planning, and resource allocation rather than provide site-specific engineering assessments or establish regulatory floodplain designations.\n\n\n\nFigure 13 from the original 2015 Multi-Hazard Risk Portfolio, identifying the ten highest-priority watersheds based on the collaborative flood risk assessment methodology."
   },
   {
-    "objectID": "projects/programs/hurricane-helene-response.html#project-outcomes",
-    "href": "projects/programs/hurricane-helene-response.html#project-outcomes",
-    "title": "Hurricane Helene: Rapid Geospatial Support for Disaster Response",
+    "objectID": "projects/programs/new-mexico-multi-hazard-risk-portfolio.html#automated-watershed-reporting",
+    "href": "projects/programs/new-mexico-multi-hazard-risk-portfolio.html#automated-watershed-reporting",
+    "title": "New Mexico Multi-Hazard Risk Portfolio",
+    "section": "Automated Watershed Reporting",
+    "text": "Automated Watershed Reporting\n\nThe Production Challenge\nOne of the most significant technical challenges involved producing standardized reports for individual watersheds across New Mexico.\nEach watershed required its own geographic context, statistical information, maps, and supporting documentation.\nManually transferring information from GIS databases into individual reports would have required substantial time and introduced opportunities for transcription errors and inconsistencies.\nI developed an automated reporting workflow to streamline the transfer of geospatial information into standardized watershed profiles.\n\n\nWorkflow Development\nThe workflow connected multiple software applications through two complementary automated production processes.\nTabular and Narrative Production\n\nOrganize source geospatial information within ArcGIS geodatabases.\nConduct spatial analysis and aggregate relevant attributes by HUC-8 watershed.\nExport the resulting geodatabase attribute tables as CSV files.\nOrganize and prepare watershed-level information in Microsoft Excel.\nUtilize template-based document automation to populate standardized text and tables.\n\nCartographic Production\n\nDevelop a standardized watershed map template in ArcMap.\nUtilize ArcMap’s automated map series production capabilities to generate individual watershed maps.\nMaintain consistent cartographic design, symbology, and geographic context across the statewide portfolio.\n\nThe resulting maps, narrative descriptions, and statistical tables were combined into standardized watershed profiles.\n\n\n\nConceptual reconstruction of the automated geospatial reporting workflow developed for the New Mexico Multi-Hazard Risk Portfolio.\n\n\n\n\nOperational Benefits\nThe automated workflow was designed to:\n\nReduce repetitive manual data entry.\nImprove consistency between individual watershed profiles.\nReduce opportunities for transcription errors.\nSupport standardized statewide reporting.\nFacilitate subsequent updates to source information.\nImprove the scalability of the reporting process.\nEstablish a repeatable framework for additional hazard assessments.\n\nThe workflow illustrates how existing software applications can be integrated to address organizational needs without requiring the development of a completely new reporting system."
+  },
+  {
+    "objectID": "projects/programs/new-mexico-multi-hazard-risk-portfolio.html#project-deliverables",
+    "href": "projects/programs/new-mexico-multi-hazard-risk-portfolio.html#project-deliverables",
+    "title": "New Mexico Multi-Hazard Risk Portfolio",
+    "section": "Project Deliverables",
+    "text": "Project Deliverables\nThe original Multi-Hazard Risk Portfolio consisted of three complementary forms of information delivery.\n\nPublished Desk Reference\n\n\n\nOriginal Rio Hondo watershed profile from the 2015 Multi-Hazard Risk Portfolio, illustrating the integration of automatically generated maps, narrative descriptions, and standardized watershed statistics.\n\n\nThe published portfolio provided a standardized reference for floodplain managers, emergency management personnel, government agencies, and other stakeholders.\nThe report included statewide analyses, thematic maps, watershed risk prioritization, and individual watershed profiles.\nIndividual watershed profiles incorporated information such as:\n\nWatershed characteristics and geographic extent.\nPopulation and elevation statistics.\nLand ownership.\nDam hazard information.\nFlood mapping availability.\nFlood insurance program participation.\nInsurance policies, claims, and repetitive loss statistics.\nSupporting maps and geographic context.\n\nExplore the original 2015 Multi-Hazard Risk Portfolio\n\n\nInteractive Mapping Applications\nInteractive web mapping resources complemented the published report by allowing users to explore watershed boundaries, geographic characteristics, thematic datasets, and relative risk information.\nThese resources provided an alternative to navigating the complete printed publication and supported exploration of individual geographic areas.\n\n\n\nHistorical screenshots of the watershed-level interactive mapping application and detailed geospatial reference map, as documented in the original Multi-Hazard Risk Portfolio.\n\n\n\n\nGeospatial Data Distribution\nThe underlying geospatial information was made available through the New Mexico Resource Geographic Information System (RGIS) geospatial clearinghouse.\nThis approach supported the reuse of data by government agencies, researchers, and other geospatial professionals.\nBy distributing the report, interactive maps, and underlying datasets, the project supported multiple audiences and levels of technical expertise."
+  },
+  {
+    "objectID": "projects/programs/new-mexico-multi-hazard-risk-portfolio.html#applications-to-strategic-planning-and-resource-allocation",
+    "href": "projects/programs/new-mexico-multi-hazard-risk-portfolio.html#applications-to-strategic-planning-and-resource-allocation",
+    "title": "New Mexico Multi-Hazard Risk Portfolio",
+    "section": "Applications to Strategic Planning and Resource Allocation",
+    "text": "Applications to Strategic Planning and Resource Allocation\nAn important purpose of the portfolio was to support the broader New Mexico CTP program by establishing a defensible basis for prioritizing projects and geospatial data acquisition.\nThe watershed rankings helped inform discussions regarding:\n\nFEMA Risk MAP project priorities.\nWatershed Discovery initiatives.\nAcquisition of high-quality LiDAR data.\nDevelopment of non-regulatory flood risk products.\nIdentification of geospatial data deficiencies.\nFuture hazard mitigation funding opportunities.\n\nThe Rio Hondo Watershed Discovery project provides an example of how statewide prioritization, local stakeholder engagement, and identification of data needs could be connected through the CTP program.\nThe portfolio also supported collaboration between FEMA-related hazard mitigation activities and New Mexico’s broader statewide elevation data acquisition initiatives.\nExplore the FEMA CTP and Risk MAP program management case study\nExplore the Rio Hondo Watershed Discovery project archive"
+  },
+  {
+    "objectID": "projects/programs/new-mexico-multi-hazard-risk-portfolio.html#interagency-collaboration",
+    "href": "projects/programs/new-mexico-multi-hazard-risk-portfolio.html#interagency-collaboration",
+    "title": "New Mexico Multi-Hazard Risk Portfolio",
+    "section": "Interagency Collaboration",
+    "text": "Interagency Collaboration\nDevelopment of the Multi-Hazard Risk Portfolio depended on technical expertise and information from multiple organizations.\nImportant collaborators included:\n\nEarth Data Analysis Center.\nFEMA Region VI.\nNew Mexico Department of Homeland Security and Emergency Management.\nNew Mexico State Floodplain Manager.\nNew Mexico State Hazard Mitigation Officer.\nNew Mexico Silver Jackets.\nU.S. Army Corps of Engineers.\nNew Mexico Office of the State Engineer.\nStatewide geospatial data and elevation acquisition partners.\n\nThe collaboration provided a mechanism for combining geospatial analysis with professional knowledge of natural hazards, infrastructure, community needs, and mitigation priorities."
+  },
+  {
+    "objectID": "projects/programs/new-mexico-multi-hazard-risk-portfolio.html#professional-communication-and-knowledge-sharing",
+    "href": "projects/programs/new-mexico-multi-hazard-risk-portfolio.html#professional-communication-and-knowledge-sharing",
+    "title": "New Mexico Multi-Hazard Risk Portfolio",
+    "section": "Professional Communication and Knowledge Sharing",
+    "text": "Professional Communication and Knowledge Sharing\nI presented the Multi-Hazard Risk Portfolio to state, regional, and national audiences to communicate the project’s objectives, methodology, and potential applications.\nSelected presentations included:\n\n\n\n\n\n\n\n\nDate\nPresentation\nAudience\n\n\n\n\nDecember 2014\nStatewide Hazard Portfolio and related geospatial initiatives\nNew Mexico Silver Jackets\n\n\nFebruary 2015\nStatewide Hazard Risk Portfolio\nFEMA CTP Special Topics Course, Emmitsburg, MD\n\n\nOctober 2015\nNew Mexico Multi-Hazard Risk Portfolio\nFEMA CTP Community of Practice Workshop\n\n\nJanuary 2016\nNew Mexico Multi-Hazard Risk Portfolio\nFEMA Region VI CTP Workshop\n\n\nApril 2016\nGeospatial Modeling to Communicate Natural Hazard Risk\nTennessee Geographic Information Council Annual Conference\n\n\n\nThese presentations provided opportunities to share technical approaches, exchange experiences with other organizations, and communicate the potential benefits of standardized statewide hazard information."
+  },
+  {
+    "objectID": "projects/programs/new-mexico-multi-hazard-risk-portfolio.html#program-expansion-and-legacy",
+    "href": "projects/programs/new-mexico-multi-hazard-risk-portfolio.html#program-expansion-and-legacy",
+    "title": "New Mexico Multi-Hazard Risk Portfolio",
+    "section": "Program Expansion and Legacy",
+    "text": "Program Expansion and Legacy\nThe original 2015 edition focused on flood risk.\nI subsequently authored funding proposals supporting expansion of the portfolio to include wildfire hazards.\nFollowing my departure from EDAC in 2016, the remaining project team continued developing the portfolio and expanding its analytical capabilities.\nSubsequent editions incorporated wildfire and landslide risk, demonstrating the potential of the original geographic and organizational framework to support additional hazard assessments.\nThe September 2018 edition explicitly acknowledges my role in initiating the program in 2015.\n\n\n\nAcknowledgment of my role in initiating New Mexico’s Multi-Hazard Risk Portfolio, published by EDAC on September 30, 2018. The acknowledgment also recognizes the Idaho program that inspired the initiative and the contributions of participating agencies.\n\n\nExplore the flood and wildfire edition\nExplore the September 2018 edition and acknowledgment\nExplore the Multi-Hazard Risk Portfolio project resources on NMFlood.org\nThe continued development of the portfolio illustrates the importance of establishing standardized geographic frameworks, repeatable workflows, accessible data resources, and collaborative organizational processes."
+  },
+  {
+    "objectID": "projects/programs/new-mexico-multi-hazard-risk-portfolio.html#project-outcomes",
+    "href": "projects/programs/new-mexico-multi-hazard-risk-portfolio.html#project-outcomes",
+    "title": "New Mexico Multi-Hazard Risk Portfolio",
     "section": "Project Outcomes",
-    "text": "Project Outcomes\n\nDeveloped initial GIS solutions within approximately 24 hours.\nEstablished two complementary emergency response workflows.\nIntegrated approximately 30,000 address records with 1,392 geographic search units.\nSuccessfully automated the production of 2,784 individual PDF deliverables supporting countywide search operations.- Received positive initial feedback from the requesting stakeholder.\nIdentified opportunities for future workflow standardization and automation.\n\nThe extent of subsequent field deployment and operational outcomes has not been independently verified."
+    "text": "Project Outcomes\n\nInitiated development of a statewide geospatial hazard risk portfolio.\nResearched and authored successful proposals supporting the initial development and subsequent expansion of the program.\nEstablished a standardized HUC-8 geographic reporting framework.\nCoordinated development of a collaborative flood risk prioritization methodology.\nIntegrated diverse geospatial datasets supporting hazard assessment and community planning.\nDeveloped an automated watershed reporting workflow.\nSupported the distribution of technical information through publications, interactive mapping, and geospatial data resources.\nSupported risk-based prioritization of future geospatial data acquisition and hazard mitigation activities.\nPresented project methodologies and accomplishments to state, regional, and national professional audiences.\nEstablished a foundation for subsequent wildfire and landslide risk assessments."
   },
   {
-    "objectID": "projects/programs/hurricane-helene-response.html#technologies-and-methods",
-    "href": "projects/programs/hurricane-helene-response.html#technologies-and-methods",
-    "title": "Hurricane Helene: Rapid Geospatial Support for Disaster Response",
+    "objectID": "projects/programs/new-mexico-multi-hazard-risk-portfolio.html#technologies-and-methods",
+    "href": "projects/programs/new-mexico-multi-hazard-risk-portfolio.html#technologies-and-methods",
+    "title": "New Mexico Multi-Hazard Risk Portfolio",
     "section": "Technologies and Methods",
-    "text": "Technologies and Methods\n\nArcGIS Pro\nArcGIS Online\nArcGIS Survey123\nWeb GIS applications\nSpatial joins\nArcGIS Pro Map Series\nTennessee NG911 address data\nUS Census geography\nMicrosoft Excel\nVisual Basic for Applications (VBA)\nGenerative AI-assisted scripting\nAutomated PDF production"
+    "text": "Technologies and Methods\n\nEsri ArcGIS\nArcGIS geodatabases\nSpatial analysis\nWatershed-level data aggregation\nMulti-criteria risk assessment\nWeighted relative ranking\nCSV data export\nMicrosoft Excel\nTemplate-based document automation\nWeb GIS\nThematic cartography\nGeospatial data management\nMetadata and data dissemination"
   },
   {
-    "objectID": "projects/programs/hurricane-helene-response.html#professional-competencies",
-    "href": "projects/programs/hurricane-helene-response.html#professional-competencies",
-    "title": "Hurricane Helene: Rapid Geospatial Support for Disaster Response",
+    "objectID": "projects/programs/new-mexico-multi-hazard-risk-portfolio.html#professional-competencies",
+    "href": "projects/programs/new-mexico-multi-hazard-risk-portfolio.html#professional-competencies",
+    "title": "New Mexico Multi-Hazard Risk Portfolio",
     "section": "Professional Competencies",
-    "text": "Professional Competencies\nThis project demonstrates experience in emergency response GIS, rapid application development, stakeholder needs assessment, geospatial data integration, project management, workflow automation, public-facing communication, and continuous process improvement."
+    "text": "Professional Competencies\nThis project demonstrates experience in statewide geospatial program development, multi-criteria spatial analysis, hazard risk assessment, strategic resource allocation, grant development, technical team coordination, geospatial data integration, workflow automation, standardized reporting, interagency collaboration, and organizational innovation."
+  },
+  {
+    "objectID": "projects/programs/new-mexico-multi-hazard-risk-portfolio.html#related-portfolio-projects",
+    "href": "projects/programs/new-mexico-multi-hazard-risk-portfolio.html#related-portfolio-projects",
+    "title": "New Mexico Multi-Hazard Risk Portfolio",
+    "section": "Related Portfolio Projects",
+    "text": "Related Portfolio Projects\n\nFEMA Cooperating Technical Partners and Risk MAP Program Management\nRecognition & Impact"
   },
   {
     "objectID": "projects/teaching/map-projection-poster.html",
@@ -2328,7 +2447,7 @@
     "href": "programs-projects.html#emergency-management-hazard-mitigation",
     "title": "Programs & Projects",
     "section": "Emergency Management & Hazard Mitigation",
-    "text": "Emergency Management & Hazard Mitigation\nGeospatial initiatives supporting natural hazard mitigation, emergency preparedness, disaster response, recovery, public safety, and interagency coordination.\n\n\n\n\n\n\n\n\n\n\nHurricane Helene: Rapid Geospatial Support for Disaster Response\n\n\nRapid development of emergency supply distribution mapping and countywide field search resources in Cocke County, Tennessee.\n\n\n\n\n\n\nOct 4, 2024\n\n\n\n\n\n\n\n\n\n\n\n\n\nBuilding New Mexico’s FEMA Cooperating Technical Partners Program\n\n\nEstablishment and management of a statewide, federally funded geospatial program supporting hazard mitigation, flood risk assessment, strategic planning, and interagency…\n\n\n\n\n\n\nJun 1, 2016\n\n\n\n\n\n\nNo matching items"
+    "text": "Emergency Management & Hazard Mitigation\nGeospatial initiatives supporting natural hazard mitigation, emergency preparedness, disaster response, recovery, public safety, and interagency coordination.\n\n\n\n\n\n\n\n\n\n\nHurricane Helene: Rapid Geospatial Support for Disaster Response\n\n\nRapid development of emergency supply distribution mapping and countywide field search resources in Cocke County, Tennessee.\n\n\n\n\n\n\nOct 4, 2024\n\n\n\n\n\n\n\n\n\n\n\n\n\nBuilding New Mexico’s FEMA Cooperating Technical Partners Program\n\n\nEstablishment and management of a statewide, federally funded geospatial program supporting hazard mitigation, flood risk assessment, strategic planning, and interagency…\n\n\n\n\n\n\nJun 1, 2016\n\n\n\n\n\n\n\n\n\n\n\n\n\nNew Mexico Multi-Hazard Risk Portfolio\n\n\nDevelopment of a statewide geospatial hazard risk inventory, watershed prioritization methodology, and automated reporting workflow supporting natural hazard mitigation and…\n\n\n\n\n\n\nSep 30, 2015\n\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "programs-projects.html#statewide-geospatial-infrastructure-data-management",
@@ -2342,6 +2461,6 @@
     "href": "programs-projects.html#program-development-strategic-leadership",
     "title": "Programs & Projects",
     "section": "Program Development & Strategic Leadership",
-    "text": "Program Development & Strategic Leadership\nDevelopment and management of geospatial programs, sponsored initiatives, professional partnerships, organizational resources, and technical capacity.\n\n\n\n\n\n\n\n\n\n\nBuilding New Mexico’s FEMA Cooperating Technical Partners Program\n\n\nEstablishment and management of a statewide, federally funded geospatial program supporting hazard mitigation, flood risk assessment, strategic planning, and interagency…\n\n\n\n\n\n\nJun 1, 2016\n\n\n\n\n\n\nNo matching items"
+    "text": "Program Development & Strategic Leadership\nDevelopment and management of geospatial programs, sponsored initiatives, professional partnerships, organizational resources, and technical capacity.\n\n\n\n\n\n\n\n\n\n\nBuilding New Mexico’s FEMA Cooperating Technical Partners Program\n\n\nEstablishment and management of a statewide, federally funded geospatial program supporting hazard mitigation, flood risk assessment, strategic planning, and interagency…\n\n\n\n\n\n\nJun 1, 2016\n\n\n\n\n\n\n\n\n\n\n\n\n\nNew Mexico Multi-Hazard Risk Portfolio\n\n\nDevelopment of a statewide geospatial hazard risk inventory, watershed prioritization methodology, and automated reporting workflow supporting natural hazard mitigation and…\n\n\n\n\n\n\nSep 30, 2015\n\n\n\n\n\n\nNo matching items"
   }
 ]

@@ -1,0 +1,382 @@
+---
+title: "New Mexico Multi-Hazard Risk Portfolio"
+description: "Development of a statewide geospatial hazard risk inventory, watershed prioritization methodology, and automated reporting workflow supporting natural hazard mitigation and strategic resource allocation."
+date: 2015-09-30
+image: ../../assets/images/projects/ctp/mhrp-watershed-ranking.webp
+categories:
+  - Emergency Management
+  - Hazard Mitigation
+  - Program Leadership
+  - Project Management
+  - Spatial Analysis
+  - Workflow Automation
+  - Data Integration
+  - Web GIS
+toc: true
+---
+![Cover of the original 2015 New Mexico Multi-Hazard Risk Portfolio.](../../assets/images/projects/ctp/mhrp-cover.webp){width="85%"}
+
+## Project Overview
+
+**Organization:** Earth Data Analysis Center (EDAC), University of New Mexico
+
+**Program:** FEMA Cooperating Technical Partners (CTP) / Risk MAP
+
+**Period:** 2014–2016
+
+**Role:** Program Initiator, Lead Grant Writer, Project Manager, and Workflow Developer
+
+**Geographic Scope:** Statewide, New Mexico
+
+The New Mexico Multi-Hazard Risk Portfolio (MHRP) was developed to provide a consistent statewide framework for evaluating natural hazard risk, identifying geospatial data deficiencies, prioritizing mitigation activities, and communicating technical information to government agencies and local stakeholders.
+
+I initiated the program after learning about a related approach from another state's Cooperating Technical Partners representatives during FEMA training at the Emergency Management Institute in Emmitsburg, Maryland.
+
+Recognizing its potential application to New Mexico, I worked with EDAC personnel and interagency partners to adapt the concept to the state's hazard mitigation priorities, available geospatial datasets, and organizational needs.
+
+I researched and authored funding proposals supporting the initial flood hazard portfolio and its subsequent expansion to include wildfire hazards.
+
+The first edition, published in 2015, focused on flood risk and established the foundation for subsequent expansion into additional natural hazards.
+
+## Project at a Glance
+
+| Characteristic | Scope |
+|---|---|
+| Initial publication | 2015 |
+| Geographic coverage | Statewide |
+| Geographic reporting framework | HUC-8 watersheds |
+| Initial hazard focus | Flooding |
+| Flood risk prioritization criteria | 5 |
+| Primary product types | Published desk reference, interactive mapping, and geospatial data |
+| Phase I CTP award | $150,000 |
+| Phase II CTP award | $150,000 |
+| Combined associated award value | $300,000 |
+
+The Phase I and Phase II awards also supported broader CTP program management and community outreach activities. The combined award value should not be interpreted as funding exclusively dedicated to the Multi-Hazard Risk Portfolio.
+
+## The Organizational Challenge
+
+New Mexico faces a range of natural hazards, including riverine flooding, flash flooding, wildfire, post-wildfire flooding, landslides, and debris flows.
+
+State and local agencies require reliable geospatial information to identify areas of elevated risk, assess community vulnerability, prioritize mitigation investments, and determine where additional data acquisition or technical studies are needed.
+
+However, the information required to support these decisions is distributed across numerous datasets, agencies, jurisdictions, and geographic scales.
+
+The challenge was to integrate this information into a consistent framework that could support statewide planning while remaining useful to individual communities and local floodplain managers.
+
+The portfolio was designed to help answer several practical questions:
+
+- Which watersheds contain relatively high concentrations of exposed populations and infrastructure?
+- Where are additional flood risk assessments needed?
+- Which watersheds lack high-quality elevation data or digital flood mapping?
+- Where should limited funding for geospatial data acquisition and mitigation studies be directed?
+- How can complex hazard information be communicated consistently to technical and nontechnical audiences?
+
+## Project Initiation and Funding
+
+The Multi-Hazard Risk Portfolio originated from professional knowledge sharing within the FEMA CTP community.
+
+After learning about Idaho's hazard portfolio approach, I recognized the opportunity to develop a similar resource tailored to New Mexico's needs.
+
+I worked with EDAC staff, state agency representatives, and Silver Jackets partners to identify appropriate datasets, establish analytical priorities, and develop a statewide reporting framework.
+
+Funding for the initiative was incorporated into successive FEMA CTP proposals that I researched and authored.
+
+| Funding Period | Associated Grant | Award |
+|---|---|---:|
+| 2014–2015 | CTP Program Management and Multi-Hazard Risk Portfolio Phase I | $150,000 |
+| 2015–2016 | CTP Program Management, Community Outreach, and Multi-Hazard Risk Portfolio Phase II | $150,000 |
+
+The funding supported development of the initial flood risk portfolio and planning for the subsequent expansion into wildfire risk.
+
+My responsibilities included proposal development, project planning, coordination of technical personnel, workflow development, stakeholder communication, and reporting to FEMA.
+
+## Geographic Reporting Framework
+
+### Hydrologic Unit Code Watersheds
+
+The portfolio utilized eight-digit Hydrologic Unit Code (HUC-8) watersheds as the primary geographic reporting framework.
+
+Watersheds provide a meaningful geographic unit for flood risk assessment because hydrologic processes frequently extend across municipal, county, and tribal boundaries.
+
+Using a standardized watershed framework also allowed geospatial information from numerous sources to be aggregated, compared, and presented consistently across New Mexico.
+
+### Geospatial Data Integration
+
+The initial portfolio integrated information from numerous data sources and thematic areas, including:
+
+- Watershed boundaries and hydrography.
+- Population and demographic information.
+- FEMA flood hazard mapping.
+- National Flood Insurance Program statistics.
+- Essential facilities and community infrastructure.
+- Dam locations and hazard classifications.
+- Federal, state, private, and tribal land ownership.
+- Elevation and terrain characteristics.
+- LiDAR availability and acquisition status.
+- Community and jurisdictional boundaries.
+- Flood insurance claims and repetitive loss information.
+
+These datasets were organized into a consistent geographic framework supporting statewide comparison and individual watershed reporting.
+
+## Flood Risk Prioritization
+
+The initial 2015 portfolio established a methodology for identifying watersheds that warranted additional flood risk assessment and geospatial data acquisition.
+
+Rather than relying exclusively on a single indicator, the project combined quantitative geospatial analysis with professional knowledge from participating agencies.
+
+### Prioritization Criteria
+
+Five equally weighted criteria were used to establish relative watershed priorities.
+
+| Criterion | Weight | Purpose |
+|---|---:|---|
+| Population at Risk | 20% | Identify populations potentially exposed to mapped flood hazards |
+| Area of Non-Federal Land | 20% | Incorporate land ownership and jurisdictional considerations |
+| Essential Facilities at Risk | 20% | Evaluate potential exposure of important community facilities |
+| Dam Hazard Potential | 20% | Incorporate hazards associated with dams |
+| Subject Matter Expertise | 20% | Incorporate additional risk considerations identified by partner agencies |
+
+The criteria and weighting methodology were developed collaboratively with technical personnel and interagency partners.
+
+### Population Exposure
+
+Population exposure was evaluated using Census population data and proximity to available flood hazard mapping.
+
+The analysis identified populations associated with locations within 100 feet of mapped flood hazard areas, using available FEMA Special Flood Hazard Area information or historical Flood Hazard Boundary Map data where appropriate.
+
+This provided a consistent screening-level indicator for comparing relative potential population exposure among watersheds.
+
+### Land Ownership and Essential Facilities
+
+Land ownership information helped incorporate jurisdictional considerations into watershed prioritization.
+
+Essential facility information provided additional context regarding infrastructure and services potentially affected by flooding.
+
+### Dam Hazard Potential
+
+Information from the New Mexico Office of the State Engineer was incorporated to account for dams and their associated hazard potential classifications.
+
+Dams with different hazard potential classifications contributed differently to the overall watershed assessment.
+
+### Subject Matter Expertise
+
+The project recognized that standardized quantitative indicators could not capture every important local or regional hazard consideration.
+
+Members of the New Mexico Silver Jackets interagency team were invited to identify additional watershed priorities based on their professional knowledge and organizational responsibilities.
+
+This provided a mechanism for incorporating factors such as recent wildfires and other locally significant conditions into statewide prioritization.
+
+### Relative Watershed Ranking
+
+The methodology utilized proportional rankings for the individual criteria rather than directly combining raw measurements with different units and scales.
+
+The resulting rankings provided a consistent framework for identifying relative watershed priorities.
+
+The portfolio was intended to support screening, planning, and resource allocation rather than provide site-specific engineering assessments or establish regulatory floodplain designations.
+
+![Figure 13 from the original 2015 Multi-Hazard Risk Portfolio, identifying the ten highest-priority watersheds based on the collaborative flood risk assessment methodology.](../../assets/images/projects/ctp/mhrp-watershed-ranking.webp){width="65%"}
+
+## Automated Watershed Reporting
+
+### The Production Challenge
+
+One of the most significant technical challenges involved producing standardized reports for individual watersheds across New Mexico.
+
+Each watershed required its own geographic context, statistical information, maps, and supporting documentation.
+
+Manually transferring information from GIS databases into individual reports would have required substantial time and introduced opportunities for transcription errors and inconsistencies.
+
+I developed an automated reporting workflow to streamline the transfer of geospatial information into standardized watershed profiles.
+
+### Workflow Development
+
+The workflow connected multiple software applications through two complementary automated production processes.
+
+**Tabular and Narrative Production**
+
+1. Organize source geospatial information within ArcGIS geodatabases.
+2. Conduct spatial analysis and aggregate relevant attributes by HUC-8 watershed.
+3. Export the resulting geodatabase attribute tables as CSV files.
+4. Organize and prepare watershed-level information in Microsoft Excel.
+5. Utilize template-based document automation to populate standardized text and tables.
+
+**Cartographic Production**
+
+1. Develop a standardized watershed map template in ArcMap.
+2. Utilize ArcMap's automated map series production capabilities to generate individual watershed maps.
+3. Maintain consistent cartographic design, symbology, and geographic context across the statewide portfolio.
+
+The resulting maps, narrative descriptions, and statistical tables were combined into standardized watershed profiles.
+
+![Conceptual reconstruction of the automated geospatial reporting workflow developed for the New Mexico Multi-Hazard Risk Portfolio.](../../assets/images/projects/ctp/mhrp-automation-workflow.webp){width="100%"}
+
+### Operational Benefits
+
+The automated workflow was designed to:
+
+- Reduce repetitive manual data entry.
+- Improve consistency between individual watershed profiles.
+- Reduce opportunities for transcription errors.
+- Support standardized statewide reporting.
+- Facilitate subsequent updates to source information.
+- Improve the scalability of the reporting process.
+- Establish a repeatable framework for additional hazard assessments.
+
+The workflow illustrates how existing software applications can be integrated to address organizational needs without requiring the development of a completely new reporting system.
+
+## Project Deliverables
+
+The original Multi-Hazard Risk Portfolio consisted of three complementary forms of information delivery.
+
+### Published Desk Reference
+
+![Original Rio Hondo watershed profile from the 2015 Multi-Hazard Risk Portfolio, illustrating the integration of automatically generated maps, narrative descriptions, and standardized watershed statistics.](../../assets/images/projects/ctp/mhrp-watershed-profile.webp){width="100%"}
+
+The published portfolio provided a standardized reference for floodplain managers, emergency management personnel, government agencies, and other stakeholders.
+
+The report included statewide analyses, thematic maps, watershed risk prioritization, and individual watershed profiles.
+
+Individual watershed profiles incorporated information such as:
+
+- Watershed characteristics and geographic extent.
+- Population and elevation statistics.
+- Land ownership.
+- Dam hazard information.
+- Flood mapping availability.
+- Flood insurance program participation.
+- Insurance policies, claims, and repetitive loss statistics.
+- Supporting maps and geographic context.
+
+[Explore the original 2015 Multi-Hazard Risk Portfolio](https://nmflood.org/wp-content/uploads/2013/10/NM_MHRP2015.pdf)
+
+### Interactive Mapping Applications
+
+Interactive web mapping resources complemented the published report by allowing users to explore watershed boundaries, geographic characteristics, thematic datasets, and relative risk information.
+
+These resources provided an alternative to navigating the complete printed publication and supported exploration of individual geographic areas.
+
+![Historical screenshots of the watershed-level interactive mapping application and detailed geospatial reference map, as documented in the original Multi-Hazard Risk Portfolio.](../../assets/images/projects/ctp/mhrp-interactive-map.webp){width="85%"}
+
+### Geospatial Data Distribution
+
+The underlying geospatial information was made available through the New Mexico Resource Geographic Information System (RGIS) geospatial clearinghouse.
+
+This approach supported the reuse of data by government agencies, researchers, and other geospatial professionals.
+
+By distributing the report, interactive maps, and underlying datasets, the project supported multiple audiences and levels of technical expertise.
+
+## Applications to Strategic Planning and Resource Allocation
+
+An important purpose of the portfolio was to support the broader New Mexico CTP program by establishing a defensible basis for prioritizing projects and geospatial data acquisition.
+
+The watershed rankings helped inform discussions regarding:
+
+- FEMA Risk MAP project priorities.
+- Watershed Discovery initiatives.
+- Acquisition of high-quality LiDAR data.
+- Development of non-regulatory flood risk products.
+- Identification of geospatial data deficiencies.
+- Future hazard mitigation funding opportunities.
+
+The Rio Hondo Watershed Discovery project provides an example of how statewide prioritization, local stakeholder engagement, and identification of data needs could be connected through the CTP program.
+
+The portfolio also supported collaboration between FEMA-related hazard mitigation activities and New Mexico's broader statewide elevation data acquisition initiatives.
+
+[Explore the FEMA CTP and Risk MAP program management case study](fema-ctp-risk-map.qmd)
+
+[Explore the Rio Hondo Watershed Discovery project archive](https://nmflood.org/?page_id=342)
+
+## Interagency Collaboration
+
+Development of the Multi-Hazard Risk Portfolio depended on technical expertise and information from multiple organizations.
+
+Important collaborators included:
+
+- Earth Data Analysis Center.
+- FEMA Region VI.
+- New Mexico Department of Homeland Security and Emergency Management.
+- New Mexico State Floodplain Manager.
+- New Mexico State Hazard Mitigation Officer.
+- New Mexico Silver Jackets.
+- U.S. Army Corps of Engineers.
+- New Mexico Office of the State Engineer.
+- Statewide geospatial data and elevation acquisition partners.
+
+The collaboration provided a mechanism for combining geospatial analysis with professional knowledge of natural hazards, infrastructure, community needs, and mitigation priorities.
+
+## Professional Communication and Knowledge Sharing
+
+I presented the Multi-Hazard Risk Portfolio to state, regional, and national audiences to communicate the project's objectives, methodology, and potential applications.
+
+Selected presentations included:
+
+| Date | Presentation | Audience |
+|---|---|---|
+| December 2014 | Statewide Hazard Portfolio and related geospatial initiatives | New Mexico Silver Jackets |
+| February 2015 | Statewide Hazard Risk Portfolio | FEMA CTP Special Topics Course, Emmitsburg, MD |
+| October 2015 | New Mexico Multi-Hazard Risk Portfolio | FEMA CTP Community of Practice Workshop |
+| January 2016 | New Mexico Multi-Hazard Risk Portfolio | FEMA Region VI CTP Workshop |
+| April 2016 | Geospatial Modeling to Communicate Natural Hazard Risk | Tennessee Geographic Information Council Annual Conference |
+
+These presentations provided opportunities to share technical approaches, exchange experiences with other organizations, and communicate the potential benefits of standardized statewide hazard information.
+
+## Program Expansion and Legacy
+
+The original 2015 edition focused on flood risk.
+
+I subsequently authored funding proposals supporting expansion of the portfolio to include wildfire hazards.
+
+Following my departure from EDAC in 2016, the remaining project team continued developing the portfolio and expanding its analytical capabilities.
+
+Subsequent editions incorporated wildfire and landslide risk, demonstrating the potential of the original geographic and organizational framework to support additional hazard assessments.
+
+The September 2018 edition explicitly acknowledges my role in initiating the program in 2015.
+
+![Acknowledgment of my role in initiating New Mexico's Multi-Hazard Risk Portfolio, published by EDAC on September 30, 2018. The acknowledgment also recognizes the Idaho program that inspired the initiative and the contributions of participating agencies.](../../assets/images/projects/ctp/mhrp-acknowledgment.webp){width="100%"}
+
+[Explore the flood and wildfire edition](https://nmflood.org/wp-content/uploads/2015/10/Multihazard-risk-portfolio-Flood-Fire-Final.pdf)
+
+[Explore the September 2018 edition and acknowledgment](https://nmflood.org/wp-content/uploads/2015/10/mhrp-flood-fire-landslide.pdf#page=2)
+
+[Explore the Multi-Hazard Risk Portfolio project resources on NMFlood.org](https://nmflood.org/?page_id=336)
+
+The continued development of the portfolio illustrates the importance of establishing standardized geographic frameworks, repeatable workflows, accessible data resources, and collaborative organizational processes.
+
+## Project Outcomes
+
+- Initiated development of a statewide geospatial hazard risk portfolio.
+- Researched and authored successful proposals supporting the initial development and subsequent expansion of the program.
+- Established a standardized HUC-8 geographic reporting framework.
+- Coordinated development of a collaborative flood risk prioritization methodology.
+- Integrated diverse geospatial datasets supporting hazard assessment and community planning.
+- Developed an automated watershed reporting workflow.
+- Supported the distribution of technical information through publications, interactive mapping, and geospatial data resources.
+- Supported risk-based prioritization of future geospatial data acquisition and hazard mitigation activities.
+- Presented project methodologies and accomplishments to state, regional, and national professional audiences.
+- Established a foundation for subsequent wildfire and landslide risk assessments.
+
+## Technologies and Methods
+
+- Esri ArcGIS
+- ArcGIS geodatabases
+- Spatial analysis
+- Watershed-level data aggregation
+- Multi-criteria risk assessment
+- Weighted relative ranking
+- CSV data export
+- Microsoft Excel
+- Template-based document automation
+- Web GIS
+- Thematic cartography
+- Geospatial data management
+- Metadata and data dissemination
+
+## Professional Competencies
+
+This project demonstrates experience in statewide geospatial program development, multi-criteria spatial analysis, hazard risk assessment, strategic resource allocation, grant development, technical team coordination, geospatial data integration, workflow automation, standardized reporting, interagency collaboration, and organizational innovation.
+
+## Related Portfolio Projects
+
+- [FEMA Cooperating Technical Partners and Risk MAP Program Management](fema-ctp-risk-map.qmd)
+- [Recognition & Impact](../../recognition.qmd)
