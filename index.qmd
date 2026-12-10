@@ -1,17 +1,20 @@
+
 ---
 title: "Michael Camponovo"
 listing:
   id: featured-work
   contents:
-    - "projects/teaching/*.qmd"
-    - "projects/outreach/*.qmd"
-    - "projects/community/*.qmd"
-    - "projects/geospatial/*.qmd"
-    - "projects/service/*.qmd"
+    - "projects/programs/fema-ctp-risk-map.qmd"
+    - "projects/programs/utk-gist-program.qmd"
+    - "projects/programs/new-mexico-geospatial-infrastructure.qmd"
+    - "projects/programs/tennesseeview.qmd"
+    - "projects/programs/new-mexico-multi-hazard-risk-portfolio.qmd"
+    - "projects/programs/hurricane-helene-response.qmd"
   type: grid
-  sort: "date desc"
+  sort: false
+  grid-columns: 3
   max-items: 6
-  categories: true
+  categories: false
 ---
 
 I am a geospatial professional, program leader, educator, and community-engaged practitioner at the University of Tennessee, Knoxville. My work spans GIS program and project management, environmental applications, emergency management, geospatial data infrastructure, professional development, and higher education.
@@ -20,60 +23,11 @@ Throughout my career, I have collaborated with local, state, and federal agencie
 
 I am particularly interested in connecting geospatial technology, organizational needs, and professional capacity to support informed decision-making, strengthen communities, and develop the next generation of geospatial professionals.
 
-::: {.callout-note title="Portfolio Focus"}
-This site documents selected work in GIS education, workshops and outreach, community-engaged projects, geospatial products, mentoring, service, and professional recognition.
-:::
-
 ## Featured Work
 
-The selected items below highlight examples from across my teaching, outreach, community-engaged GIS, geospatial portfolio, and service work.
+The following case studies highlight selected examples of geospatial program management, technical leadership, scientific data management, workforce development, and applied GIS in support of government agencies and community partners.
 
 ::: {#featured-work}
 :::
 
-## Explore My Work
-
-:::: {layout-ncol=2}
-
-::: {.callout-tip title="Teaching"}
-Applied GIS, cartography, UAVs, remote sensing, spatial analysis, and professional preparation.
-
-[Explore teaching](teaching.qmd)
-:::
-
-::: {.callout-tip title="Workshops & Outreach"}
-FAA Part 107 education, GIS professional development, K--12 educator support, and public-facing geospatial training.
-
-[Explore outreach](outreach.qmd)
-:::
-
-::: {.callout-tip title="Community GIS Projects"}
-Applied mapping, UAV, remote sensing, and geospatial projects developed with community partners and students.
-
-[Explore community projects](community-projects.qmd)
-:::
-
-::: {.callout-tip title="Geospatial Portfolio"}
-Selected maps, web applications, UAV products, cartographic outputs, spatial analyses, and geospatial communication materials.
-
-[Explore geospatial work](geospatial-portfolio.qmd)
-:::
-
-::: {.callout-tip title="Mentoring & Student Success"}
-Undergraduate research, conference preparation, career pathways, professional networking, and student development.
-
-[Explore mentoring](mentoring.qmd)
-:::
-
-::: {.callout-tip title="Service & Leadership"}
-Professional organization service, program development, conference planning, outreach leadership, and community engagement.
-
-[Explore service](service.qmd)
-:::
-
-::::
-
-## Recognition and Contact
-
-- [Awards & Recognition](recognition.qmd)
-- [CV / Contact](cv.qmd)
+[Explore all programs and projects](programs-projects.qmd)
