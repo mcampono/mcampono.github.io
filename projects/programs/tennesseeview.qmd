@@ -1,0 +1,122 @@
+---
+title: "TennesseeView — Statewide Remote Sensing Education and Workforce Development"
+description: "Collaborative grant development, technical training, and implementation of statewide UAV and Earth observation education initiatives."
+date: 2026-12-10
+image: ../../assets/images/projects/tennesseeview/tnview-workforce-framework.webp
+categories:
+  - Program Leadership
+  - Grant Management
+  - Remote Sensing
+  - UAV
+  - Stakeholder Engagement
+  - Workforce Development
+  - Education and Outreach
+toc: true
+---
+
+## Project Overview
+
+**Organization:** TennesseeView, University of Tennessee, Knoxville; AmericaView consortium
+
+**Role:** Founding consortium member (2022); Co-Principal Investigator on the 2023–2024 grant; educational outreach development and implementation lead for assigned 2026–2027 activities
+
+**Period:** 2022–present
+
+TennesseeView promotes remote sensing, Earth observation, and geospatial education, research, and utilization across Tennessee. My involvement has evolved from promoting student research and professional development opportunities to designing, budgeting, and implementing statewide technical education and outreach activities.
+
+![TennesseeView consortium logo.](../../assets/images/projects/tennesseeview/tnview-logo.webp){width="35%"}
+
+## Project at a Glance
+
+| Component | Scope |
+|---|---|
+| Founding consortium | 24 members representing 14 organizations in February 2022 |
+| 2023–2024 grant | $10,000 consortium budget; Co-PI |
+| 2026 training delivery | Two Decoding Part 107 workshops; approximately 22 participants combined |
+| 2026–2027 grant | $40,000 consortium budget |
+| Assigned outreach activities | $11,566 in non-labor costs; $16,652 including associated student wages and fringe |
+| Implementation responsibilities | Curriculum development, student hiring and coordination, purchasing, workshop delivery, and symposium planning |
+
+![Conceptual workforce development framework for TennesseeView's expanded education and outreach strategy.](../../assets/images/projects/tennesseeview/tnview-workforce-framework.webp){width="100%"}
+
+## Consortium Establishment and Early Contributions
+
+TennesseeView was accepted into AmericaView in February 2022. I was one of the original consortium members. Under the leadership of Dr. Qiusheng Wu, and in collaboration with Natalie Robbins and Stacy Curry Johnson, early activities emphasized remote sensing research, student fellowships, learning resources, and student presentation opportunities through the Tennessee Geographic Information Council (TNGIC).
+
+In June 2023, I contributed ideas for statewide student remote sensing competitions, professional development webinars, Tennessee-focused K–12 instructional resources, and training for educators. The 2023–2024 Request for Continued Assistance identified me and Dr. Liem Tran as Co-PIs, with Dr. Wu serving as PI. My operational involvement at that stage primarily consisted of promoting opportunities and encouraging student participation rather than directing the consortium's research and financial activities.
+
+![TennesseeView program evolution and the progression of my responsibilities.](../../assets/images/projects/tennesseeview/tnview-program-timeline.webp){width="100%"}
+
+The consortium's research and educational work encompasses applications ranging from web GIS and imagery analysis to wetland hydrology and terrain analysis. These examples illustrate the breadth of the network's research, rather than projects I personally conducted.
+
+![Representative research themes featured on the TennesseeView website, including web mapping, aerial imagery, wetland hydrologic connectivity, terrain analysis, and automated sinkhole detection.](../../assets/images/projects/tennesseeview/tnview-outreach-materials.webp){width="100%"}
+
+## Technical Training and Student Engagement
+
+In April 2026, I delivered **Decoding Part 107** at the TNGIC Annual Conference in Franklin, Tennessee. Approximately 20 people attended the workshop, within a conference attended by more than 300 people. I subsequently delivered the workshop through the ORAU summer professional development program for K–12 educators, with two teachers participating.
+
+The workshop helps participants interpret sectional charts, airspace classifications, METAR and TAF weather reports, airport diagrams, and regulatory terminology. It combines guided instruction with practice and supplemental materials. Its purpose is to establish a foundation for further exam preparation, rather than promise immediate certification.
+
+![Representative instructional illustration addressing UAV altitude concepts and operations near structures.](../../assets/images/projects/tennesseeview/tnview-part107-curriculum.webp){width="100%"}
+
+![ORAU professional development program announcement identifying the Decoding Part 107 workshop and its intended educator audience.](../../assets/images/projects/tennesseeview/tnview-part107-orau.webp){width="100%"}
+
+![Google Classroom resources for Decoding Part 107, including presentation slides and participant handouts.](../../assets/images/projects/tennesseeview/tnview-part107-tngic.webp){width="100%"}
+
+TennesseeView's collaboration with TNGIC also supports student research presentations, awards, and professional networking. I promote these opportunities to students as part of my ongoing workforce development responsibilities.
+
+![First-place student paper award presentation at the 2026 TNGIC Annual Conference, supported by TennesseeView.](../../assets/images/projects/tennesseeview/tnview-student-engagement.webp){width="85%"}
+
+## Strategic Program Development and Grant Planning
+
+In May 2026, I proposed expanding the consortium's educational activities through recurring regional Part 107 workshops, a practical follow-up workshop, a statewide UAVs in Education Symposium, and additional educational outreach. I identified a need for training that extends beyond regulatory knowledge to safe, responsible, technically competent UAV operations.
+
+Working with TennesseeView leadership and consortium partners, I developed detailed budgets for five outreach and training activities, refined their scopes, and helped prepare the expanded grant proposal through multiple revisions. Dr. Wu developed the floor puzzle initiative and retained overall PI responsibilities, including budget oversight, sponsor reporting, and development of the performance measurement framework.
+
+The 2026–2027 proposal requests $40,000 for the period October 1, 2026 through September 30, 2027, compared with $10,000 for 2023–2024. This is a consortium-level funding comparison, not a claim that my contributions alone caused the increase. Sponsor and institutional approvals were received in late 2026, enabling implementation of the funded activities.
+
+![Aggregate TennesseeView grant budget and assigned outreach activity allocations; figures reflect the documented proposal, not actual expenditures.](../../assets/images/projects/tennesseeview/tnview-grant-budget.webp){width="100%"}
+
+| Assigned activity | Non-labor allocation |
+|---|---:|
+| Continue Decoding Part 107 workshops | $3,043 |
+| UAVs in Education Symposium | $3,717 |
+| Develop practical UAV operations workshop | $2,897 |
+| TennesseeView button outreach supplies | $424 |
+| Custom TennesseeView pop-up shelter | $1,485 |
+| **Total** | **$11,566** |
+
+An additional $4,710 in student wages and $376 in associated fringe benefits support workshop preparation and logistics, bringing the associated allocation to $16,652. These are budgeted resources for assigned implementation responsibilities, not independently controlled funds or realized expenditures.
+
+## Implementation and Program Operations
+
+Following approval, my responsibilities include hiring and coordinating student assistants, developing instructional resources, ordering supplies and equipment within sponsor and university requirements, coordinating partners and event logistics, and delivering the funded educational activities.
+
+The expanded initiative includes three regional Part 107 offerings, updated weather instruction and participant materials, a new practical UAV operations workshop, and a one-day UAVs in Education Symposium. The practical workshop will emphasize mission planning, field procedures, weather and airspace decision-making, safety checklists, inspection routines, and responsible use of imagery and Earth observation data.
+
+The symposium is intended to connect educators, students, and professionals through presentations, demonstrations, networking, and resource sharing. Reusable outreach supplies and a branded shelter will support future educational and public-facing activities.
+
+![Implementation roadmap for the approved 2026–2027 outreach initiatives, showing planned deliverables rather than completed outcomes.](../../assets/images/projects/tennesseeview/tnview-implementation-roadmap.webp){width="100%"}
+
+As of December 2026, these expanded activities are in the implementation and planning stage. Workshop dates and locations are subject to coordination and applicable approvals; no future events or participant outcomes are represented here as completed.
+
+## Performance Measurement and Continuous Improvement
+
+The grant's performance framework, developed by the PI, tracks workshop delivery and attendance, symposium participation, student awards and fellowships, partner engagement, outreach resources, and available digital engagement indicators. A planned follow-up survey approximately 90 days after each Part 107 workshop will collect self-reported examination and certification outcomes.
+
+My role is to support implementation of these activities and their documentation. The framework moves beyond counting events toward evaluating reach, reusable educational resources, and workforce development outcomes. No certification pass rates or other future outcomes are claimed at this stage.
+
+## Management Significance
+
+TennesseeView illustrates how I translate stakeholder needs and professional experience into funded program activities with defined scopes, budgets, staffing requirements, and deliverables. My responsibilities combine collaborative proposal development, technical instruction, resource planning, student personnel coordination, procurement, and statewide outreach implementation, within the broader governance of a PI-led grant program.
+
+## Related Projects
+
+- [Geographic Information Science & Technology Program Development and Management](utk-gist-program.qmd) — academic program leadership, UAV curriculum development, technology planning, and workforce alignment.
+- [Strategic Organizational Assessment & Business Process Improvement](utk-organizational-action-project.qmd) — strategic assessment, process improvement, and financial planning.
+
+## Supporting Documentation
+
+- [TennesseeView](https://tnview.utk.edu/) — consortium information and research resources.
+- [AmericaView](https://americaview.org/) — national consortium.
+- TennesseeView founding correspondence, February 2022; grant planning correspondence, June 2023 and May 2026; Grant Year 2023 Request for Continued Assistance; Grant Year 2026 proposal for October 2026–September 2027; workshop materials and event documentation. Internal grant records are summarized in aggregate rather than reproduced with individual compensation details.
