@@ -1,0 +1,184 @@
+---
+title: "Geographic Information Science & Technology Program Development and Management"
+description: "Establishing and managing an emerging undergraduate geospatial program through strategic planning, operational assessment, curriculum improvement, technology coordination, and stakeholder engagement."
+date: 2025-12-31
+image: ../../assets/images/projects/utk-gist/gist-strategic-planning-cycle.webp
+categories:
+  - Program Leadership
+  - Strategic Planning
+  - Process Improvement
+  - GIS
+  - Stakeholder Engagement
+  - Workforce Development
+  - Performance Management
+toc: true
+---
+
+## Project Overview
+
+**Organization:** University of Tennessee, Knoxville, Department of Geography and Sustainability
+
+**Role:** GIST Program Director (2022–2025); GIS Outreach Coordinator (2016–present); Interim GIS Lab Manager (May–October 2023)
+
+**Period:** Program development through 2020–2021, operational launch in 2022, program leadership through 2025, and continuing curriculum and workforce development in 2026.
+
+My work on the Geographic Information Science and Technology (GIST) program encompassed the development of a standalone Bachelor of Science degree, the establishment of program management practices, and the ongoing alignment of academic offerings with student needs and professional expectations. I approached the program as an interconnected system of curriculum, personnel, technology, institutional processes, and stakeholder relationships rather than simply a collection of courses.
+
+## Project at a Glance
+
+| Component | Scope |
+|---|---|
+| Program establishment | Collaborative development of the standalone BS in GIST |
+| Program leadership | 2022–2025 |
+| Curriculum management | Targeted revisions in 2023; 14 submissions in 2024; further proposals in 2026 |
+| Strategic planning | Annual GIST planning retreats |
+| Graduate outcomes | 10 initial BS graduates through Spring 2025; 100% placement reported at the June 2025 retreat |
+| Alumni engagement | Ongoing first-destination tracking since 2016 |
+| Technology operations | Interim laboratory management, technology planning, and UAV curriculum development |
+
+![Strategic program management cycle, integrating planning, delivery, assessment and improvement.](../../assets/images/projects/utk-gist/gist-strategic-planning-cycle.webp){width="100%"}
+
+## Establishing the Standalone Degree
+
+Before the standalone BS was established, geospatial education was offered through a concentration within the Geography BA. I participated in the team developing the new degree, researching comparable programs, contributing to curriculum planning, soliciting letters of support from geospatial professionals, and coordinating opportunities for students to meet with the Tennessee Higher Education Commission (THEC) evaluation team.
+
+The November 30, 2020 New Academic Program Proposal documented the proposed degree, institutional capacity, curriculum, implementation timeline, and alignment with state and institutional priorities. Although the degree was approved with an intended Fall 2021 implementation, it did not appear in the academic catalog until Fall 2022. My appointment as director coincided with its initial catalog implementation, creating a need to establish management processes for an emerging program.
+
+![Cover of the November 2020 New Academic Program Proposal.](../../assets/images/projects/utk-gist/gist-thec-proposal.webp){width="75%"}
+
+
+![Table of contents from the original academic program proposal.](../../assets/images/projects/utk-gist/gist-thec-proposal-contents.webp){width="75%"}
+
+
+![Representative slide from the THEC program presentation.](../../assets/images/projects/utk-gist/gist-thec-presentation.webp){width="100%"}
+
+
+## Strategic Planning and Stakeholder Engagement
+
+I implemented annual GIST planning retreats to bring faculty and staff together around program priorities, curriculum, course scheduling, enrollment, laboratory resources, recruitment, professional events, and graduate outcomes. These retreats provided a recurring forum for reviewing evidence and coordinating decisions across functions. Other groups in the department subsequently adopted the retreat approach.
+
+My approach to program management combined quantitative monitoring with ongoing communication among current students, academic advisors, faculty, staff, alumni, employers, and departmental leadership.
+
+Undergraduate students were an essential source of information about curriculum effectiveness. Through conversations with successive cohorts, I learned about their experiences in courses within and outside the department, gaps in technical preparation, barriers to progression, and the relevance of course content. Their feedback informed recommendations for degree requirements, including computer science preparation for GIS programming. Students also shared their experiences identifying and applying for internships, enabling me to evaluate opportunities and promote relevant ones to subsequent cohorts.
+
+Regular meetings with the department's academic advisor, Tommy Brown, complemented student feedback by identifying current and anticipated challenges involving prerequisites, scheduling, and degree requirements. This collaboration directly informed proposed mathematics revisions to better align the BS with existing STEM pathways.
+
+![Complementary sources of evidence supporting program management decisions.](../../assets/images/projects/utk-gist/gist-stakeholder-feedback-model.webp){width="100%"}
+
+## Aligning Program Capacity with Student Needs
+
+Effective program management requires more than expanding the number of courses, services, or opportunities an organization offers. It requires ensuring that existing resources are aligned with stakeholder needs and that essential services can be delivered reliably.
+
+As GIST Program Director, I monitored course enrollment, catalog offerings, scheduling frequency, instructional capacity, and degree requirements to identify operational bottlenecks. Although the number of undergraduate GIST courses listed in the catalog increased over time, required courses were not always offered frequently enough to support timely degree completion without individual course substitutions.
+
+I implemented annual program planning retreats to bring these issues to the attention of faculty and departmental leadership, advocating for reliable delivery of required courses before further curriculum expansion.
+
+![Catalog course counts as an operational diagnostic rather than a measure of successful delivery.](../../assets/images/projects/utk-gist/gist-course-capacity-analysis.webp){width="100%"}
+
+The catalog counts describe the range of courses that could be offered, not the number actually delivered in a given year. I advocated assessing required-course frequency, available seats, scheduling conflicts, and student progression alongside those counts.
+
+I reviewed proposed schedules before publication, coordinating with academic advising and faculty to identify conflicts and capacity issues. In one documented scheduling review for Spring 2025, I worked with departmental colleagues to identify a missing GEOG 311 laboratory section representing 20 seats and proposed adjustments to resolve conflicts between GIS and transportation courses. The review considered instructors, teaching assistants, room availability, and student access.
+
+![Example of a calendar-based course scheduling review.](../../assets/images/projects/utk-gist/gist-course-scheduling.webp){width="100%"}
+
+
+## Curriculum Management and Process Improvement
+
+My curriculum management efforts focused on removing unnecessary barriers, improving alignment between published requirements and actual course availability, making better use of existing instructional resources, and introducing new academic opportunities where specific student or workforce needs had been identified.
+
+I worked with faculty, advisors, students, and departmental leadership to identify issues, assess dependencies, develop revisions, and navigate formal curriculum review. Changes often required substantial lead time before appearing in the academic catalog.
+
+![Curriculum improvement workflow, from stakeholder feedback through formal review and implementation.](../../assets/images/projects/utk-gist/gist-curriculum-improvement.webp){width="100%"}
+
+### Targeted revisions in 2023
+
+Three distinct revisions illustrate the types of operational issues I addressed:
+
+| Initiative | Problem and response |
+|---|---|
+| GIS minor eligibility | Revised restrictions that prevented Geography BA students outside the GIS concentration from earning a GIS minor. |
+| Mathematics requirements | Proposed MATH 132 as an acceptable option and removal of redundant advanced mathematics choices, reflecting advisor feedback and existing STEM pathways. |
+| Upper-division core flexibility | Proposed GEOG 517, Database Design for Spatial Data Science, as an alternative for specified core requirements to support timely progression. |
+
+The September 2023 forms identified Fall 2024 as the intended effective term and anticipated no additional staffing or financial impact. These examples illustrate how targeted policy changes could address student needs using existing resources. Mathematics revisions also required further coordination, as reflected in the 2024 retreat agenda.
+
+![September 2023 proposal addressing flexibility in upper-division GIST degree requirements.](../../assets/images/projects/utk-gist/gist-curriculum-revision-example.webp){width="85%"}
+
+
+### Comprehensive review in 2024
+
+I conducted a broader review of degree requirements, course listings, prerequisites, and experiential learning options, resulting in 14 curriculum submissions in 2024. Examples of issues considered included:
+
+- Adding computer science preparation recommended by undergraduate students for the GIS programming sequence.
+- Improving access to internship and undergraduate research credits across degree and minor pathways.
+- Aligning special-topics course options with published program requirements and advising timelines.
+- Evaluating required-course availability, geospatial ethics, and the appropriate use of existing courses.
+- Developing interdisciplinary uncrewed aerial systems (UAS) curriculum.
+
+These were coordinated program-level efforts; proposals, approvals, and actual course delivery are distinct stages and not all recommendations were adopted.
+
+### Continued curriculum development in 2026
+
+After concluding my appointment as program director, I continued contributing to curriculum development. Two September 2026 submissions for the 2027–2028 catalog illustrate this work:
+
+**GEOG 409 — GIS for Human and Urban Applications.** I proposed modernizing an existing course's title and description and removing the GEOG 411 prerequisite to improve access for students outside the GIST curriculum. The Curriculog impact report identified 17 catalog references, including a term-by-term listing, across disciplines such as public health, sustainability, computational social science, and natural resource economics. The proposal documented consultation with impacted programs and anticipated no additional resources.
+
+**GEOG 316 — Uncrewed Aerial Systems Certification Preparation.** I proposed a one-credit, asynchronous course without prerequisites to prepare students across disciplines for the FAA Part 107 knowledge examination. The course is designed to complement the existing hands-on GEOG 314 course rather than duplicate its flight and data collection components. The proposal anticipated no additional resources.
+
+Both are proposals for a future catalog; this case study does not claim that they have been approved or implemented.
+
+![Cross-program impact report for the proposed GEOG 409 revision.](../../assets/images/projects/utk-gist/gist-curriculum-impact-analysis.webp){width="85%"}
+
+
+![Timeline of program establishment, curriculum review, operational assessment and continuing contributions.](../../assets/images/projects/utk-gist/gist-curriculum-timeline.webp){width="100%"}
+
+## Technology and Resource Management
+
+From May through October 2023, I served as interim GIS laboratory manager, supporting the transition between permanent managers and coordinating laboratory readiness for the academic year. My responsibilities included software and hardware planning, technical support coordination, and preparation of instructional resources.
+
+The broader laboratory environment supported desktop GIS, remote sensing, UAVs, LiDAR, multispectral and thermal imaging, GNSS, and other field data collection technologies. Working with laboratory staff and faculty, I helped evaluate technology requirements, prepare teaching assistants, and prioritize resources for instructional and research needs.
+
+I also evaluated changing federal requirements affecting UAV equipment and considered strategies for transitioning to compliant platforms. This work informed subsequent equipment planning and professional training initiatives; it did not constitute a completed fleet replacement or procurement.
+
+![GIS laboratory or field data collection resources supporting the program.](../../assets/images/projects/utk-gist/gist-lab-resources.webp){width="100%"}
+
+
+## Interdisciplinary UAV Curriculum
+
+I helped lead development of UAV academic opportunities informed by comparative research into other institutions, professional credential requirements, and interdisciplinary needs. The work included collaboration with faculty and staff in Geography, Art, and Journalism and Media, as well as evaluating course availability and curricular dependencies.
+
+By the June 2025 planning retreat, GEOG 314, Introduction to Uncrewed Aerial Systems, and the Applications of Uncrewed Aerial Systems undergraduate certificate were reported approved. The broader development effort also included proposals for additional pathways, including a minor and the later standalone certification preparation course.
+
+The objective was to connect regulatory knowledge, practical flight and data collection skills, and disciplinary applications to meaningful workforce preparation.
+
+![UAV instruction or field operations associated with geospatial workforce preparation.](../../assets/images/projects/utk-gist/gist-uav-development.webp){width="100%"}
+
+
+## Performance Monitoring and Workforce Alignment
+
+I developed and maintained program monitoring resources, including spreadsheets and Power BI dashboards, to evaluate enrollment, course inventory, course-level enrollment, and graduate outcomes. These resources supported annual planning discussions and helped distinguish program activity from meaningful measures of student success.
+
+![Program performance dashboard, with sensitive information removed.](../../assets/images/projects/utk-gist/gist-program-dashboard.webp){width="100%"}
+
+
+The June 2025 planning retreat reported 100% placement among the first ten BS GIST graduates through Spring 2025, including employment, postgraduate internships, graduate education, and research activity. This was a small initial cohort and a point-in-time report, not a guarantee of future placement or evidence of a causal effect of any single initiative. Enrollment remained a continuing recruitment and planning priority.
+
+Since 2016, I have maintained contact with hundreds of alumni across departmental programs, with first-destination outcomes as a primary focus. Initially informal, this work became more structured through collaboration with career development staff. Information gathered through LinkedIn, email, direct communication, conferences, and professional gatherings helped identify evolving workforce needs, relevant internship opportunities, and potential curriculum improvements.
+
+My professional networks also supported campus recruitment, employer engagement, student participation in professional conferences, and experiential learning opportunities. The career coaching guide developed during my Professional MBA ultimately evolved into the GEOG 499 professional development curriculum.
+
+![Alumni-informed continuous program improvement.](../../assets/images/projects/utk-gist/gist-alumni-feedback-cycle.webp){width="100%"}
+
+## Management Lessons and Continuing Impact
+
+This experience reinforced the importance of aligning strategic priorities with operational capacity, using stakeholder feedback alongside quantitative evidence, and evaluating downstream impacts before introducing organizational changes. It also demonstrated the need for clear communication, coordinated review, and alignment between responsibility, authority, and access to information.
+
+My contributions included establishing recurring planning practices, developing performance monitoring resources, coordinating curriculum review, supporting laboratory operations, and connecting academic programs with professional opportunities. Continued work in curriculum development and workforce preparation after my directorship reflects my ongoing commitment to those objectives.
+
+## Related Project
+
+- [Strategic Organizational Assessment & Business Process Improvement](utk-organizational-action-project.qmd) — my 2019–2020 Professional MBA project, which examined organizational strategy, process redesign, financial feasibility, and student professional development.
+
+## Supporting Documentation
+
+This case study draws on the November 2020 New Academic Program Proposal and THEC presentation; September 2023 curriculum revision forms; August 2024 curriculum review; 2024 and 2025 GIST planning retreat documentation; Fall 2025 schedule visualization and Spring 2025 scheduling correspondence; September 2026 Curriculog proposals; and firsthand experience. Internal records are summarized rather than reproduced where they contain sensitive information.

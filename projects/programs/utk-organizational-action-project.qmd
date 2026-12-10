@@ -64,7 +64,7 @@ My market opportunity analysis identified several categories of competing or alt
 - Other academic programs within the University of Tennessee.
 
 ![Original October 2019 market opportunity analysis identifying alternative providers of geography education and professional training.](../../assets/images/projects/utk-oap/oap-market-opportunity-analysis.webp){width="100%"}
--->
+
 
 ### Competitive Analysis
 
@@ -113,7 +113,7 @@ Second, discipline-specific career guidance was often reactive and depended on s
 I evaluated these processes using the FACE framework: speed, accuracy, cost-effectiveness, and ease of use. This assessment considered not only staff time and processing costs but also the opportunity costs associated with students missing internships, research experiences, application deadlines, and other career development opportunities.
 
 ![Original current-state process map illustrating one of the pathways for declaring an academic major and the associated communication dependencies.](../../assets/images/projects/utk-oap/oap-current-state-process.webp){width="100%"}
--->
+
 
 ### Future-State Process Design
 
@@ -124,7 +124,7 @@ I proposed two complementary improvements to the existing workflows.
 **Discipline-specific career coaching.** The proposed coaching guide would provide students with a consistent foundation for exploring careers, identifying relevant experiences, preparing application materials, and making informed decisions throughout their academic programs. The objective was to reduce dependence on chance encounters or prior familiarity with higher education and to enable students to take greater ownership of their development.
 
 ![Original proposed future-state major and minor declaration process, incorporating standardized intake and automated notifications.](../../assets/images/projects/utk-oap/oap-future-state-process.webp){width="100%"}
--->
+
 
 The proposed automated declaration workflow was not ultimately implemented. The career coaching concept, however, continued to develop and became the foundation of my GEOG 499 professional development curriculum.
 
@@ -183,7 +183,7 @@ The implementation plan distinguished initial development and testing from ongoi
 The October 2020 change-readiness report estimated approximately 26 weeks to reach beta status. The November presentation also documented early work on the declaration process and sharing a working coaching guide with graduating seniors for feedback.
 
 ![Original implementation timeline for development of the discipline-specific career coaching guide, presented in November 2020.](../../assets/images/projects/utk-oap/oap-implementation-timeline.webp){width="100%"}
--->
+
 
 These were proposed implementation milestones, not a record of completed deployment.
 
@@ -208,7 +208,7 @@ My primary focus has been first-destination outcomes within one year of graduati
 The original MBA presentation proposed a reinforcing relationship between engaged students, successful professionals, and alumni who give back to the program. This concept continues to inform my approach to student mentoring and professional engagement.
 
 ![Original November 2020 presentation slide illustrating the proposed relationship between engaged students, successful professionals and alumni contributions.](../../assets/images/projects/utk-oap/oap-student-success-cycle.webp){width="85%"}
--->
+
 
 ## Project Outcomes and Limitations
 
@@ -248,7 +248,5 @@ The original reports and presentations are retained in my personal professional 
 
 - [FEMA Cooperating Technical Partners and Risk MAP Program Management](fema-ctp-risk-map.qmd)
 - [New Mexico Geospatial Data Infrastructure, Governance & Stewardship](new-mexico-geospatial-infrastructure.qmd)
-
-<!-- Add the GIST program management case study link after that page exists:
 - [University of Tennessee GIST Program Development & Management](utk-gist-program.qmd)
--->
+
