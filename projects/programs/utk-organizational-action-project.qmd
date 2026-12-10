@@ -1,0 +1,254 @@
+---
+title: "Strategic Organizational Assessment & Business Process Improvement"
+description: "A year-long Professional MBA Organizational Action Project examining strategic positioning, operational processes, financial feasibility, and organizational change in higher education."
+date: 2020-11-14
+image: ../../assets/images/projects/utk-oap/oap-project-framework.webp
+categories:
+  - Strategic Planning
+  - Program Leadership
+  - Process Improvement
+  - Financial Analysis
+  - Project Management
+  - Stakeholder Engagement
+  - Workforce Development
+  - Performance Management
+toc: true
+---
+
+## Project Overview
+
+**Organization:** University of Tennessee, Knoxville, Department of Geography (now Geography and Sustainability)
+
+**Program:** Professional Master of Business Administration (ProMBA), Organizational Action Project (OAP)
+
+**Period:** 2019–2020
+
+**Role:** Project Author and Analyst
+
+**Faculty Advisor:** Dr. Tim Munyon
+
+As part of my Professional MBA, I conducted a year-long organizational assessment of the Department of Geography at the University of Tennessee, Knoxville. Rather than evaluating a hypothetical business, I applied strategic management, operational analysis, financial modeling, and change management methods to the organization in which I worked.
+
+The project examined how the department could strengthen its strategic position, improve the value it delivered to undergraduate students, and develop more consistent processes for preparing students for employment and graduate education.
+
+The resulting recommendations addressed both organizational performance and the experiences of the people the organization served. Several of these priorities subsequently informed my professional work, including my responsibilities as GIST Program Director from 2022 through 2025.
+
+## Project at a Glance
+
+| Component | Scope |
+|---|---|
+| Project duration | Approximately one academic year |
+| Principal project phases | 3 |
+| Principal graded deliverables | 9 |
+| Critical processes identified | 5 |
+| Operational processes selected for detailed redesign | 2 |
+| Financial evaluation horizon | 4 years |
+| Financial scenarios | Worst, base and best case |
+| Primary beneficiaries | Undergraduate students |
+
+![Overview of the three phases of the 2019–2020 Organizational Action Project.](../../assets/images/projects/utk-oap/oap-project-framework.webp){width="100%"}
+
+## Phase 1: Strategic Assessment
+
+### Market Definition and Macroenvironmental Analysis
+
+The first phase examined the external environment in which the department operated. I defined the relevant market as postsecondary geography education and professional training rather than limiting the analysis to traditional university geography departments.
+
+The analysis evaluated demographic trends, economic conditions, technology, higher education demand, and other macroenvironmental forces. Particular attention was given to the implications of changing enrollment patterns, regional demand, and emerging alternatives to conventional academic programs.
+
+My market opportunity analysis identified several categories of competing or alternative educational providers:
+
+- Regional public universities and nationally recognized research universities.
+- Private universities and two-year public institutions.
+- Online course providers and commercial training organizations.
+- Other academic programs within the University of Tennessee.
+
+![Original October 2019 market opportunity analysis identifying alternative providers of geography education and professional training.](../../assets/images/projects/utk-oap/oap-market-opportunity-analysis.webp){width="100%"}
+-->
+
+### Competitive Analysis
+
+I applied the RiDUCES framework to evaluate rivalry, downstream and upstream relationships, complementors, entry and exit, and substitutes. The analysis examined competition for undergraduate students, faculty and staff, research funding, and other resources at regional and national scales.
+
+I also evaluated organizational capabilities relative to selected competitors, including program design, instructional delivery, marketing, financing, management, and adaptation to changing conditions.
+
+This work identified opportunities to improve program visibility, leverage existing professional relationships, and strengthen the value proposition for students. The analysis also recognized that alternative educational models and professional credentials could influence future demand.
+
+### Strategic Priorities
+
+The first phase identified three broad opportunities:
+
+1. Improve student attraction and recruitment.
+2. Enhance and communicate the value of the undergraduate experience.
+3. Strengthen relationships with external stakeholders.
+
+These findings provided the foundation for the subsequent operational assessment.
+
+## Phase 2: Business Process Improvement
+
+### Critical Process Identification
+
+In early 2020, I identified five organizational processes that warranted improvement.
+
+| Process | Improvement opportunity |
+|---|---|
+| Student attraction and recruitment | Establish and evaluate more consistent recruitment strategies |
+| Onboarding and socialization | Integrate new students into departmental resources and networks earlier |
+| Professional development and career coaching | Provide consistent, discipline-specific preparation for employment and graduate school |
+| Departmental measurement | Develop internal metrics to support evidence-informed decisions |
+| Stakeholder communication | Improve communication with students, alumni and other stakeholders |
+
+I selected professional development and career coaching for detailed analysis because of its potential to improve student outcomes and the feasibility of advancing the work within the remaining project period.
+
+### Current-State Process Analysis
+
+I interviewed departmental undergraduate advisors and examined how students declared their academic programs, received departmental communications, and accessed career guidance.
+
+The analysis identified two closely related operational problems.
+
+First, students could enter the department through multiple declaration pathways. Differences in notification and manual processing created opportunities for delays and omissions, including students missing departmental communications.
+
+Second, discipline-specific career guidance was often reactive and depended on students knowing which questions to ask. Because much of the formal professional development instruction occurred in the final year, students could discover important opportunities too late to participate.
+
+I evaluated these processes using the FACE framework: speed, accuracy, cost-effectiveness, and ease of use. This assessment considered not only staff time and processing costs but also the opportunity costs associated with students missing internships, research experiences, application deadlines, and other career development opportunities.
+
+![Original current-state process map illustrating one of the pathways for declaring an academic major and the associated communication dependencies.](../../assets/images/projects/utk-oap/oap-current-state-process.webp){width="100%"}
+-->
+
+### Future-State Process Design
+
+I proposed two complementary improvements to the existing workflows.
+
+**Standardized major and minor declaration.** The proposed workflow used Microsoft Forms and Power Automate to replace paper-based entry points with a common online form and automated notifications. The design retained necessary institutional record updates while seeking to improve communication with departmental staff, advisors, leadership, and students.
+
+**Discipline-specific career coaching.** The proposed coaching guide would provide students with a consistent foundation for exploring careers, identifying relevant experiences, preparing application materials, and making informed decisions throughout their academic programs. The objective was to reduce dependence on chance encounters or prior familiarity with higher education and to enable students to take greater ownership of their development.
+
+![Original proposed future-state major and minor declaration process, incorporating standardized intake and automated notifications.](../../assets/images/projects/utk-oap/oap-future-state-process.webp){width="100%"}
+-->
+
+The proposed automated declaration workflow was not ultimately implemented. The career coaching concept, however, continued to develop and became the foundation of my GEOG 499 professional development curriculum.
+
+## Phase 3: Financial and Organizational Feasibility
+
+### Financial Model Development
+
+I developed a configurable four-year financial model to evaluate the proposed process improvements. The model incorporated both potential departmental financial benefits and the potential economic value to graduating students.
+
+Model inputs included initial implementation costs, recurring mentoring time, fully burdened personnel costs, enrollment assumptions, student credit hours, inflation, a discount rate, and assumptions concerning graduate starting salaries and time to employment.
+
+The model considered opportunity costs associated with reallocating existing faculty and staff time, rather than treating that time as free simply because salaries were already included in the departmental budget.
+
+### Scenario Planning
+
+The final November 2020 presentation documented three financial scenarios.
+
+| Scenario | Modeled four-year NPV |
+|---|---:|
+| Worst case | -$65,331 |
+| Base case | $629,436 |
+| Best case | $1,909,852 |
+
+The final model estimated approximately $979 in initial personnel costs for the declaration workflow, $8,157 for development of the career coaching guide, and approximately $35,000 annually in additional mentoring time.
+
+![Modeled net present value for the three scenarios in the November 2020 final presentation. These are historical projections, not realized financial returns.](../../assets/images/projects/utk-oap/oap-financial-scenarios.webp){width="100%"}
+
+The model was particularly sensitive to assumptions about student outcomes. Much of the projected value arose from potential improvements in graduate earnings and time to employment rather than direct revenue to the department.
+
+These figures are historical scenario estimates based on assumptions developed in 2020. They do not represent realized financial benefits, an approved institutional budget, or independently verified effects of the subsequent professional development curriculum.
+
+### Sensitivity and Break-Even Analysis
+
+I conducted sensitivity testing to identify the inputs with the greatest influence on modeled net present value.
+
+Among the most influential variables were graduate starting salary, time to first employment, potential increases in starting salary, and early enrollment growth.
+
+![Sensitivity analysis showing the modeled NPV range across tested values of four influential inputs. Based on slide 15 of the final November 2020 presentation.](../../assets/images/projects/utk-oap/oap-sensitivity-analysis.webp){width="100%"}
+
+I also performed break-even analysis excluding the potential economic benefits to students. The analysis indicated that direct departmental revenue alone was unlikely to offset the additional mentoring costs under realistic enrollment assumptions.
+
+This distinction was central to the project. An initiative serving a public educational mission may provide substantial value to its beneficiaries without producing an equivalent financial return to the organization itself. The analysis made that trade-off explicit rather than treating projected student earnings as departmental revenue.
+
+### Stakeholder Analysis and Change Readiness
+
+Financial feasibility was only one dimension of implementation. I also evaluated the organizational conditions necessary for the proposed changes to succeed.
+
+The change-readiness assessment considered five stakeholder categories: departmental leadership, faculty, staff, undergraduate students, and staff in other campus units.
+
+The analysis examined stakeholder motivations, anticipated barriers, resource requirements, communication strategies, and approaches to building support. It also considered succession and the long-term sustainability of proposed workflows.
+
+### Implementation Planning
+
+The implementation plan distinguished initial development and testing from ongoing operation. The proposed declaration workflow and career coaching guide could be developed concurrently, with individual milestones completed as resources and stakeholder availability permitted.
+
+The October 2020 change-readiness report estimated approximately 26 weeks to reach beta status. The November presentation also documented early work on the declaration process and sharing a working coaching guide with graduating seniors for feedback.
+
+![Original implementation timeline for development of the discipline-specific career coaching guide, presented in November 2020.](../../assets/images/projects/utk-oap/oap-implementation-timeline.webp){width="100%"}
+-->
+
+These were proposed implementation milestones, not a record of completed deployment.
+
+## From Strategic Assessment to Professional Practice
+
+Several priorities identified during the Organizational Action Project became recurring elements of my subsequent work within the department.
+
+![Relationship between the original organizational assessment priorities and subsequent GIST program management and professional development initiatives.](../../assets/images/projects/utk-oap/oap-strategy-to-implementation.webp){width="100%"}
+
+The clearest direct implementation was the evolution of the proposed career coaching guide into the curriculum for GEOG 499. The course provides discipline-specific professional development, including career exploration, employer research, résumé development, interview preparation, and communication of professional accomplishments.
+
+Other subsequent initiatives included targeted recruitment, strategic planning retreats, program performance dashboards, graduate outcome monitoring, employer engagement, alumni networking, and proactive communication of program accomplishments.
+
+These activities demonstrate continuity between the organizational priorities identified in 2020 and my later professional responsibilities. They do not imply that every original recommendation was adopted or that the MBA project alone caused subsequent outcomes.
+
+### Alumni Relationships and Continuous Improvement
+
+Since joining UTK in 2016, I have maintained contact with alumni through professional networking platforms, email, direct communication, conferences, and professional networking events. This work became more structured through collaboration with the university's Center for Career Development and Academic Exploration and its graduate outcomes reporting efforts.
+
+My primary focus has been first-destination outcomes within one year of graduation, complemented by ongoing relationships that provide insight into workforce requirements, professional development needs, internships, and employment opportunities.
+
+The original MBA presentation proposed a reinforcing relationship between engaged students, successful professionals, and alumni who give back to the program. This concept continues to inform my approach to student mentoring and professional engagement.
+
+![Original November 2020 presentation slide illustrating the proposed relationship between engaged students, successful professionals and alumni contributions.](../../assets/images/projects/utk-oap/oap-student-success-cycle.webp){width="85%"}
+-->
+
+## Project Outcomes and Limitations
+
+- Completed a three-phase organizational assessment applying MBA methods to a real academic organization.
+- Conducted market definition, macroenvironmental analysis, and competitive benchmarking.
+- Identified five critical organizational processes and completed detailed analysis of two related workflows.
+- Developed current-state and future-state process maps and evaluated opportunities for automation and standardization.
+- Developed financial scenarios, sensitivity testing, and break-even analysis incorporating organizational and beneficiary perspectives.
+- Conducted stakeholder and change-readiness assessments and developed an implementation plan.
+- Translated the career coaching guide concept into the subsequent GEOG 499 professional development curriculum.
+
+The proposed automated declaration process was not implemented. The financial scenarios were projections and were not validated against realized financial results. Alumni tracking combines institutional collaboration with direct professional relationships and does not constitute a complete census of all graduates.
+
+## Methods and Professional Competencies
+
+The project demonstrates strategic analysis, market research, competitive benchmarking, business process mapping, operational redesign, financial feasibility analysis, personnel cost estimation, scenario planning, sensitivity analysis, stakeholder assessment, organizational change management, implementation planning, and performance measurement.
+
+It also reinforced an important management principle: organizational success should be evaluated not only in terms of internal financial performance, but also in terms of the value delivered to the people the organization serves.
+
+## Selected Original Deliverables
+
+| Date | Deliverable |
+|---|---|
+| October 2019 | Market Definition and Macroenvironmental Analysis (P1D1) |
+| November 2019 | RiDUCES and Competitor Analyses (P1D2) |
+| December 2019 | Strategic Assessment (P1D3) |
+| April 2020 | Critical Process Analysis: Current State (P2D1) |
+| May 2020 | Critical Process Redesign: Future State (P2D2) |
+| June 27, 2020 | Process Improvement Summary (P2D3) |
+| September 2020 | Driving NPV with Positive Student Outcomes (P3D1) |
+| October 2020 | Change Readiness and Project Implementation (P3D2) |
+| November 14, 2020 | Enhancing Customer Value and Growing Demand (P3D3) |
+
+The original reports and presentations are retained in my personal professional archive. Selected historical graphics and retrospective visualizations illustrate the methodologies without reproducing internal personnel assessments or sensitive institutional records.
+
+## Related Portfolio Projects
+
+- [FEMA Cooperating Technical Partners and Risk MAP Program Management](fema-ctp-risk-map.qmd)
+- [New Mexico Geospatial Data Infrastructure, Governance & Stewardship](new-mexico-geospatial-infrastructure.qmd)
+
+<!-- Add the GIST program management case study link after that page exists:
+- [University of Tennessee GIST Program Development & Management](utk-gist-program.qmd)
+-->
