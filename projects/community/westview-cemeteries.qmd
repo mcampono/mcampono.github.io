@@ -2,7 +2,12 @@
 title: "Westview Historic Cemeteries Mapping Project"
 description: "A community-engaged geospatial project using UAV imagery, lidar, mapping, and student participation to support documentation of historic cemetery landscapes."
 date: 2025-04-01
-categories: [community GIS, UAV, lidar, historic preservation, student engagement]
+categories:
+  - Community GIS
+  - UAV
+  - LiDAR
+  - Historic Preservation
+  - Student Engagement
 image: ../../assets/images/thumbnails/westview-cemeteries.webp
 ---
 

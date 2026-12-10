@@ -2,7 +2,11 @@
 title: "Department Events, Communications, and Geospatial Infrastructure Support"
 description: "Department service supporting events, communications, student visibility, geospatial infrastructure, and the day-to-day systems that help the department function."
 date: 2024-01-01
-categories: [service, department service, communications, events, GIS lab, geospatial infrastructure, student support]
+categories:
+  - Geospatial Infrastructure
+  - Communications
+  - Event Planning
+  - Student Engagement
 image: ../../assets/images/thumbnails/department-service-infrastructure.webp
 ---
 

@@ -2,7 +2,12 @@
 title: "GIS in the Community in Uvita, Costa Rica"
 description: "A community-engaged study abroad project where GEOG 420 students collected, analyzed, and presented geospatial and environmental data for community stakeholders in Uvita, Costa Rica."
 date: 2025-03-01
-categories: [community GIS, study abroad, Costa Rica, Uvita, GEOG 420, environmental monitoring, remote sensing, student fieldwork]
+categories:
+  - Community GIS
+  - Study Abroad
+  - Environmental Monitoring
+  - Remote Sensing
+  - Applied Learning
 image: ../../assets/images/thumbnails/undergraduate-research-presentation-mentoring.webp
 ---
 

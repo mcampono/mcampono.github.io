@@ -2,7 +2,12 @@
 title: "Campus and Community Partnership Development"
 description: "Service work connecting students, faculty, staff, alumni, campus units, community partners, and external organizations through applied geospatial projects and professional opportunities."
 date: 2024-01-01
-categories: [service, partnerships, community engagement, campus service, GIS, UAS, student opportunities, outreach]
+categories:
+  - Stakeholder Engagement
+  - Community GIS
+  - Student Engagement
+  - Outreach
+  - UAV
 image: ../../assets/images/thumbnails/campus-community-partnerships.webp
 ---
 

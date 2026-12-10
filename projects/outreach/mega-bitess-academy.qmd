@@ -2,7 +2,13 @@
 title: "MEGA:BITESS Academy Geospatial Education and Data Hub"
 description: "A multi-year Tennessee Geographic Alliance project supporting teacher GIS training, ovitrap data collection, data publishing, maps, dashboards, StoryMaps, and public-facing geospatial resources."
 date: 2024-06-01
-categories: [Tennessee Geographic Alliance, GIS education, teacher professional development, Survey123, dashboards, StoryMaps, data hub, public health, outreach]
+categories:
+  - K–12 Education
+  - GIS Education
+  - Professional Development
+  - Public Health
+  - Geospatial Infrastructure
+  - Web GIS
 image: ../../assets/images/thumbnails/mega-bitess-academy.webp
 ---
 

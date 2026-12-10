@@ -2,7 +2,11 @@
 title: "Tennessee Geographic Alliance EMR StoryMaps"
 description: "A set of online educational StoryMaps developed for the Tennessee Geographic Alliance to help learners explore electromagnetic radiation, satellite imagery, wildfires, sea ice, and glaciers."
 date: 2026-07-01
-categories: [Tennessee Geographic Alliance, StoryMaps, remote sensing, EMR, educator resources, outreach]
+categories:
+  - K–12 Education
+  - StoryMaps
+  - Remote Sensing
+  - Outreach
 image: ../../assets/images/thumbnails/tnga-emr-storymaps.webp
 ---
 

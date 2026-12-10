@@ -2,7 +2,13 @@
 title: "MEGA:BITESS Geospatial Data Hub and Mapping Resources"
 description: "A geospatial data infrastructure project supporting teacher-collected ovitrap data, Survey123 workflows, open data publishing, web maps, dashboards, StoryMaps, and public-facing mosquito surveillance resources."
 date: 2024-06-01
-categories: [GIS, Survey123, data hub, web maps, dashboards, StoryMaps, public health, open data, science communication]
+categories:
+  - Geospatial Infrastructure
+  - Web GIS
+  - Data Management
+  - Open Data
+  - Public Health
+  - StoryMaps
 image: ../../assets/images/thumbnails/mega-bitess-geospatial-data-hub.webp
 ---
 

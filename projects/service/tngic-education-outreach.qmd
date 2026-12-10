@@ -2,7 +2,12 @@
 title: "TNGIC Education and Outreach Leadership"
 description: "Professional service supporting GIS education, outreach, student engagement, and professional community-building through the Tennessee Geographic Information Council."
 date: 2026-06-01
-categories: [service, leadership, GIS education, outreach, TNGIC, professional organizations]
+categories:
+  - Program Leadership
+  - GIS Education
+  - Outreach
+  - Professional Service
+  - Student Engagement
 image: ../../assets/images/thumbnails/tngic-education-outreach.webp
 ---
 

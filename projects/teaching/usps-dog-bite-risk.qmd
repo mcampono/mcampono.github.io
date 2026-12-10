@@ -2,7 +2,12 @@
 title: "Exploring USPS Dog Bite Data"
 description: "An instructor-created StoryMap example developed for a GEOG 311 lab on geovisualization, public data, risk communication, and spatial storytelling."
 date: 2023-07-01
-categories: [teaching, GIS, StoryMaps, geovisualization, public data, risk communication, USPS]
+categories:
+  - GIS Education
+  - StoryMaps
+  - Data Visualization
+  - Geospatial Communication
+  - Public Safety
 image: ../../assets/images/thumbnails/usps-dog-bite.webp
 ---
 

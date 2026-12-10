@@ -2,7 +2,11 @@
 title: "Career Mingle and Alumni Engagement"
 description: "Service work connecting Geography, Sustainability, GIST, and Urban Planning students with alumni, employers, graduate programs, and career-development opportunities."
 date: 2025-01-01
-categories: [service, career development, alumni engagement, student success, professional development, GIST, geography, sustainability]
+categories:
+  - Career Development
+  - Alumni Engagement
+  - Student Engagement
+  - Workforce Development
 image: ../../assets/images/thumbnails/career-mingle-alumni.webp
 ---
 

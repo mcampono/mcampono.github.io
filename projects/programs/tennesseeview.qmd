@@ -10,7 +10,7 @@ categories:
   - UAV
   - Stakeholder Engagement
   - Workforce Development
-  - Education and Outreach
+  - Outreach
 toc: true
 ---
 

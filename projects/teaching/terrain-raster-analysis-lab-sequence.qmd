@@ -2,7 +2,11 @@
 title: "Terrain and Raster Analysis Lab Sequence"
 description: "A two-part GEOG 311 lab sequence where students use elevation data to create terrain products, then apply raster reclassification and raster calculator workflows to identify suitable solar-panel locations on campus."
 date: 2023-07-01
-categories: [teaching, GIS, ArcGIS Pro, terrain analysis, raster analysis, Spatial Analyst, solar suitability, raster calculator, map algebra]
+categories:
+  - GIS Education
+  - Terrain Analysis
+  - Raster Analysis
+  - Spatial Analysis
 image: ../../assets/images/thumbnails/terrain-raster-analysis.webp
 ---
 

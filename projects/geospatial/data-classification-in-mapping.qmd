@@ -2,7 +2,11 @@
 title: "Data Classification in Mapping"
 description: "A StoryMap exploring how data classification choices affect map interpretation, visual patterns, and cartographic communication."
 date: 2021-01-01
-categories: [cartography, StoryMaps, data classification, geovisualization, map interpretation, geospatial communication]
+categories:
+  - StoryMaps
+  - Cartography
+  - Geospatial Communication
+  - Data Visualization
 image: ../../assets/images/thumbnails/data-classification-in-mapping.webp
 ---
 

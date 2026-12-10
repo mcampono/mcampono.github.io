@@ -2,7 +2,11 @@
 title: "Career Coaching and Professional Advising"
 description: "Mentoring and advising students and alumni as they connect academic experiences, geospatial skills, internships, capstone projects, and career goals."
 date: 2024-01-01
-categories: [mentoring, advising, career coaching, GEOG 499, student success, internships, professional development, alumni]
+categories:
+  - Mentoring
+  - Career Development
+  - Alumni Engagement
+  - Student Engagement
 image: ../../assets/images/thumbnails/career-coaching-professional-advising.webp
 ---
 

@@ -7,7 +7,7 @@ categories:
   - Program Leadership
   - Strategic Planning
   - Process Improvement
-  - GIS
+  - GIS Education
   - Stakeholder Engagement
   - Workforce Development
   - Performance Management

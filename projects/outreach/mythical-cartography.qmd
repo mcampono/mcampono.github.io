@@ -2,7 +2,11 @@
 title: "Mythical Cartography"
 description: "A creative geography education workshop using art, topography, and physical geography concepts to help teachers explore mapping and landscape interpretation."
 date: 2024-01-01
-categories: [Tennessee Geographic Alliance, educator workshops, geography education, art integration, topography, physical geography, cartography]
+categories:
+  - K–12 Education
+  - Workshops
+  - Cartography
+  - Terrain Analysis
 image: ../../assets/images/thumbnails/mythical-cartography.webp
 ---
 

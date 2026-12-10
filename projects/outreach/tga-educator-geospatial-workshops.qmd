@@ -2,7 +2,11 @@
 title: "TGA Educator Geospatial Workshops"
 description: "A collection of short-format Tennessee Geographic Alliance workshops introducing K–12 educators to geospatial technology, GIS applications, natural hazards, AP Human Geography, CTE connections, and 4-H applications."
 date: 2024-06-01
-categories: [Tennessee Geographic Alliance, educator workshops, K-12, GIS education, professional development, geospatial technology]
+categories:
+  - K–12 Education
+  - GIS Education
+  - Workshops
+  - Professional Development
 image: ../../assets/images/thumbnails/tga-educator-geospatial-workshops.webp
 ---
 

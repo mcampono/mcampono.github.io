@@ -2,7 +2,12 @@
 title: "Exploring Election Data with Thematic Maps"
 description: "An instructor-created StoryMap example developed for a GEOG 311 lab on thematic mapping, cartographic choices, and how map design influences interpretation."
 date: 2023-07-01
-categories: [teaching, GIS, cartography, thematic mapping, StoryMaps, ArcGIS Online, electoral geography, geovisualization]
+categories:
+  - GIS Education
+  - Cartography
+  - StoryMaps
+  - Web GIS
+  - Data Visualization
 image: ../../assets/images/thumbnails/election-mapping.webp
 ---
 

@@ -2,7 +2,11 @@
 title: "Choose Your Truth"
 description: "A StoryMap exploring how data choices, visual framing, and map design can shape interpretation and influence how audiences understand geographic information."
 date: 2021-01-01
-categories: [StoryMaps, geospatial communication, cartography, data interpretation, visual storytelling, map design]
+categories:
+  - StoryMaps
+  - Cartography
+  - Geospatial Communication
+  - Data Visualization
 image: ../../assets/images/thumbnails/choose-your-truth.webp
 ---
 

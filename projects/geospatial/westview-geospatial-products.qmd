@@ -2,7 +2,12 @@
 title: "Westview UAV and LiDAR Geospatial Products"
 description: "Selected UAV, LiDAR, mapping, and visualization products developed to support documentation and interpretation of historic cemetery landscapes."
 date: 2025-04-01
-categories: [UAV, LiDAR, cartography, remote sensing, historic preservation, geospatial communication]
+categories:
+  - UAV
+  - LiDAR
+  - Cartography
+  - Remote Sensing
+  - Historic Preservation
 image: ../../assets/images/thumbnails/westview-cemeteries.webp
 ---
 

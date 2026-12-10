@@ -2,7 +2,10 @@
 title: "Map Projection Poster"
 description: "A GEOG 311 lab activity where students create a 24 × 36 inch poster comparing how map projections preserve and distort spatial data."
 date: 2023-07-01
-categories: [teaching, GIS, cartography, map projections, ArcGIS Pro, poster design, geovisualization]
+categories:
+  - GIS Education
+  - Cartography
+  - Data Visualization
 image: ../../assets/images/thumbnails/projection-poster.webp
 ---
 

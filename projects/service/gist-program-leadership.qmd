@@ -2,7 +2,12 @@
 title: "GIST Program Leadership and Curriculum Coordination"
 description: "Service leadership supporting the growth, coordination, recruitment, advising, and long-term planning of the Geographic Information Science and Technology program."
 date: 2020-01-01
-categories: [service, GIST, program leadership, curriculum, advising, student success, recruitment]
+categories:
+  - Program Leadership
+  - Curriculum Development
+  - Mentoring
+  - Student Engagement
+  - GIS Education
 image: ../../assets/images/thumbnails/gist-program-leadership.webp
 ---
 

@@ -2,7 +2,12 @@
 title: "Tennessee Geographic Alliance Open Data Hub"
 description: "An educator-facing open data and resource hub designed to help teachers access classroom-ready geospatial data, maps, dashboards, PDFs, and visual resources."
 date: 2024-01-01
-categories: [Tennessee Geographic Alliance, open data, dashboards, educator resources, GIS education, web GIS, data visualization]
+categories:
+  - Geospatial Infrastructure
+  - Open Data
+  - Web GIS
+  - Data Visualization
+  - K–12 Education
 image: ../../assets/images/thumbnails/tga-open-data-hub.webp
 ---
 

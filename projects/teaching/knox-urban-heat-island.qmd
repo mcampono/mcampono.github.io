@@ -2,7 +2,12 @@
 title: "Exploring Urban Heat Island in Knox County, Tennessee"
 description: "An instructor-created StoryMap example developed for a GEOG 311 lab introducing ModelBuilder through an urban heat island analysis."
 date: 2023-07-01
-categories: [teaching, GIS, ModelBuilder, urban heat island, StoryMaps, geovisualization, spatial analysis]
+categories:
+  - GIS Education
+  - Spatial Analysis
+  - Workflow Automation
+  - StoryMaps
+  - Environmental GIS
 image: ../../assets/images/thumbnails/knox-urban-heat-island.webp
 ---
 

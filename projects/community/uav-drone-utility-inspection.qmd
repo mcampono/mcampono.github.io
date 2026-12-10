@@ -2,7 +2,10 @@
 title: "UAV Drone Utility Inspection"
 description: "A campus infrastructure inspection project using UAS imagery and video to document fiber optic cable damage over Third Creek for UTK Facilities Services."
 date: 2025-01-01
-categories: [community GIS, UAS, drone inspection, infrastructure, campus GIS, facilities, video]
+categories:
+  - Community GIS
+  - UAV
+  - Infrastructure Inspection
 image: ../../assets/images/thumbnails/campus-community-partnerships.webp
 ---
 

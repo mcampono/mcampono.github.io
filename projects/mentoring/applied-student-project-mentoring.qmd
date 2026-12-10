@@ -2,7 +2,11 @@
 title: "Applied Student Project Mentoring"
 description: "Mentoring students through applied GIS, UAS, community-engaged, and environmental data projects that build technical skills, professional habits, and confidence."
 date: 2024-01-01
-categories: [mentoring, advising, student projects, community GIS, applied GIS, undergraduate students, professional development]
+categories:
+  - Mentoring
+  - Community GIS
+  - Applied Learning
+  - Career Development
 image: ../../assets/images/thumbnails/applied-student-project-mentoring.webp
 ---
 

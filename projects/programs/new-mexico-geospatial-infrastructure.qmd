@@ -4,10 +4,9 @@ description: "Scientific data management, metadata standards and interoperabilit
 date: 2016-06-01
 image: ../../assets/images/projects/nm-data-infrastructure/epscor-esip-poster.webp
 categories:
-  - Data Governance
   - Geospatial Infrastructure
+  - Data Governance
   - Data Management
-  - Metadata
   - Quality Assurance
   - Process Improvement
   - Environmental GIS

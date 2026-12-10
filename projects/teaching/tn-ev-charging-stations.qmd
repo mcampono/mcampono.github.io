@@ -2,7 +2,11 @@
 title: "EV Charging Stations in Tennessee"
 description: "An instructor-created ArcGIS Dashboard example developed for a GEOG 311 lab on dashboard design, electric vehicle infrastructure, and geovisualization."
 date: 2023-07-01
-categories: [teaching, GIS, dashboards, ArcGIS Dashboards, electric vehicles, Tennessee, geovisualization]
+categories:
+  - GIS Education
+  - Web GIS
+  - Data Visualization
+  - Infrastructure
 image: ../../assets/images/thumbnails/tn-ev-charging-station.webp
 ---
 

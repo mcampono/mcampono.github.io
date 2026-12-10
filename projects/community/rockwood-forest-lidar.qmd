@@ -2,7 +2,12 @@
 title: "Rockwood Forest LiDAR"
 description: "A community GIS project using drone-collected LiDAR to create high-resolution topographic products for Rockwood Forest Trails in Rockwood, Tennessee."
 date: 2025-01-01
-categories: [community GIS, UAS, LiDAR, topography, historic landscapes, trails, Rockwood, East Tennessee]
+categories:
+  - Community GIS
+  - UAV
+  - LiDAR
+  - Terrain Analysis
+  - Historic Preservation
 image: ../../assets/images/thumbnails/rockwood-lidar.webp
 ---
 

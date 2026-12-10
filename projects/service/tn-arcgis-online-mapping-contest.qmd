@@ -2,7 +2,12 @@
 title: "Tennessee ArcGIS Online Mapping Contest"
 description: "A statewide mapping contest for middle and high school students that supports GIS education, teacher engagement, student storytelling, judging coordination, sponsorship, and public-facing contest communication."
 date: 2026-05-01
-categories: [service, leadership, GIS education, ArcGIS Online, K--12, mapping contest, student engagement, Tennessee Geographic Alliance]
+categories:
+  - Program Leadership
+  - GIS Education
+  - K–12 Education
+  - Student Engagement
+  - Event Planning
 image: ../../assets/images/thumbnails/tn-ago-mapping-contest.webp
 ---
 

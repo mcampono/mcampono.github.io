@@ -2,7 +2,11 @@
 title: "In-Class GIS Skill-Building Activities"
 description: "A collection of short, low-stakes in-class GIS activities developed to support a flipped course model and help students build confidence before larger lab assignments."
 date: 2023-07-01
-categories: [teaching, GIS, flipped classroom, skill building, ArcGIS Online, ArcGIS Pro, vector tools, spatial thinking]
+categories:
+  - GIS Education
+  - Applied Learning
+  - Web GIS
+  - Spatial Analysis
 image: ../../assets/images/thumbnails/in-class-gis-skill-building.webp
 ---
 

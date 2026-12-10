@@ -2,7 +2,12 @@
 title: "TNGIC and Statewide Geospatial Professional Service"
 description: "Professional service supporting Tennessee’s geospatial community through TNGIC leadership, conference planning, education and outreach, student engagement, and statewide GIS partnerships."
 date: 2021-01-01
-categories: [service, TNGIC, professional service, geospatial community, conference planning, student engagement, GIS, Tennessee]
+categories:
+  - Professional Service
+  - Program Leadership
+  - Event Planning
+  - Stakeholder Engagement
+  - Student Engagement
 image: ../../assets/images/thumbnails/tngic-education-outreach.webp
 ---
 

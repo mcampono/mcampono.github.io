@@ -2,7 +2,13 @@
 title: "Introduction to Uncrewed Aerial Systems"
 description: "A course spotlight for an applied UAS course combining FAA Part 107 preparation, hands-on flight training, mission planning, data collection, photogrammetry, remote sensing, and student final projects."
 date: 2025-08-01
-categories: [teaching, UAS, drones, FAA Part 107, flight training, Pix4D, QGroundControl, RTK, photogrammetry, remote sensing]
+categories:
+  - GIS Education
+  - UAV
+  - FAA Part 107
+  - Photogrammetry
+  - Remote Sensing
+  - Applied Learning
 image: ../../assets/images/thumbnails/geog-314.webp
 ---
 

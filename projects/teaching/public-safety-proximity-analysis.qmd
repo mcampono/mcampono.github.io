@@ -2,7 +2,10 @@
 title: "Public Safety Proximity Analysis"
 description: "A GEOG 311 lab activity using public safety data to teach geocoding, proximity analysis, selections, buffers, near analysis, spatial joins, and table summaries."
 date: 2023-07-01
-categories: [teaching, GIS, ArcGIS Pro, public safety, proximity analysis, geocoding, vector analysis, spatial analysis]
+categories:
+  - GIS Education
+  - Spatial Analysis
+  - Public Safety
 image: ../../assets/images/thumbnails/lab-photo.webp
 ---
 

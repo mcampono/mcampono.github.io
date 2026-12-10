@@ -2,7 +2,11 @@
 title: "Decoding Part 107 Workshop"
 description: "A professional-development workshop helping educators and geospatial professionals understand FAA Part 107 concepts and prepare for safe UAV operations."
 date: 2026-04-01
-categories: [UAV education, FAA Part 107, workshops, professional development]
+categories:
+  - UAV
+  - FAA Part 107
+  - Professional Development
+  - Workshops
 image: ../../assets/images/thumbnails/decoding-part-107.webp
 ---
 

@@ -2,7 +2,12 @@
 title: "Opioids in Tennessee"
 description: "A StoryMap using geospatial data and narrative mapping to explore opioid-related patterns and impacts in Tennessee."
 date: 2019-01-01
-categories: [StoryMaps, public health, Tennessee, cartography, spatial analysis, geospatial communication]
+categories:
+  - StoryMaps
+  - Public Health
+  - Spatial Analysis
+  - Geospatial Communication
+  - Cartography
 image: ../../assets/images/thumbnails/opioids-in-tennessee.webp
 ---
 

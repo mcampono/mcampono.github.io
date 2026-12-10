@@ -2,7 +2,12 @@
 title: "Undergraduate Research and Presentation Mentoring"
 description: "Mentoring students as they develop research questions, create posters and presentations, and share geospatial work through campus and professional venues."
 date: 2024-01-01
-categories: [mentoring, undergraduate research, student presentations, posters, EUReCA, ASUREs, AURA, TNGIC, professional development]
+categories:
+  - Mentoring
+  - Undergraduate Research
+  - Student Engagement
+  - Professional Development
+  - Geospatial Communication
 image: ../../assets/images/thumbnails/undergraduate-research-presentation-mentoring.webp
 ---
 

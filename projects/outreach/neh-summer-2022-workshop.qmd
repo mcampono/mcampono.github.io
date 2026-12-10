@@ -2,7 +2,11 @@
 title: "NEH Summer 2022 Workshop Geospatial Resources"
 description: "A Tennessee Geographic Alliance educator workshop project using StoryMaps, web maps, and teacher-facing instructions to support humanities and geography education."
 date: 2022-06-01
-categories: [Tennessee Geographic Alliance, NEH, educator workshops, StoryMaps, web maps, humanities, geography education, teacher resources]
+categories:
+  - K–12 Education
+  - Workshops
+  - StoryMaps
+  - Web GIS
 image: ../../assets/images/thumbnails/neh-summer-2022-workshop.webp
 ---
 

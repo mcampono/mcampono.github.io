@@ -3,7 +3,6 @@ title: "Tennessee Tornadoes: From GIS to a Physical Map"
 description: "How GIS, laser engraving, hand stamping, nails, and string became a tactile map of Tennessee tornado frequency and extreme tracks."
 date: 2026-10-08
 categories:
-  - GIS
   - Cartography
   - Data Visualization
   - Fabrication

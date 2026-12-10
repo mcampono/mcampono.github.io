@@ -2,7 +2,11 @@
 title: "Applied GIS Lab Design"
 description: "A teaching approach that frames GIS labs around realistic problems, complete workflows, and professional-style deliverables."
 date: 2026-06-01
-categories: [teaching, GIS, lab design, professional preparation, applied learning]
+categories:
+  - GIS Education
+  - Applied Learning
+  - Curriculum Development
+  - Career Development
 image: ../../assets/images/thumbnails/applied-gis-lab-design.webp
 ---
 
