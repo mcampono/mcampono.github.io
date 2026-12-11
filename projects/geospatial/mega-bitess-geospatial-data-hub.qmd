@@ -91,3 +91,7 @@ It demonstrates how GIS can support educator professional development, student f
 ## Related Project
 
 This geospatial portfolio item is connected to the broader [MEGA:BITESS Academy Geospatial Education and Data Hub](../outreach/mega-bitess-academy.qmd) outreach project.
+
+## Related Projects
+
+- [New Mexico Geospatial Data Infrastructure, Governance & Stewardship](../programs/new-mexico-geospatial-infrastructure.qmd)

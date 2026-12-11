@@ -45,3 +45,7 @@ This project reflects the intersection of my work in geospatial education, UAV o
 ## Related Links
 
 Links to public materials will be added here.
+
+## Related Projects
+
+- [TennesseeView — Statewide Remote Sensing Education and Workforce Development](../programs/tennesseeview.qmd)

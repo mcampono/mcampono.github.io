@@ -144,3 +144,8 @@ The extent of subsequent field deployment and operational outcomes has not been 
 ## Professional Competencies
 
 This project demonstrates experience in emergency response GIS, rapid application development, stakeholder needs assessment, geospatial data integration, project management, workflow automation, public-facing communication, and continuous process improvement.
+
+## Related Projects
+
+- [FEMA Cooperating Technical Partners and Risk MAP Program Management](fema-ctp-risk-map.qmd)
+- [New Mexico Multi-Hazard Risk Portfolio](new-mexico-multi-hazard-risk-portfolio.qmd)

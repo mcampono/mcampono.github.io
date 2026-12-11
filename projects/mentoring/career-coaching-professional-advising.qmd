@@ -75,3 +75,7 @@ This often means helping students answer questions such as:
 Career coaching and professional advising help students connect academic experiences to life after graduation. This work is especially important in applied fields like GIS, where students often graduate with valuable technical skills but need help explaining those skills in professional language.
 
 By supporting students through advising conversations, capstone mentoring, references, alumni connections, and opportunity sharing, I help students build confidence, make informed decisions, and move toward meaningful next steps.
+
+## Related Projects
+
+- [UTK GIST Program Development and Management](../programs/utk-gist-program.qmd)

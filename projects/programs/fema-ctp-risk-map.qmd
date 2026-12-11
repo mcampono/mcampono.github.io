@@ -549,3 +549,9 @@ This program demonstrates experience in:
 - Public communication and professional training.
 - Organizational capacity building.
 - Program continuity and knowledge transfer.
+
+## Related Projects
+
+- [New Mexico Multi-Hazard Risk Portfolio](new-mexico-multi-hazard-risk-portfolio.qmd)
+- [New Mexico Geospatial Data Infrastructure, Governance & Stewardship](new-mexico-geospatial-infrastructure.qmd)
+- [Hurricane Helene: Rapid Geospatial Support for Disaster Response](hurricane-helene-response.qmd)

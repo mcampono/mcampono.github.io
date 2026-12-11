@@ -73,4 +73,7 @@ It demonstrates the full geospatial education workflow: teaching GIS concepts, d
 
 ## Related Work
 
+- [MEGA:BITESS Geospatial Data Hub and Mapping Resources](../geospatial/mega-bitess-geospatial-data-hub.qmd)
+
+
 Additional MEGA:BITESS-related maps, dashboards, and instructional materials may be added as separate geospatial portfolio items if they are useful to highlight individually.

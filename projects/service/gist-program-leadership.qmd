@@ -67,3 +67,7 @@ Recruitment work includes speaking with prospective students, participating in c
 This service work reflects my commitment to building a strong, student-centered GIST program. Program leadership is not only about curriculum paperwork or course scheduling; it is about creating the conditions that allow students to move through the program successfully and leave with meaningful skills, confidence, and career opportunities.
 
 The work combines administration, advising, recruitment, curriculum planning, student support, and long-term program development. It is one of the central ways I contribute to the department’s teaching mission and to the success of our students.
+
+## Related Projects
+
+- [UTK GIST Program Development and Management](../programs/utk-gist-program.qmd)

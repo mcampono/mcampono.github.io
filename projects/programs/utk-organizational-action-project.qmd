@@ -250,3 +250,6 @@ The original reports and presentations are retained in my personal professional 
 - [New Mexico Geospatial Data Infrastructure, Governance & Stewardship](new-mexico-geospatial-infrastructure.qmd)
 - [University of Tennessee GIST Program Development & Management](utk-gist-program.qmd)
 
+## Related Projects
+
+- [Career Mingle and Alumni Engagement](../service/career-mingle-alumni-engagement.qmd)

@@ -175,6 +175,13 @@
     "text": "Mentoring Significance\nCareer coaching and professional advising help students connect academic experiences to life after graduation. This work is especially important in applied fields like GIS, where students often graduate with valuable technical skills but need help explaining those skills in professional language.\nBy supporting students through advising conversations, capstone mentoring, references, alumni connections, and opportunity sharing, I help students build confidence, make informed decisions, and move toward meaningful next steps."
   },
   {
+    "objectID": "projects/mentoring/career-coaching-professional-advising.html#related-projects",
+    "href": "projects/mentoring/career-coaching-professional-advising.html#related-projects",
+    "title": "Career Coaching and Professional Advising",
+    "section": "Related Projects",
+    "text": "Related Projects\n\nUTK GIST Program Development and Management"
+  },
+  {
     "objectID": "projects/mentoring/undergraduate-research-presentation-mentoring.html",
     "href": "projects/mentoring/undergraduate-research-presentation-mentoring.html",
     "title": "Undergraduate Research and Presentation Mentoring",
@@ -529,7 +536,7 @@
     "href": "projects/outreach/mega-bitess-academy.html#related-work",
     "title": "MEGA:BITESS Academy Geospatial Education and Data Hub",
     "section": "Related Work",
-    "text": "Related Work\nAdditional MEGA:BITESS-related maps, dashboards, and instructional materials may be added as separate geospatial portfolio items if they are useful to highlight individually."
+    "text": "Related Work\n\nMEGA:BITESS Geospatial Data Hub and Mapping Resources\n\nAdditional MEGA:BITESS-related maps, dashboards, and instructional materials may be added as separate geospatial portfolio items if they are useful to highlight individually."
   },
   {
     "objectID": "projects/community/westview-cemeteries.html",
@@ -579,6 +586,13 @@
     "title": "Westview Historic Cemeteries Mapping Project",
     "section": "Related Links",
     "text": "Related Links\nLinks to public maps, reports, presentations, or project materials will be added here."
+  },
+  {
+    "objectID": "projects/community/westview-cemeteries.html#related-projects",
+    "href": "projects/community/westview-cemeteries.html#related-projects",
+    "title": "Westview Historic Cemeteries Mapping Project",
+    "section": "Related Projects",
+    "text": "Related Projects\n\nWestview UAV and LiDAR Geospatial Products"
   },
   {
     "objectID": "projects/community/gis-in-the-community-uvita-costa-rica.html",
@@ -742,6 +756,13 @@
     "text": "Service Significance\nThe Career Mingle and alumni-engagement work reflect my commitment to helping students see where their education can take them. Career development is not something that happens only at the end of a degree. Students benefit from repeated opportunities to meet professionals, ask questions, hear career stories, and imagine possible futures.\nThis work also strengthens the department’s professional network. By connecting students, alumni, employers, graduate programs, and campus career-development partners, the Career Mingle helps build a stronger community around Geography, Sustainability, GIST, and related fields."
   },
   {
+    "objectID": "projects/service/career-mingle-alumni-engagement.html#related-projects",
+    "href": "projects/service/career-mingle-alumni-engagement.html#related-projects",
+    "title": "Career Mingle and Alumni Engagement",
+    "section": "Related Projects",
+    "text": "Related Projects\n\nStrategic Organizational Assessment & Business Process Improvement"
+  },
+  {
     "objectID": "projects/service/campus-community-partnerships.html",
     "href": "projects/service/campus-community-partnerships.html",
     "title": "Campus and Community Partnership Development",
@@ -852,6 +873,13 @@
     "title": "GIST Program Leadership and Curriculum Coordination",
     "section": "Service Significance",
     "text": "Service Significance\nThis service work reflects my commitment to building a strong, student-centered GIST program. Program leadership is not only about curriculum paperwork or course scheduling; it is about creating the conditions that allow students to move through the program successfully and leave with meaningful skills, confidence, and career opportunities.\nThe work combines administration, advising, recruitment, curriculum planning, student support, and long-term program development. It is one of the central ways I contribute to the department’s teaching mission and to the success of our students."
+  },
+  {
+    "objectID": "projects/service/gist-program-leadership.html#related-projects",
+    "href": "projects/service/gist-program-leadership.html#related-projects",
+    "title": "GIST Program Leadership and Curriculum Coordination",
+    "section": "Related Projects",
+    "text": "Related Projects\n\nUTK GIST Program Development and Management"
   },
   {
     "objectID": "projects/teaching/applied-gis-lab-design.html",
@@ -1225,6 +1253,13 @@
     "text": "Related Portfolio Projects\n\nFEMA Cooperating Technical Partners and Risk MAP Program Management\nNew Mexico Multi-Hazard Risk Portfolio\nRecognition & Impact"
   },
   {
+    "objectID": "projects/programs/new-mexico-geospatial-infrastructure.html#related-projects",
+    "href": "projects/programs/new-mexico-geospatial-infrastructure.html#related-projects",
+    "title": "New Mexico Geospatial Data Infrastructure, Governance & Stewardship",
+    "section": "Related Projects",
+    "text": "Related Projects\n\nMEGA:BITESS Geospatial Data Hub and Mapping Resources"
+  },
+  {
     "objectID": "projects/programs/new-mexico-multi-hazard-risk-portfolio.html",
     "href": "projects/programs/new-mexico-multi-hazard-risk-portfolio.html",
     "title": "New Mexico Multi-Hazard Risk Portfolio",
@@ -1344,6 +1379,13 @@
     "text": "Related Portfolio Projects\n\nFEMA Cooperating Technical Partners and Risk MAP Program Management\nRecognition & Impact"
   },
   {
+    "objectID": "projects/programs/new-mexico-multi-hazard-risk-portfolio.html#related-projects",
+    "href": "projects/programs/new-mexico-multi-hazard-risk-portfolio.html#related-projects",
+    "title": "New Mexico Multi-Hazard Risk Portfolio",
+    "section": "Related Projects",
+    "text": "Related Projects\n\nNew Mexico Geospatial Data Infrastructure, Governance & Stewardship\nHurricane Helene: Rapid Geospatial Support for Disaster Response"
+  },
+  {
     "objectID": "projects/programs/fema-ctp-risk-map.html",
     "href": "projects/programs/fema-ctp-risk-map.html",
     "title": "Building New Mexico’s FEMA Cooperating Technical Partners Program",
@@ -1454,6 +1496,13 @@
     "title": "Building New Mexico’s FEMA Cooperating Technical Partners Program",
     "section": "Professional Competencies",
     "text": "Professional Competencies\nThis program demonstrates experience in:\n\nStatewide geospatial program development and management.\nStrategic planning and organizational needs assessment.\nGrant research, proposal development, and financial administration.\nResource allocation and risk-based prioritization.\nLeadership of multidisciplinary technical personnel.\nPersonnel recruitment and workforce development.\nConcurrent project management.\nFederal procedural and technical compliance.\nGeospatial data governance and quality assurance.\nMetadata development and standardized data delivery.\nInteragency collaboration.\nLocal and tribal stakeholder engagement.\nPublic communication and professional training.\nOrganizational capacity building.\nProgram continuity and knowledge transfer."
+  },
+  {
+    "objectID": "projects/programs/fema-ctp-risk-map.html#related-projects",
+    "href": "projects/programs/fema-ctp-risk-map.html#related-projects",
+    "title": "Building New Mexico’s FEMA Cooperating Technical Partners Program",
+    "section": "Related Projects",
+    "text": "Related Projects\n\nNew Mexico Multi-Hazard Risk Portfolio\nNew Mexico Geospatial Data Infrastructure, Governance & Stewardship\nHurricane Helene: Rapid Geospatial Support for Disaster Response"
   },
   {
     "objectID": "community-projects.html",
@@ -1631,6 +1680,13 @@
     "text": "Supporting Documentation\nThis case study draws on the November 2020 New Academic Program Proposal and THEC presentation; September 2023 curriculum revision forms; August 2024 curriculum review; 2024 and 2025 GIST planning retreat documentation; Fall 2025 schedule visualization and Spring 2025 scheduling correspondence; September 2026 Curriculog proposals; and firsthand experience. Internal records are summarized rather than reproduced where they contain sensitive information."
   },
   {
+    "objectID": "projects/programs/utk-gist-program.html#related-projects",
+    "href": "projects/programs/utk-gist-program.html#related-projects",
+    "title": "Geographic Information Science & Technology Program Development and Management",
+    "section": "Related Projects",
+    "text": "Related Projects\n\nTennesseeView — Statewide Remote Sensing Education and Workforce Development\nGIST Program Leadership and Curriculum Coordination\nCareer Coaching and Professional Advising"
+  },
+  {
     "objectID": "projects/programs/hurricane-helene-response.html",
     "href": "projects/programs/hurricane-helene-response.html",
     "title": "Hurricane Helene: Rapid Geospatial Support for Disaster Response",
@@ -1699,6 +1755,13 @@
     "title": "Hurricane Helene: Rapid Geospatial Support for Disaster Response",
     "section": "Professional Competencies",
     "text": "Professional Competencies\nThis project demonstrates experience in emergency response GIS, rapid application development, stakeholder needs assessment, geospatial data integration, project management, workflow automation, public-facing communication, and continuous process improvement."
+  },
+  {
+    "objectID": "projects/programs/hurricane-helene-response.html#related-projects",
+    "href": "projects/programs/hurricane-helene-response.html#related-projects",
+    "title": "Hurricane Helene: Rapid Geospatial Support for Disaster Response",
+    "section": "Related Projects",
+    "text": "Related Projects\n\nFEMA Cooperating Technical Partners and Risk MAP Program Management\nNew Mexico Multi-Hazard Risk Portfolio"
   },
   {
     "objectID": "projects/programs/utk-organizational-action-project.html",
@@ -1778,6 +1841,13 @@
     "text": "Related Portfolio Projects\n\nFEMA Cooperating Technical Partners and Risk MAP Program Management\nNew Mexico Geospatial Data Infrastructure, Governance & Stewardship\nUniversity of Tennessee GIST Program Development & Management"
   },
   {
+    "objectID": "projects/programs/utk-organizational-action-project.html#related-projects",
+    "href": "projects/programs/utk-organizational-action-project.html#related-projects",
+    "title": "Strategic Organizational Assessment & Business Process Improvement",
+    "section": "Related Projects",
+    "text": "Related Projects\n\nCareer Mingle and Alumni Engagement"
+  },
+  {
     "objectID": "projects/programs/tennesseeview.html",
     "href": "projects/programs/tennesseeview.html",
     "title": "TennesseeView — Statewide Remote Sensing Education and Workforce Development",
@@ -1845,7 +1915,7 @@
     "href": "projects/programs/tennesseeview.html#related-projects",
     "title": "TennesseeView — Statewide Remote Sensing Education and Workforce Development",
     "section": "Related Projects",
-    "text": "Related Projects\n\nGeographic Information Science & Technology Program Development and Management — academic program leadership, UAV curriculum development, technology planning, and workforce alignment.\nStrategic Organizational Assessment & Business Process Improvement — strategic assessment, process improvement, and financial planning."
+    "text": "Related Projects\n\nDecoding Part 107 Workshop\nIntroduction to Uncrewed Aerial Systems\nGeographic Information Science & Technology Program Development and Management — academic program leadership, UAV curriculum development, technology planning, and workforce alignment.\nStrategic Organizational Assessment & Business Process Improvement — strategic assessment, process improvement, and financial planning."
   },
   {
     "objectID": "projects/programs/tennesseeview.html#supporting-documentation",
@@ -2114,6 +2184,13 @@
     "text": "Teaching Significance\nThis course reflects my approach to teaching geospatial technology through applied, scaffolded, hands-on learning. Students do not simply learn about drones as a technology; they practice the full workflow required to operate UAS responsibly and produce meaningful outputs.\nThe course connects aviation knowledge, field operations, mission planning, data collection, RTK ground control, photogrammetry, remote sensing, geospatial analysis, media production, and professional communication. By the end of the semester, students have experience with both the operational and analytical sides of UAS work."
   },
   {
+    "objectID": "projects/teaching/introduction-to-uncrewed-aerial-systems.html#related-projects",
+    "href": "projects/teaching/introduction-to-uncrewed-aerial-systems.html#related-projects",
+    "title": "Introduction to Uncrewed Aerial Systems",
+    "section": "Related Projects",
+    "text": "Related Projects\n\nTennesseeView — Statewide Remote Sensing Education and Workforce Development"
+  },
+  {
     "objectID": "projects/service/tn-arcgis-online-mapping-contest.html",
     "href": "projects/service/tn-arcgis-online-mapping-contest.html",
     "title": "Tennessee ArcGIS Online Mapping Contest",
@@ -2380,6 +2457,13 @@
     "text": "Related Links\nLinks to public materials will be added here."
   },
   {
+    "objectID": "projects/outreach/decoding-part-107.html#related-projects",
+    "href": "projects/outreach/decoding-part-107.html#related-projects",
+    "title": "Decoding Part 107 Workshop",
+    "section": "Related Projects",
+    "text": "Related Projects\n\nTennesseeView — Statewide Remote Sensing Education and Workforce Development"
+  },
+  {
     "objectID": "projects/outreach/tga-educator-geospatial-workshops.html",
     "href": "projects/outreach/tga-educator-geospatial-workshops.html",
     "title": "TGA Educator Geospatial Workshops",
@@ -2595,6 +2679,13 @@
     "title": "MEGA:BITESS Geospatial Data Hub and Mapping Resources",
     "section": "Related Project",
     "text": "Related Project\nThis geospatial portfolio item is connected to the broader MEGA:BITESS Academy Geospatial Education and Data Hub outreach project."
+  },
+  {
+    "objectID": "projects/geospatial/mega-bitess-geospatial-data-hub.html#related-projects",
+    "href": "projects/geospatial/mega-bitess-geospatial-data-hub.html#related-projects",
+    "title": "MEGA:BITESS Geospatial Data Hub and Mapping Resources",
+    "section": "Related Projects",
+    "text": "Related Projects\n\nNew Mexico Geospatial Data Infrastructure, Governance & Stewardship"
   },
   {
     "objectID": "projects/geospatial/tga-open-data-hub.html",

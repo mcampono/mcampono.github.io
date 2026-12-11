@@ -54,3 +54,7 @@ This project reflects the intersection of community-engaged GIS, UAV mapping, li
 ## Related Links
 
 Links to public maps, reports, presentations, or project materials will be added here.
+
+## Related Projects
+
+- [Westview UAV and LiDAR Geospatial Products](../geospatial/westview-geospatial-products.qmd)

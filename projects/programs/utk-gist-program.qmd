@@ -182,3 +182,9 @@ My contributions included establishing recurring planning practices, developing 
 ## Supporting Documentation
 
 This case study draws on the November 2020 New Academic Program Proposal and THEC presentation; September 2023 curriculum revision forms; August 2024 curriculum review; 2024 and 2025 GIST planning retreat documentation; Fall 2025 schedule visualization and Spring 2025 scheduling correspondence; September 2026 Curriculog proposals; and firsthand experience. Internal records are summarized rather than reproduced where they contain sensitive information.
+
+## Related Projects
+
+- [TennesseeView — Statewide Remote Sensing Education and Workforce Development](tennesseeview.qmd)
+- [GIST Program Leadership and Curriculum Coordination](../service/gist-program-leadership.qmd)
+- [Career Coaching and Professional Advising](../mentoring/career-coaching-professional-advising.qmd)

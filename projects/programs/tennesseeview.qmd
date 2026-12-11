@@ -112,6 +112,10 @@ TennesseeView illustrates how I translate stakeholder needs and professional exp
 
 ## Related Projects
 
+- [Decoding Part 107 Workshop](../outreach/decoding-part-107.qmd)
+- [Introduction to Uncrewed Aerial Systems](../teaching/introduction-to-uncrewed-aerial-systems.qmd)
+
+
 - [Geographic Information Science & Technology Program Development and Management](utk-gist-program.qmd) — academic program leadership, UAV curriculum development, technology planning, and workforce alignment.
 - [Strategic Organizational Assessment & Business Process Improvement](utk-organizational-action-project.qmd) — strategic assessment, process improvement, and financial planning.
 

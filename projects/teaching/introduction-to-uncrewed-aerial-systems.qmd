@@ -100,3 +100,7 @@ The project gives students an opportunity to demonstrate the complete UAS workfl
 This course reflects my approach to teaching geospatial technology through applied, scaffolded, hands-on learning. Students do not simply learn about drones as a technology; they practice the full workflow required to operate UAS responsibly and produce meaningful outputs.
 
 The course connects aviation knowledge, field operations, mission planning, data collection, RTK ground control, photogrammetry, remote sensing, geospatial analysis, media production, and professional communication. By the end of the semester, students have experience with both the operational and analytical sides of UAS work.
+
+## Related Projects
+
+- [TennesseeView — Statewide Remote Sensing Education and Workforce Development](../programs/tennesseeview.qmd)

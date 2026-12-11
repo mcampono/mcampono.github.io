@@ -380,3 +380,8 @@ This project demonstrates experience in statewide geospatial program development
 
 - [FEMA Cooperating Technical Partners and Risk MAP Program Management](fema-ctp-risk-map.qmd)
 - [Recognition & Impact](../../recognition.qmd)
+
+## Related Projects
+
+- [New Mexico Geospatial Data Infrastructure, Governance & Stewardship](new-mexico-geospatial-infrastructure.qmd)
+- [Hurricane Helene: Rapid Geospatial Support for Disaster Response](hurricane-helene-response.qmd)
