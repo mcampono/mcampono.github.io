@@ -1,3 +1,4 @@
+
 ---
 title: "Applied GIS Lab Design"
 description: "A teaching approach that frames GIS labs around realistic problems, complete workflows, and professional-style deliverables."
@@ -43,12 +44,12 @@ This teaching approach connects directly to my broader work in geospatial educat
 
 The examples below show how this applied lab-design approach appears across specific GEOG 311 and GEOG 314 teaching materials.
 
-- [In-Class GIS Skill-Building Activities](...)
-- [Exploring Urban Heat Island in Knox County, Tennessee](...)
-- [EV Charging Stations in Tennessee](...)
-- [Exploring USPS Dog Bite Data](...)
-- [Exploring Election Data with Thematic Maps](...)
-- [Map Projection Poster](...)
-- [Terrain and Raster Analysis Lab Sequence](...)
-- [Public Safety Proximity Analysis](...)
-- [Introduction to Uncrewed Aerial Systems](...)
+- [In-Class GIS Skill-Building Activities](in-class-gis-skill-building.qmd)
+- [Exploring Urban Heat Island in Knox County, Tennessee](knox-urban-heat-island.qmd)
+- [EV Charging Stations in Tennessee](tn-ev-charging-stations.qmd)
+- [Exploring USPS Dog Bite Data](usps-dog-bite-risk.qmd)
+- [Exploring Election Data with Thematic Maps](election-thematic-mapping.qmd)
+- [Map Projection Poster](map-projection-poster.qmd)
+- [Terrain and Raster Analysis Lab Sequence](terrain-raster-analysis-lab-sequence.qmd)
+- [Public Safety Proximity Analysis](public-safety-proximity-analysis.qmd)
+- [Introduction to Uncrewed Aerial Systems](introduction-to-uncrewed-aerial-systems.qmd)

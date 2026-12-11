@@ -527,7 +527,7 @@ Selected supporting resources include:
 - [NMFlood.org](https://nmflood.org/)
 - [Rio Hondo Watershed Discovery Project Archive](https://nmflood.org/?page_id=342)
 - [New Mexico Multi-Hazard Risk Portfolio — September 2018](https://nmflood.org/wp-content/uploads/2015/10/mhrp-flood-fire-landslide.pdf)
-- [USACE Silver Jackets Program](https://silverjackets.nfrmp.us/)
+- [USACE Silver Jackets Program](https://www.iwr.usace.army.mil/Silver-Jackets/)
 - [Additional awards, publications, and external project recognition](../../recognition.qmd)
 
 ## Professional Competencies
